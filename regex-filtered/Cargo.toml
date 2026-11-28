@@ -21,6 +21,8 @@ regex-syntax = "0.8.5"
 [dev-dependencies]
 clap = { version = "4.5.23", features = ["derive"] }
 criterion = "0.8.1"
+mimalloc = "0.1.52"
+tikv-jemallocator = "0.7.0"
 
 [[bench]]
 name = "regex"

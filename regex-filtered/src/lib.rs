@@ -8,6 +8,7 @@ mod int_set;
 pub mod mapper;
 pub mod model;
 pub use model::Error as ModelError;
+pub use crate::mapper::Scratchpad;
 
 /// Builder for the regexes set
 pub struct Builder {
@@ -268,6 +269,12 @@ pub struct Regexes {
 }
 
 impl Regexes {
+    /// Instantiate a scratchpad structure with buffers allocated at the proper size for this
+    /// Regexes instance, such that it should not (or barely) need to allocate when calling
+    /// [`Self::is_match_with_scratch`] or [`Self::matching_with_scratch`]
+    pub fn scratchpad(&self) -> Scratchpad {
+        self.mapper.scratchpad()
+    }
     // TODO:
     // - number of tokens (prefilter.patterns_len())
     // - number of regexes
@@ -282,14 +289,22 @@ impl Regexes {
     }
 
     #[inline]
-    fn prefiltered(&self, haystack: &str) -> impl Iterator<Item = usize> + use<> {
-        self.mapper.atom_to_re(self.prefilter(haystack)).into_iter()
+    fn prefilter_scratchpad<'s>(&self, mut scratch: &'s mut Scratchpad, haystack: &str) {
+        self.mapper.atom_to_re(&mut scratch, self.prefilter(haystack));
     }
 
     /// Returns *whether* any regex in the set matches the haystack.
     pub fn is_match(&self, haystack: &str) -> bool {
-        self.prefiltered(haystack)
-            .any(|idx| self.regexes[idx].is_match(haystack))
+        let mut scratchpad = self.scratchpad();
+        self.is_match_with_scratch(&mut scratchpad, haystack)
+    }
+
+    /// Returns *whether* any regex in the set matches the haystack, without allocation
+    pub fn is_match_with_scratch(
+        &self, mut scratchpad: &mut Scratchpad, haystack: &str
+    ) -> bool {
+        self.prefilter_scratchpad(&mut scratchpad, haystack);
+        scratchpad.iter().any(|&idx| self.regexes[idx].is_match(haystack))
     }
 
     /// Yields the regexes matching the haystack along with their
@@ -300,10 +315,32 @@ impl Regexes {
         &'a self,
         haystack: &'a str,
     ) -> impl Iterator<Item = (usize, &'a regex::Regex)> + 'a {
-        self.prefiltered(haystack).filter_map(move |idx| {
-            let r = &self.regexes[idx];
-            r.is_match(haystack).then_some((idx, r))
-        })
+        let mut scratchpad = self.scratchpad();
+        self.prefilter_scratchpad(&mut scratchpad, haystack);
+        scratchpad
+            .into_iter()
+            .filter_map(move |idx| {
+                let r = &self.regexes[idx];
+                r.is_match(haystack).then_some((idx, r))
+            })
+    }
+
+    /// Yields the regexes matching the haystack along with their index,
+    /// without allocating.
+    ///
+    /// The results are guaranteed to be returned in ascending order.
+    pub fn matching_with_scratch<'a>(
+        &'a self,
+        mut scratch: &'a mut Scratchpad,
+        haystack: &'a str,
+    ) -> impl Iterator<Item = (usize, &'a regex::Regex)> + 'a {
+        self.prefilter_scratchpad(&mut scratch, haystack);
+        scratch
+            .iter()
+            .filter_map(move |&idx| {
+                let r = &self.regexes[idx];
+                r.is_match(haystack).then_some((idx, r))
+            })
     }
 
     /// Returns a reference to all the regexes in the set.

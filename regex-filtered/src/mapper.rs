@@ -182,12 +182,14 @@ impl Builder {
 
 impl Display for Mapper {
     fn fmt(&self, f: &mut Formatter<'_>) -> std::fmt::Result {
+        let mut scratch = self.scratchpad();
         writeln!(f, "#Unique Atoms: {}", self.atom_to_entry.len())?;
         for (i, e) in self.atom_to_entry.iter().copied().enumerate() {
             writeln!(f, "\tatom {i} -> entry {e}")?;
-            let mut s = IntSet::new(self.entries.len());
-            s.insert(e);
-            for r in self.propagate_match(&mut s) {
+            scratch.reset(self.regexp_count, self.entries.len());
+            scratch.matched_atom_ids.insert(e);
+            self.propagate_match(&mut scratch);
+            for r in &scratch.regexps {
                 writeln!(f, "\t\tregex {r}")?;
             }
         }
@@ -244,25 +246,59 @@ pub struct Mapper {
     /// Atom index to entry id mapping
     atom_to_entry: Vec<usize>,
 }
+
+/// Scratchpads can hold all the necessary allocations of matching a regex-set. Scratchpads can
+/// be shared between regex-sets, but they will be expanded by each until they can hold the
+/// allocations of the largest regex-set they are used with.
+pub struct Scratchpad {
+    matched_atom_ids: IntSet,
+    regexps: Vec<usize>,
+    counts: Vec<usize>,
+}
+/// Instantiates a completely empty scratchpad, the scratchpad's buffers and structures will be
+/// allocated the first time it's used by a regex-set.
+impl Default for Scratchpad {
+    fn default() -> Self {
+        Self {
+            // this is fine, because the mapper will `reset` the scratchpad before using it
+            matched_atom_ids: IntSet::new(0),
+            regexps: Vec::new(),
+            counts: Vec::new(),
+        }
+    }
+}
+impl Scratchpad {
+    pub fn reset(&mut self, regexps_count: usize, entries_count: usize) {
+        self.regexps.clear();
+        self.regexps.reserve(regexps_count);
+
+        self.matched_atom_ids.reset(entries_count);
+
+        self.counts.clear();
+        self.counts.resize(entries_count, 0);
+    }
+    pub(crate) fn into_iter(self) -> impl Iterator<Item = usize> {
+        self.regexps.into_iter()
+    }
+    pub(crate) fn iter(&self) -> impl Iterator<Item = &usize> {
+        self.regexps.iter()
+    }
+}
+
 impl Mapper {
     // name is shit and also needs to see if we can generate stuff on the fly
-    pub fn atom_to_re(&self, atoms: impl IntoIterator<Item = usize>) -> Vec<usize> {
-        let mut matched_atom_ids = IntSet::new(self.entries.len());
-        matched_atom_ids.extend(atoms.into_iter().map(|idx| self.atom_to_entry[idx]));
+    pub fn atom_to_re(&self, scratch: &mut Scratchpad, atoms: impl IntoIterator<Item = usize>) {
+        scratch.reset(self.regexp_count, self.entries.len());
 
-        let mut regexps = self.propagate_match(&mut matched_atom_ids);
+        scratch.matched_atom_ids.extend(atoms.into_iter().map(|idx| self.atom_to_entry[idx]));
 
-        regexps.extend(&self.unfiltered);
+        self.propagate_match(scratch);
 
-        regexps.sort_unstable();
-        regexps
+        scratch.regexps.extend(&self.unfiltered);
+        scratch.regexps.sort_unstable();
     }
 
-    fn propagate_match(&self, work: &mut IntSet) -> Vec<usize> {
-        let mut count = vec![0; self.entries.len()];
-
-        let mut regexps = Vec::with_capacity(self.regexp_count);
-
+    fn propagate_match(&self, Scratchpad { matched_atom_ids: work, counts, regexps }: &mut Scratchpad) {
         let mut i = 0;
         while i < work.len() {
             let idx = work[i];
@@ -276,7 +312,7 @@ impl Mapper {
                 let parent = &self.entries[j];
                 // Delay until all the children have succeeded.
                 if parent.propagate_up_at_count > 1 {
-                    let c = &mut count[j];
+                    let c = &mut counts[j];
                     *c += 1;
                     if *c < parent.propagate_up_at_count {
                         continue;
@@ -285,8 +321,14 @@ impl Mapper {
                 work.insert(j);
             }
         }
+    }
 
-        regexps
+    /// Instantiates a scratchpad structure sized for this mapper, such that it should not need to
+    /// allocate if only used with this mapper in the future.
+    pub(crate) fn scratchpad(&self) -> Scratchpad {
+        let mut s = Scratchpad::default();
+        s.reset(self.regexp_count, self.entries.len());
+        s
     }
 }
 
@@ -330,12 +372,14 @@ mod test {
 
         assert_eq!(m.entries.len(), 3);
         assert_eq!(&m.atom_to_entry, &[0, 1]);
-        let mut s = IntSet::new(3);
-        s.insert(0);
-        assert_eq!(m.propagate_match(&mut s), vec![0]);
-        let mut s = IntSet::new(3);
-        s.insert(1);
-        assert_eq!(m.propagate_match(&mut s), vec![0]);
+        let mut s = m.scratchpad();
+        s.matched_atom_ids.insert(0);
+        m.propagate_match(&mut s);
+        assert_eq!(&s.regexps, &[0]);
+        let mut s = m.scratchpad();
+        s.matched_atom_ids.insert(1);
+        m.propagate_match(&mut s);
+        assert_eq!(&s.regexps, &[0]);
     }
 
     #[test]

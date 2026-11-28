@@ -11,6 +11,14 @@ impl IntSet {
         }
     }
 
+    pub fn reset(&mut self, capacity: usize) {
+        self.sparse.clear();
+        self.sparse.resize(capacity, false);
+
+        self.dense.clear();
+        self.dense.reserve(capacity);
+    }
+
     pub fn insert(&mut self, value: usize) -> bool {
         if !self.sparse[value] {
             self.sparse[value] = true;

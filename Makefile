@@ -6,7 +6,7 @@ LDFLAGS += -lre2
 bench: target/bench_re2 target/devices.regexes target/release/examples/bench_regex
 	/usr/bin/time -l target/bench_re2 \
 		target/devices.regexes regex-filtered/samples/useragents.txt 100 -q
-	/usr/bin/time -l target/release/examples/bench_regex \
+	/usr/bin/time -l target/release/examples/bench_filtered \
 		target/devices.regexes regex-filtered/samples/useragents.txt -r 100 -q
 
 atomizer: target/devices.regexes target/atomizer target/release/examples/atomizer
@@ -45,7 +45,7 @@ target/bench_re2: regex-filtered/re2/bench.cpp
 
 target/release/examples/bench_regex: regex-filtered/examples/bench_regex.rs regex-filtered/src/*
 	# build regex bench
-	cargo build --release --example bench_regex -q
+	cargo build --release --example bench_filtered -q
 
 target/devices.regexes: scripts/devices ua-parser/uap-core/regexes.yaml
 	# compiles regexe.yaml to a list of just the device regex (with embedded flags)
