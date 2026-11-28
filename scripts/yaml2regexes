@@ -5,16 +5,8 @@
 #     "pyyaml",
 # ]
 # ///
-r"""Compiles regexes.yaml to just the device regexps, with rewriting:
-
-- Rust's `regex` implements perl-style character classes with full
-  unicode semantics making them much more expensive than re2's
-  ascii-only semantics, so compile down the most frequent ones down to
-  ascii classes.
-
-  regexes.yaml uses \d, \w, \s, \S, \b, and the first one is the most
-  common by two orders of magnitude (but convert \w as well because I
-  dun so already, converting \s might be a good idea too)
+r"""Compiles the specified section of a regexes.yaml file to just the regexes,
+with rewriting:
 
 - Both `regex` and `re2` suffer tremendously from large bounded
   repetitions as they need to create a *ton* of states to keep track
@@ -30,21 +22,55 @@ r"""Compiles regexes.yaml to just the device regexps, with rewriting:
   3 digits in the upper bound) back to simple unbounded repetitions.
   Note that this is only done for a lower bound of `0` or `1`, but
   that's the case of all large bounded repetitions in regexes.yaml.
+
+- Rust's `regex` implements perl-style character classes with full
+  unicode semantics making them much more expensive than re2's
+  ascii-only semantics, so compile down the most frequent ones down to
+  ascii classes.
+
+  regexes.yaml uses \d, \w, \s, \S, \b, and the first one is the most
+  common by two orders of magnitude (but convert \w as well because I
+  dun so already, converting \s might be a good idea too)
 """
+import argparse
 import string
 import sys
+import urllib.request
 
 from yaml import SafeLoader, load
 
 def main() -> None:
-    with open(sys.argv[1]) as f:
-        regexes = load(f, Loader=SafeLoader)
-    for dev in regexes['device_parsers']:
-        print(
-            f'(?{f})' if (f := dev.get('regex_flag')) else '',
-            rewrite(dev['regex']),
-            sep='',
-        )
+    parser = argparse.ArgumentParser()
+    parser.add_argument(
+        'regexes_yaml',
+        help="path or url to a regexes.yaml file, `-` for stdin",
+    )
+    parser.add_argument(
+        'section',
+        default='device',
+        choices=['user_agent', 'os', 'device'],
+        nargs="+",
+        help="regex section to convert, defaults to `device`"
+    )
+    args = parser.parse_args()
+
+    regexes = args.regexes_yaml
+    if regexes == '-':
+        regexes = load(sys.stdin, Loader=SafeLoader)
+    elif regexes.startswith(('https://', 'http://')):
+        with urllib.request.urlopen(regexes) as f:
+            regexes = load(f, Loader=SafeLoader)
+    else:
+        with open(regexes, 'rb') as f:
+            regexes = load(f, Loader=SafeLoader)
+
+    for section in dict.fromkeys(args.section).keys():
+        for item in regexes[f'{section}_parsers']:
+            print(
+                f'(?{f})' if (f := item.get('regex_flag')) else '',
+                rewrite(item['regex']),
+                sep='',
+            )
 
 def rewrite(re: str) -> str:
     from_ = 0
@@ -53,8 +79,7 @@ def rewrite(re: str) -> str:
     escape = False
     inclass = False
 
-    cont = True
-    while cont and (e := next(it, None)):
+    while e := next(it, None):
         idx, c = e
         match c:
             case '\\' if not escape:
