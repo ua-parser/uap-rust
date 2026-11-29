@@ -4,7 +4,6 @@ use std::fmt::Display;
 use std::fmt::Formatter;
 
 use super::model::Model;
-use crate::int_set::IntSet;
 
 pub struct Builder {
     min_atom_len: usize,
@@ -187,7 +186,8 @@ impl Display for Mapper {
         for (i, e) in self.atom_to_entry.iter().copied().enumerate() {
             writeln!(f, "\tatom {i} -> entry {e}")?;
             scratch.reset(self.regexp_count, self.entries.len());
-            scratch.matched_atom_ids.insert(e);
+            scratch.counts[e] = 1;
+            scratch.work.push(e);
             self.propagate_match(&mut scratch);
             for r in &scratch.regexps {
                 writeln!(f, "\t\tregex {r}")?;
@@ -251,7 +251,7 @@ pub struct Mapper {
 /// be shared between regex-sets, but they will be expanded by each until they can hold the
 /// allocations of the largest regex-set they are used with.
 pub struct Scratchpad {
-    matched_atom_ids: IntSet,
+    work: Vec<usize>,
     regexps: Vec<usize>,
     counts: Vec<usize>,
 }
@@ -260,8 +260,7 @@ pub struct Scratchpad {
 impl Default for Scratchpad {
     fn default() -> Self {
         Self {
-            // this is fine, because the mapper will `reset` the scratchpad before using it
-            matched_atom_ids: IntSet::new(0),
+            work: Vec::new(),
             regexps: Vec::new(),
             counts: Vec::new(),
         }
@@ -272,7 +271,8 @@ impl Scratchpad {
         self.regexps.clear();
         self.regexps.reserve(regexps_count);
 
-        self.matched_atom_ids.reset(entries_count);
+        self.work.clear();
+        self.work.reserve(entries_count);
 
         self.counts.clear();
         self.counts.resize(entries_count, 0);
@@ -290,7 +290,14 @@ impl Mapper {
     pub fn atom_to_re(&self, scratch: &mut Scratchpad, atoms: impl IntoIterator<Item = usize>) {
         scratch.reset(self.regexp_count, self.entries.len());
 
-        scratch.matched_atom_ids.extend(atoms.into_iter().map(|idx| self.atom_to_entry[idx]));
+        // initialise scratchpad from input atoms
+        for val in atoms {
+            let val = self.atom_to_entry[val];
+            if scratch.counts[val] == 0 {
+                scratch.counts[val] = 1;
+                scratch.work.push(val);
+            };
+        }
 
         self.propagate_match(scratch);
 
@@ -298,10 +305,9 @@ impl Mapper {
         scratch.regexps.sort_unstable();
     }
 
-    fn propagate_match(&self, Scratchpad { matched_atom_ids: work, counts, regexps }: &mut Scratchpad) {
+    fn propagate_match(&self, Scratchpad { work, counts, regexps }: &mut Scratchpad) {
         let mut i = 0;
-        while i < work.len() {
-            let idx = work[i];
+        while let Some(&idx) = work.get(i) {
             i += 1;
 
             let entry = &self.entries[idx];
@@ -310,15 +316,10 @@ impl Mapper {
             // pass trigger up to parents
             for &j in &entry.parents {
                 let parent = &self.entries[j];
-                // Delay until all the children have succeeded.
-                if parent.propagate_up_at_count > 1 {
-                    let c = &mut counts[j];
-                    *c += 1;
-                    if *c < parent.propagate_up_at_count {
-                        continue;
-                    }
+                counts[j] += 1;
+                if counts[j] == parent.propagate_up_at_count {
+                    work.push(j);
                 }
-                work.insert(j);
             }
         }
     }
@@ -373,11 +374,13 @@ mod test {
         assert_eq!(m.entries.len(), 3);
         assert_eq!(&m.atom_to_entry, &[0, 1]);
         let mut s = m.scratchpad();
-        s.matched_atom_ids.insert(0);
+        s.work.push(0);
+        s.counts[0] = 1;
         m.propagate_match(&mut s);
         assert_eq!(&s.regexps, &[0]);
         let mut s = m.scratchpad();
-        s.matched_atom_ids.insert(1);
+        s.work.push(1);
+        s.counts[1] = 1;
         m.propagate_match(&mut s);
         assert_eq!(&s.regexps, &[0]);
     }

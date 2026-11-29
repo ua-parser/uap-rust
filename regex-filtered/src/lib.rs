@@ -4,7 +4,6 @@
 
 use aho_corasick::AhoCorasick;
 
-mod int_set;
 pub mod mapper;
 pub mod model;
 pub use model::Error as ModelError;
