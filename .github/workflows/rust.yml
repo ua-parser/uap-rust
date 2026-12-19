@@ -18,12 +18,27 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-    - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd  # v6.0.2
+    - name: checkout
+      uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd  # v6.0.2
       with:
         persist-credentials: false
     - run: cargo fmt --check
     - if: always()
       run: cargo clippy
+    - if: always()
+      run: cargo build -r --bin analyze
+    - if: always()
+      name: check full regex matches
+      run: |
+        diff -u samples/user_agent.matches <(cargo r -r --bin analyze -- samples/user_agent.regexes matching samples/useragents.txt)
+        diff -u samples/os.matches <(cargo r -r --bin analyze -- samples/os.regexes matching samples/useragents.txt)
+        diff -u samples/device.matches <(cargo r -r --bin analyze -- samples/device.regexes matching samples/useragents.txt)
+    - if: always()
+      name: check formulas
+      run: |
+        diff -u samples/user_agent.formulas <(cargo r -r --bin analyze -- samples/user_agent.regexes formulas)
+        diff -u samples/os.formulas <(cargo r -r --bin analyze -- samples/os.regexes formulas)
+        diff -u samples/device.formulas <(cargo r -r --bin analyze -- samples/device.regexes formulas)
 
   rust-tests:
     runs-on: ubuntu-latest

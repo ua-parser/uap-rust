@@ -1,0 +1,204 @@
+AND("hbbtv/" " ( ;lge ;netcast 4")
+AND("hbbtv/" " ( ;lge ;netcast 3")
+AND("1 (;;;;;) maple_2011" "hbbtv/1")
+AND("hbbtv/" " (;samsung;smarttv" "fxpdeuc")
+AND("hbbtv/" "mst12deuc" " (;samsung;smarttv")
+AND("hbbtv/1.1.1 (; philips;" "nettv/4")
+AND("hbbtv/1.1.1 (; philips;" "nettv/3")
+AND("nettv/2" "hbbtv/1.1.1 (; philips;")
+AND("hbbtv/" "firetv-firefox-plugin ")
+AND(OR("2019" "2018" "2017" "2016" "2015" "2014" "2013" "2012" "2011") "hbbtv/")
+OR("aspiegelbot" "petalbot")
+"windows phone "
+AND("outlook-ios-android" OR("cpu+iphone" "cpu iphone" "iphone+os" "iphone os" "cpu+os" "cpu os"))
+AND(OR("android-" "ios-") "arcgis")
+AND(OR(" (android " " (ios ") OR("arcgisruntime-android/" "arcgisruntime-ios/"))
+AND("android " "crkey")
+AND("crkey" "fuchsia")
+AND("linux" "crkey" "devicetype/smartspeaker")
+AND("linux" "crkey")
+OR("android/" "android-" "android ")
+"android donut"
+"android eclair"
+"android froyo"
+"android gingerbread"
+"android honeycomb"
+"android "
+"android: "
+AND("ucweb" "; adr ")
+AND("ucweb" OR("; ipad os " "; iph os " "; ipd os "))
+AND("; wds " "ucweb")
+"juc"
+AND("android" "mobile/")
+"quest"
+"silk-accelerated="
+AND("citrixchromeapp" "chrome" OR("aarch64 " "x86_64 "))
+"xblwp7"
+AND("windows" "mobile")
+"windows 10"
+OR("windows nt 5.2" "windows nt 5.1")
+OR("windows nt 6.1" "win32nt/6.1")
+OR("windows nt 6.0" "win32nt/6.0")
+"win 9x 4.90"
+"windows nt 6.2; arm;"
+OR("windows nt 6.2" "win32nt/6.2")
+"windows nt 6.3; arm;"
+OR("windows nt 6.3" "win32nt/6.3")
+OR("windows nt 6.4" "win32nt/6.4")
+"windows nt 10.0"
+"windows nt 5.0"
+"winnt4"
+"windows"
+"win"
+"win16"
+"win32"
+AND("box" "windows/")
+OR("tizen/" "tizen ")
+AND("intel mac os x" OR("edgios/" "crios/"))
+OR("os+x" "os x")
+"mac os x"
+AND(OR("(x86_64)" "(i386)" "(power macintosh)") " darwin/9")
+AND(OR("(x86_64)" "(i386)") " darwin/10")
+AND(OR("(x86_64)" "(i386)") " darwin/11")
+AND(OR("(x86_64)" "(i386)") " darwin/12")
+AND(OR("(x86_64)" "(i386)") " darwin/13")
+"mac_powerpc"
+OR("intel mac os x" "ppc mac os x")
+AND(OR(";darwin/10.19" ";darwin/10.18" ";darwin/10.17" ";darwin/10.16" ";darwin/10.15" ";darwin/10.14" ";darwin/10.13" ";darwin/10.12" ";darwin/10.11" ";darwin/10.10") "box")
+"darwin; arm64"
+"apple"
+OR("cpu ipad os" "cpu+iphone" "cpu iphone" "iphone+os" "iphone os" "cpu+os" "cpu os")
+OR("iphone; opera" "ipod; opera" "ipad; opera")
+AND("version/" OR("iphone" "ipod" "ipad") "mac os x")
+AND(" darwin/11.0.0" "cfnetwork/548.0.3")
+AND(" darwin/11.0.0" "cfnetwork/548.0.4")
+"cfnetwork/548.1.4"
+"cfnetwork/485.13.9"
+"cfnetwork/609.1.4"
+"cfnetwork/609"
+"cfnetwork/672.1.13"
+"cfnetwork/672.1.14"
+"cfnetwork/672.1.15"
+OR("cfnetwork/672.0.8" "cfnetwork/672.0.2")
+"cfnetwork/709.1"
+OR("cfnetwork/711.9" "cfnetwork/711.8" "cfnetwork/711.7" "cfnetwork/711.6" "cfnetwork/711.5" "cfnetwork/711.4" "cfnetwork/711.3" "cfnetwork/711.2" "cfnetwork/711.1" "cfnetwork/711.0")
+OR("cfnetwork/720.9" "cfnetwork/720.8" "cfnetwork/720.7" "cfnetwork/720.6" "cfnetwork/720.5" "cfnetwork/720.4" "cfnetwork/720.3" "cfnetwork/720.2" "cfnetwork/720.1" "cfnetwork/720.0")
+OR("cfnetwork/760.9" "cfnetwork/760.8" "cfnetwork/760.7" "cfnetwork/760.6" "cfnetwork/760.5" "cfnetwork/760.4" "cfnetwork/760.3" "cfnetwork/760.2" "cfnetwork/760.1" "cfnetwork/760.0")
+AND("cfnetwork/7" " darwin/15.4.")
+AND("cfnetwork/7" " darwin/15.5.")
+AND("cfnetwork/7" " darwin/15.6.")
+OR("cfnetwork/758.9" "cfnetwork/758.8" "cfnetwork/758.7" "cfnetwork/758.6" "cfnetwork/758.5" "cfnetwork/758.4" "cfnetwork/758.3" "cfnetwork/758.2" "cfnetwork/758.1" "cfnetwork/758.0")
+"cfnetwork/808.3 darwin/16.3."
+OR("cfnetwork/808.9" "cfnetwork/808.8" "cfnetwork/808.7" "cfnetwork/808.6" "cfnetwork/808.5" "cfnetwork/808.4" "cfnetwork/808.3" "cfnetwork/808.2" "cfnetwork/808.1" "cfnetwork/808.0")
+AND("(x86_64)" "cfnetwork/" " darwin/17.")
+AND("(x86_64)" "cfnetwork/" " darwin/16.")
+AND("(x86_64)" "cfnetwork/8" " darwin/15.")
+AND("cfnetwork/" " darwin/9.")
+AND("cfnetwork/" " darwin/10.")
+AND("cfnetwork/" " darwin/11.")
+AND("cfnetwork/" " darwin/13.")
+AND(" darwin/14." "cfnetwork/6")
+AND("cfnetwork/7" " darwin/14.")
+AND(" darwin/15." "cfnetwork/7")
+AND("cfnetwork/8" " darwin/16.5.")
+AND("cfnetwork/8" " darwin/16.6.")
+AND("cfnetwork/8" " darwin/16.7.")
+AND("cfnetwork/8" " darwin/16.")
+AND("cfnetwork/8" " darwin/17.0.")
+AND("cfnetwork/8" " darwin/17.2.")
+AND("cfnetwork/8" " darwin/17.3.")
+" darwin/17.4."
+" darwin/17.5."
+AND("cfnetwork/9" " darwin/17.6.")
+AND("cfnetwork/9" " darwin/17.7.")
+AND(" darwin/17." "cfnetwork/8")
+AND("cfnetwork/9" " darwin/18.0.")
+AND("cfnetwork/9" " darwin/18.2.")
+AND("cfnetwork/9" " darwin/18.5.")
+AND("cfnetwork/9" " darwin/18.6.")
+AND("cfnetwork/9" " darwin/18.7.")
+AND(" darwin/18." "cfnetwork/9")
+AND("cfnetwork/11" " darwin/19.2.")
+AND("cfnetwork/11" " darwin/19.3.")
+AND("cfnetwork/11" " darwin/19.4.")
+AND("cfnetwork/11" " darwin/19.5.")
+AND("cfnetwork/11" " darwin/19.6.")
+AND(OR("cfnetwork/11" "cfnetwork/10") " darwin/19.")
+AND("cfnetwork/12" " darwin/20.1.")
+AND("cfnetwork/12" " darwin/20.2.")
+AND("cfnetwork/12" " darwin/20.3.")
+AND("cfnetwork/12" " darwin/20.4.")
+AND("cfnetwork/12" " darwin/20.5.")
+AND(" darwin/20.6." "cfnetwork/12")
+AND("cfnetwork/" " darwin/20.")
+AND("cfnetwork/13" " darwin/21.0.")
+AND("cfnetwork/13" " darwin/21.1.")
+AND("cfnetwork/13" " darwin/21.2.")
+AND("cfnetwork/13" " darwin/21.3.")
+AND("cfnetwork/13" " darwin/21.4.")
+AND("cfnetwork/13" " darwin/21.5.")
+AND(" darwin/21.6." "cfnetwork/13")
+AND("cfnetwork/" " darwin/21.")
+AND("cfnetwork/" OR(" darwin/22.5." " darwin/22.4." " darwin/22.3." " darwin/22.2." " darwin/22.1." " darwin/22.0."))
+" darwin/22."
+OR(" darwin/23.5." " darwin/23.4." " darwin/23.3." " darwin/23.2." " darwin/23.1." " darwin/23.0.")
+" darwin/23."
+OR(" darwin/24.5." " darwin/24.4." " darwin/24.3." " darwin/24.2." " darwin/24.1." " darwin/24.0.")
+" darwin/24."
+" darwin/"
+OR("iphone" "ipad/" "ios; " "ios/" "ios ")
+"(ios;"
+OR("watchos/" "watchos ")
+AND(".prod.iphone" "outlook-ios/")
+OR("iphone" "ipod" "ipad")
+OR("tvos/" "tvos ")
+"cros "
+"debian"
+"linux mint"
+OR("mandriva linux/" "mandriva/")
+OR("symbianos/" "symbianos ")
+AND("symbian/3" "nokiabrowser/7.3")
+AND("symbian/3" "nokiabrowser/7.4")
+"symbian/3"
+OR("series 60" "symbos" "s60")
+"meego"
+"symbian os"
+"series40;"
+"series30plus;"
+AND("version/" "bb10;")
+"blackberry"
+AND("blackberry" "version/")
+"rim tablet os "
+"playbook"
+"blackberry"
+"kaios/"
+AND(OR("(tablet;" "(mobile;") "0 firefox/" "gecko/18")
+AND(OR("(tablet;" "(mobile;") "1 firefox/" "gecko/18")
+AND(OR("(tablet;" "(mobile;") "0 firefox/" "gecko/26")
+AND(OR("(tablet;" "(mobile;") "0 firefox/" "gecko/28")
+AND(OR("(tablet;" "(mobile;") "0 firefox/" "gecko/30")
+AND(OR("(tablet;" "(mobile;") "0 firefox/" "gecko/32")
+AND(OR("(tablet;" "(mobile;") "0 firefox/" "gecko/34")
+AND(OR("(tablet;" "(mobile;") "firefox/")
+OR("brew/" "brew ")
+"brew;"
+OR("brew mp/" "brew mp " "bmp/" "bmp ")
+"bmp;"
+"googletv"
+"webtv/"
+OR("webos/" "hpwos/")
+"vre;"
+OR("slackware" "pclinuxos" "backtrack" "sailfish" "red hat" "ubuntu" "kindle" "fedora" "puppy" "bada" "bsd")
+AND("gentoo" OR("linux/" "linux "))
+"(bada;"
+OR("windows" "android" "wetab" "web0s" "maemo")
+OR("slackware" "pclinuxos" "red hat" "ubuntu" "fedora" "bsd" "serenityos" "arch linux" "mageia" "gentoo" "centos" "suse")
+"linux"
+"sunos"
+"(linux-gnu)"
+"(x86_64-redhat-linux-gnu)"
+"(freebsd"
+"linux"
+"roku/dvp-"
+"os/macos"
+"harmonyos"

@@ -1,0 +1,433 @@
+"geoevent server "
+"arcgis pro"
+"arcgis client using wininet"
+"operationsdashboard-windows-"
+"arcgisearth/"
+AND("phone/" "earth" "esri" "com")
+"arcgis-explorer/"
+OR("arcgis-collector/" "arcgis-aurora/")
+"arcgis-workforce/"
+OR("workforce-android-" "collector-android-" "explorer-android-" "workforce-ios-" "collector-ios-" "explorer-ios-")
+AND(" cfnetwork" OR("collector/" "explorer/"))
+OR("arcgisruntime-android/" "arcgisruntime-net/" "arcgisruntime-ios/" "arcgisruntime-qt/")
+AND(OR("android." "android-" "net." "net-" "ios." "ios-" "qt." "qt-") "arcgis")
+"arcgis.runtime.qt."
+AND(" cfnetwork" "luminary")
+AND(" cfnetwork" "radio/" "espn")
+AND(" cfnetwork" "antenna/")
+AND(" cfnetwork" "toppodcastspro/")
+AND(" cfnetwork" "musicdownloaderlite/")
+AND(" cfnetwork" "-ipad/")
+AND(" cfnetwork" "-iphone/")
+" cfnetwork"
+"luminary/"
+"espn.go"
+"espnradio.com"
+"espn app"
+"audioboom.com"
+" rivo rhythm"
+"cfnetwork"
+"pingdom.com_bot_version_"
+"pingdomtms/"
+"pingdompagespeed/"
+" ptst/"
+"x11; datanyze; linux"
+"newrelicpinger/"
+"ruxitsynthetic/"
+"tableau/"
+AND(" safari" "applewebkit/" " creativecloud/")
+"salesforce"
+"(statuscake)"
+"facebookexternalhit/"
+AND("/+/web/snippet" "google")
+"via ggpht.com googleimageproxy"
+"yahoomailproxy; https://help.yahoo.com/kb/yahoo-mail-proxy-sln28749.html"
+"twitterbot/"
+OR("bot" "spider" "nutch" "tailsweep" "shopsalad" "fetchurl" "axtaris" "isara")
+OR("yahooseeker" "twitterbot" "ogscrper" "nutch" "y!j-br" "dataparksearch" "baidumobaider" "pathdefender" "boardreader" "infohelfer" "webcrunch" "altresium" "postpost" "dnsgroup" "steeler" "sproose" "pandora" "goodzer" "wminer" "webzip" "ingrid" "envolk" "argus" "peew" "looq" "grub" "vse" "edi" "008")
+AND("msie " " msiecrawler")
+"davdroid/"
+OR("axios" "okhttp" "google-http-java-client" "apache-httpclient" "unirest-python" "unirest-nodejs" "postmanruntime" "go-http-client" "python-urllib" "http%20client" "unirest-ruby" "unirest-java" "unirest-php" "unirest-net" "scalaj-http" "httpmonitor" "tlsprober" "winhttp" "reqwest" "aihttp" "jnlp")
+AND("html" "com/bot" "pinterest" "+https://www" OR("pinterest/" "pinterestbot/"))
+OR("bingbot" "archiver" "mtps feed aggregation system" "comodo-webinspector-crawler" "boardreader favicon fetcher" "boardreader blog indexer" "slackbot-linkexpanding" "comodo http(s) crawler" "peeplo screenshot bot" "google-inspectiontool" "flamingo_searchengine" "mediapartners-google" "www.almaden.ibm.com" "botname/$botversion" "plantynet_webrobot" "innovazion crawler" "arcgis hub indexer" "semanticdiscovery" "queryseekerspider" "kiwistatus spider" "123metaspider-bot" "cityreview robot" "appengine-google" "1470.net crawler" "zebot_www.ze.bz" "usyd-nlp-spider" "internetarchive" "google sketchup" "feed seeker bot" "8bo crawler bot" "trends crawler" "slack-imgproxy" "sitecat webbot" "paxleframework" "pagesinventory" "followsite bot" "converacrawler" "yottaamonitor" "tiny tiny rss" "thumbshotsbot" "thumbshots.ru" "speedy spider" "objectssearch" "lijit crawler" "index crawler" "csimplespider" "theusefulbot" "read%20later" "masidani_bot" "hiddenmarket" "crawlconvera" "yahooseeker" "web-sniffer" "searchsight" "scollspider" "netresearch" "mail.ru_bot" "linkedinbot" "linguee bot" "job roboter" "iltrovatore" "icc-crawler" "gsa-crawler" "grub-client" "googleother" "bingpreview" "twitterbot" "squrl java" "semrushbot" "pagepeeker" "kaloogabot" "gomezagent" "finderbots" "crawldaddy" "checklinks" "catchpoint" "blogbridge" "ask jeeves" "wordpress" "votay bot" "vagabondo" "simplerss" "simplepie" "retreiver" "redcarpet" "linkaider" "lesnikbot" "findlinks" "crawlfire" "charlotte" "bloglovin" "altavista" "whatsapp" "webthumb" "voilabot" "stringer" "seostats" "rival iq" "qwantify" "phpcrawl" "ogscrper" "netvibes" "mogimogi" "lite bot" "infuzapp" "iconsurf" "icarus6j" "hoowwwer" "heritrix" "clumboot" "blitzbot" "aboundex" "zooshot" "whatweb" "voyager" "url2png" "sitecon" "seekbot" "scrubby" "scooter" "riddler" "orbiter" "nymesis" "mj12bot" "masscan" "gigabot" "furlbot" "feedbin" "crawl-e" "botseer" "zyborg" "yowedo" "wotbox" "vortex" "snappy" "scrapy" "reaper" "pompos" "oozbot" "msrbot" "mozdex" "larbin" "kurzor" "kraken" "ichiro" "holmes" "gptbot" "gonzo1" "genieo" "daumoa" "bubing" "slurp" "simpy" "lycos" "llaut" "htdig" "50.nu" "yacy" "wire" "ning" "leia" "jbot" "zao" AND("bot" "ip2") "yandex" AND("bot" "xerka ") AND(" link sleuth" "xenu") "wesee:" AND("bot" "wasalive") "nutch" "newsgator" "msnbot" AND(" bot" "microsoft ") AND("-agent" "accoona-") "yodaobot" "yeti" "favicon" AND("com-dc" "boitho") "baiduspider-" AND(".org_bot" "archive") "adsbot-google" "googlebot")
+OR("jets3t" "s3fs" AND(OR("sdk-" "cli") "aws-") "boto")
+"fme/"
+OR("qgis/9" "qgis/8" "qgis/7" "qgis/6" "qgis/5" "qgis/4" "qgis/3" "qgis/2" "qgis/1" "qgis/0")
+"josm/"
+"tygron platform ("
+OR("[fban/messengerforios;fbav/" "[fb_iab/messenger;fbav/")
+AND("[fb" ";fbav/")
+"[fb"
+"reciperadar/"
+OR("bot" "spider" "crawl" "archiver" "scraper" "indexer")
+"bot"
+OR("spider" "scrape" "crawl")
+"hbbtv/"
+OR("seamonkey/" "waterfox/" "chimera/" "camino/")
+"sailfishbrowser/"
+"[pinterest/"
+OR("pinterest for android tablet/" "pinterest for android/" "pinterest/")
+AND("mozilla" "mobile" "instagram")
+"instagram "
+AND("mozilla" "mobile" "flipboard")
+AND("mozilla" "mobile" "flipboard-briefing")
+AND("mozilla" "mobile" "onefootball/android")
+"snapchat/"
+OR("twitter for iphone" "twitter for ipad" "twitterandroid")
+"musical_ly app_version/"
+"musical_ly_"
+"bytedancewebview/"
+AND("mozilla" "mobile" "kakaotalk/")
+"telegram-android/"
+AND("mozilla" "mobile" OR("phantom/android" "phantom/ios"))
+AND("mozilla" "mobile" OR("aspiegelbot" "petalbot"))
+OR("aspiegelbot" "petalbot")
+AND("firefox/" " basilisk/")
+"palemoon/"
+"camoufox camoufox "
+"fennec/"
+AND("fennec/" "pre")
+"fennec/"
+AND("firefox/" OR("tablet;" "mobile;"))
+OR("shiretoko/" "minefield/" "namoroka/")
+"firefox/"
+"firefox/"
+"firefox-"
+"firefox-"
+OR("shiretoko/" "minefield/" "namoroka/")
+AND("tablet browser " "firefox")
+"mozilladeveloperpreview/"
+"fxios/"
+"flock/"
+"rockmelt/"
+"navigator/"
+"navigator/"
+"netscape6/"
+"myibrow/"
+<<UNFILTERED>>
+AND("version/" "opera tablet")
+"opera mini"
+AND("version/" "opera mobi" "opera/")
+AND("opera mobi" "opera/")
+AND("opera" "opera mobi")
+"opera mobi"
+AND("version/" "opera/9")
+AND("opr/" "mobile safari")
+AND("opr/" "chrome")
+"opx/"
+"opt/"
+"coast/"
+"opios/"
+AND("chrome/" " mms/")
+OR("webos/" "hpwos/")
+"luakit"
+"snowshoe/"
+AND(" lightning/" "gecko/")
+AND("firefox/" " (swiftfox)")
+AND("firefox/" " (swiftfox)")
+AND(" safari" "rekonq/")
+"rekonq"
+"conkeror/"
+"konqueror/"
+"wetab-browser"
+"comodo_dragon/"
+"symphony "
+AND("playstation 3" "webkit")
+"playstation 3"
+"playstation portable"
+"playstation vita"
+AND(" nx/" "applewebkit")
+"nintendo 3ds"
+"huaweibrowser/"
+"avg/"
+OR("avastsecurebrowser/" "avast/")
+"instabridge/"
+OR("alohabrowser/" "abb/")
+"brave"
+"brave"
+"silk/"
+"puffin/"
+AND("edge/" "windows phone ")
+OR("edgios/" "edga/")
+"oculusbrowser/"
+"samsungbrowser/"
+"sznprohlizec/"
+"coc_coc_browser/"
+"mxbrowser/"
+"crosswalk/"
+"line/"
+"miuibrowser/"
+"mint browser/"
+"topbuzz/"
+AND("gsa/" "android")
+"baidubrowser"
+OR("baiduboxapp/" "flyflow/")
+"mqqbrowser/mini"
+"mqqbrowser"
+"qqbrowser"
+AND("mobile" "duckduckgo/")
+AND("mozilla" "duckduckgo/")
+AND("ddg/" "mobile")
+AND("ddg/" "mozilla")
+"tenta/"
+"ecosia ios@"
+"ecosia android@"
+"vivobrowser/"
+"hibrowser/v"
+"honorbrowser/"
+"bdhonorbrowser/"
+"heytapbrowser/"
+"weibo__"
+OR("weiboliteios" "weibointlios")
+"phx/"
+AND("chrome/" "version/")
+AND("chrome/" "; wv)")
+"crmo/"
+"crios/"
+AND("chrome/" " mobile")
+AND("chrome/" " mobile ")
+"chromeframe/"
+"slp browser/"
+"se 2.x metasr "
+"rackspace monitoring/"
+"prtg network monitor"
+"pyamf/"
+"yabrowser/"
+"yasearchbrowser/"
+AND("chrome/" " mrchrome")
+AND("; aolbuild " "aol ")
+OR("podcruncher" "downcast")
+" boxnotes/"
+AND(" mobile" "whale/")
+"whale/"
+"1password/"
+"ghost/"
+AND(" (x11; linux x86_64)" "pan globalprotect/")
+"surveyon/"
+"115browser/"
+"avira/"
+"ccleaner/"
+"norton/"
+"quark/"
+"quarkpc/"
+"slbrowser/"
+"atom/"
+AND("chrome/" OR(" qihu 360sei18n" " qihu 360ent"))
+"decentr"
+"sparrow"
+"chromium gost"
+"aolshield/"
+"hola/"
+"cravingexplorer/"
+"talon"
+"qaxbrowser"
+"adg/"
+"sberbrowser/"
+"jisu/"
+"wolvic/"
+"thano/"
+"micromessenger/"
+"odin/"
+"colt/"
+"lite browser/"
+"omi/"
+"mypal/"
+"chesscom-android/"
+"robloxapp/"
+"roadrunner/ios/"
+"ancestryandroid/"
+"slack_ssb/"
+"hipchat"
+OR("spotify" "granparadiso" "netnewswire" "kazehakase" "seamonkey" "lunascape" "konqueror" "iceweasel" "webpilot" "sleipnir" "netscape" "netfront" "k-meleon" "epiphany" "maxthon" "jasmine" "vienna" "shiira" "midori" "iceape" "galeon" "fennec" "camino" "flock" "dillo" "lynx" "iron" "icab" "thunderbrowse" "raven for mac" "google earth" "up.browser" "opera mini" "oktamobile" "macoutlook" "bunjalloo" "palemoon" "openwave" "electron" "antgalio" "sunrise" "omniweb" "fireweb" "demeter" "fresco" "fluid" "lobo" "iris")
+OR("microsoft office outlook 12." "msoffice 12")
+OR("microsoft outlook 14." "msoffice 14")
+"microsoft outlook 15."
+OR(AND("16." "microsoft outlook ") "msoffice 16")
+"microsoft office word 2014"
+"outlook-express/7.0"
+"airmail "
+"thunderbird/"
+"postbox/"
+"barca"
+"lotus-notes/"
+"superhuman"
+"vivaldi/"
+"teams/"
+"edg"
+AND("chrome/" " iron")
+OR("dolphinhdcn/" "dolphin/int-" "dolphin ")
+"headlesschrome"
+"evolution/"
+"rcm carddav plugin/"
+OR("googlebot" "exchangeservicesclient" "outlook-ios-android" "exchangewebservices" "yahoomobilemail" "tizen browser" "granparadiso" "space bison" "qutebrowser" "netnewswire" "macappstore" "ice browser" "kazehakase" "stainless" "seamonkey" "planetweb" "lunascape" "konqueror" "iceweasel" "webpilot" "sleipnir" "qupzilla" "netscape" "netfront" "mdolphin" "k-meleon" "epiphany" "adobeair" "abrowser" "skyfire" "polaris" "phoenix" "maxthon" "mailbar" "jasmine" "ibrowse" "bingbot" "vienna" "shiira" "minimo" "midori" "kmail2" "itunes" "icecat" "iceape" "galeon" "fennec" "dragon" "dolfin" "camino" "otter" "opera" "flock" "dillo" "arora" "orca" "lynx" "iron" "icab" "bolt")
+"qtwebengine/"
+"openwave/"
+"atcontent/"
+"trailer/"
+"agency/"
+"herring/"
+"config/"
+"viewer/"
+"likewise/"
+"unique/"
+"citizenfx/"
+"r2client/"
+"obs/"
+"adobecep/"
+"valve steam gameoverlay"
+"valve steam gamepad/steam deck"
+OR("valve steam client" "valve client")
+"ladybird/"
+OR("chromium/" "chrome/")
+OR("iemobile/" "iemobile ")
+"bacaberita app/"
+OR("pocket casts" "player fm" "bpod")
+OR("alexamediaplayer/" "vlc/")
+OR("exoplayerdemo" "pockettunes" "doggcatcher" "antennapod" "quicktime" "quicknews" "podkicker" "goldenpod" "wmplayer" "podcasts" "overcast" "nsplayer" "spotify" "mediago" "ipodder" "gpodder" "banshee" "peapod" "okhttp" "radio" "juice" "zune" "miro" "vlc")
+OR("liferea/" "peapod/")
+OR("player fm bmid/" "bpod bmid/")
+AND("addict" "podcast")
+AND("addict" "podcast")
+"replay av"
+"vox music player"
+"cita rss aggregator/"
+"pocket casts"
+"player fm"
+OR("mediamonkey " "fancymusic " "clementine " "lg player " "doppler ")
+"philpodder/"
+OR("doggcatcher" "spotify" "mediago" "pocket casts" "mediamonkey" "bashpodder" "player fm")
+"quicktime."
+"kinoma"
+"fancy cloud music "
+"espndownloadmanager"
+"espn radio "
+OR("podracer v" "jpodder v")
+"zdm/"
+OR("beyondpod " "zune ")
+"wmplayer/"
+"lavf"
+"rssradio"
+"rss_radio "
+"podkicker "
+AND(" / " "htc streaming player ")
+"stitcher/ios"
+"stitcher/android"
+AND("version " "vlc ")
+" vlc for"
+"vlc/"
+"foobar"
+"clementine"
+"amarok/"
+"custom-feed reader"
+OR("lunascape " "icab " "maemo browser " "crazy browser " "skipstone " "sleipnir " "irider ")
+OR("microsoft skydrivesync " "lunascape " "the bat! " "polaris " "jasmine " "android " "opera " "icab ")
+"kindle/"
+"android donut"
+"android eclair"
+"android froyo"
+"android gingerbread"
+"android honeycomb"
+AND("xblwp7" "msie ")
+"nextcloud"
+"mirall/"
+"owncloud-android/"
+AND(" (skype for business)" "oc/")
+"openvas"
+"anyconnect/"
+"compatible; monitis"
+"obigointernetbrowser"
+"obigo-browser"
+"obigo"
+"maxthon "
+OR("maxthon" "shiira" "myie2" "uzbl")
+"browsex ("
+"ncsa_mosaic/"
+"polaris/"
+"embider/"
+"bonecho/"
+AND("topbuzz com" "newsmaster/" "alex")
+AND("topbuzz com" "newsrepublic/" "mobilesrepublic")
+AND("videoen/" "topbuzz" "topbuzz com")
+AND(OR("iphone" "ipod" "ipad") " mobile" "gsa/")
+AND("version/" OR("iphone" "ipod" "ipad") OR("+safari" " safari"))
+AND(" applenews/" OR("os+" "os ") OR("ipod touch;" "iphone;" "ipod;" "ipad;") "cpu")
+AND("version/" OR("iphone" "ipod" "ipad"))
+AND(" safari" OR("iphone" "ipod" "ipad"))
+OR("iphone" "ipod" "ipad")
+"watch"
+AND(".prod.iphone (" "outlook-ios/")
+"avantgo "
+"onebrowser/"
+"avant"
+"qtcarbrowser"
+"ibrowser/mini"
+OR("ibrowser/" "irapp/")
+"nokia"
+"nokiabrowser/"
+"nokiabrowser/"
+"nokiabrowser/"
+"browserng/"
+"series60/5.0"
+"series60/"
+"s40ovibrowser/"
+"nokia"
+AND("rim tablet os " "playbook")
+AND("version/" OR("blackberry" "bb10"))
+"blackberry"
+"omniweb/v"
+"blazer/"
+"pre/"
+"elinks/"
+"elinks ("
+"links ("
+"qtweb internet browser/"
+"phantomjs/"
+AND(" safari" "applewebkit/")
+AND("safari/" "version/")
+"safari/"
+"olpc/update"
+"olpc/update."
+"semc-browser/"
+"teleca"
+"phantom/v"
+OR("trident/8.0" "trident/7.0")
+"trident/6.0"
+"trident/5.0"
+"trident/4.0"
+"espial/"
+"applewebkit/"
+"firefox/"
+"firefox/"
+<<UNFILTERED>>
+"python-requests/"
+OR(AND("x-webclient" "vert") "windows-update-agent" "sophosupdatemanager" "microsoft-cryptoapi" "cloudcockpitbackend" "windowspowershell" "ubuntu apt-http" "debian apt-http" "fetch libfetch" "reactornetty" "go-cf-client" "sophosagent" "openbsd ftp" "libwww-perl" "urlgrabber" "apache-cxf" "akka-http" "insomnia" "go-resty" "jupdate" "jersey" "httpie" "axios" "aria2" "wget" "lftp" "curl" "axel" "got" "ahc")
+"cf/"
+"sap-leonardo-iot-sdk-nodejs / "
+AND(OR("0;9" "0;8" "0;7" "0;6" "0;5" "0;4" "0;3" "0;2" "0;1" "0;0") "sap netweaver application server (1")
+"-httpclient"
+"go-cli"
+OR("java-eurekaclient-replication/" "java-eurekaclient/" "lua-resty-http/" "httpclient/")
+OR("jaeger_security" "ping-service" "node-oauth" "sap xsuaa" "site24x7" "sap cpi")
+AND(" aiohttp" "python/3.")
+"java"
+"java"
+"minio-go/v"
+OR("ureq/" "ureq ")
+"http.rb/"
+"guzzlehttp/"
+"grab"
+"cyberduck/"
+"s3 browser "
+"s3gof3r"
+OR("ibm-cos-sdk-python/" "ibm-cos-sdk-java/" "ibm-cos-sdk-core/" "ibm-cos-sdk-js/")
+"rusoto/"
+"rclone/v"
+"roku/dvp-"
+"kurio/"
+"box"
+"viafree-"
+"transmit/"
+"download master"
+"httrack "
+"ladybird/"
+"mullvadbrowser/"
