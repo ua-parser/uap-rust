@@ -1,0 +1,204 @@
+HbbTV/[0-9]+\.[0-9]+\.[0-9]+ \( ;(LG)E ;NetCast 4.0
+HbbTV/[0-9]+\.[0-9]+\.[0-9]+ \( ;(LG)E ;NetCast 3.0
+HbbTV/1.1.1 \(;;;;;\) Maple_2011
+HbbTV/[0-9]+\.[0-9]+\.[0-9]+ \(;(Samsung);SmartTV([0-9]{4});.*FXPDEUC
+HbbTV/[0-9]+\.[0-9]+\.[0-9]+ \(;(Samsung);SmartTV([0-9]{4});.*MST12DEUC
+HbbTV/1\.1\.1 \(; (Philips);.*NETTV/4
+HbbTV/1\.1\.1 \(; (Philips);.*NETTV/3
+HbbTV/1\.1\.1 \(; (Philips);.*NETTV/2
+HbbTV/[0-9]+\.[0-9]+\.[0-9]+.*(firetv)-firefox-plugin ([0-9]+).([0-9]+).([0-9]+)
+HbbTV/[0-9]+\.[0-9]+\.[0-9]+ \(.{0,30}; ?([a-zA-Z]+) ?;.{0,30}(201[1-9]).{0,30}\)
+AspiegelBot|PetalBot
+(Windows Phone) (?:OS[ /])?([0-9]+)\.([0-9]+)
+(CPU[ +]OS|iPhone[ +]OS|CPU[ +]iPhone)[ +]+([0-9]+)[_\.]([0-9]+)(?:[_\.]([0-9]+)|).*Outlook-iOS-Android
+ArcGIS\.?(iOS|Android)-[0-9]+\.[0-9]+(?:\.[0-9]+|)(?:[^\/]{1,50}|)\/([0-9]+)(?:\.([0-9]+)(?:\.([0-9]+)|)|)
+ArcGISRuntime-(?:Android|iOS)\/[0-9]+\.[0-9]+(?:\.[0-9]+|) \((Android|iOS) ([0-9]+)(?:\.([0-9]+)(?:\.([0-9]+)|)|);
+(Android) ([0-9]+)(?:\.([0-9]+)).*CrKey
+Fuchsia.*(CrKey)(?:[/]([0-9]+)\.([0-9]+)(?:\.([0-9]+)|)|)
+Linux.*(CrKey)(?:[/]([0-9]+)\.([0-9]+)(?:\.([0-9]+)|)|).*DeviceType/SmartSpeaker
+Linux.*(CrKey)(?:[/]([0-9]+)\.([0-9]+)(?:\.([0-9]+)|)|)
+(Android)[ \-/]([0-9]+)(?:\.([0-9]+)|)(?:[.\-]([a-z0-9]+)|)
+(Android) Donut
+(Android) Eclair
+(Android) Froyo
+(Android) Gingerbread
+(Android) Honeycomb
+(Android) ([0-9]+);
+(Android): ([0-9]+)(?:\.([0-9]+)(?:\.([0-9]+)|)|);
+^UCWEB.*; (Adr) ([0-9]+)\.([0-9]+)(?:[.\-]([a-z0-9]+)|);
+^UCWEB.*; (iPad|iPh|iPd) OS ([0-9]+)_([0-9]+)(?:_([0-9]+)|);
+^UCWEB.*; (wds) ([0-9]+)\.([0-9]+)(?:\.([0-9]+)|);
+^(JUC).*; ?U; ?(?:Android|)([0-9]+)\.([0-9]+)(?:[\.\-]([a-z0-9]+)|)
+(android)\s(?:mobile\/)([0-9]+)(?:\.([0-9]+)(?:\.([0-9]+)|)|)
+Quest
+(Silk-Accelerated=[a-z]{4,5})
+(x86_64|aarch64)\ ([0-9]+)\.([0-9]+)\.([0-9]+).*Chrome.*(?:CitrixChromeApp)$
+(XBLWP7)
+(Windows ?Mobile)
+(Windows 10)
+(Windows (?:NT 5\.2|NT 5\.1))
+(Win(?:dows NT |32NT\/)6\.1)
+(Win(?:dows NT |32NT\/)6\.0)
+(Win 9x 4\.90)
+(Windows NT 6\.2; ARM;)
+(Win(?:dows NT |32NT\/)6\.2)
+(Windows NT 6\.3; ARM;)
+(Win(?:dows NT |32NT\/)6\.3)
+(Win(?:dows NT |32NT\/)6\.4)
+(Windows NT 10\.0)
+(Windows NT 5\.0)
+(WinNT4.0)
+(Windows ?CE)
+Win(?:dows)? ?(95|98|3.1|NT|ME|2000|XP|Vista|7|CE)
+Win16
+Win32
+^Box.*Windows/([0-9.]+);
+(Tizen)[/ ]([0-9]+)\.([0-9]+)
+Intel Mac OS X.+(CriOS|EdgiOS)/[0-9]+
+((?:Mac[ +]?|; )OS[ +]X)[\s+/](?:([0-9]+)[_.]([0-9]+)(?:[_.]([0-9]+)|)|Mach-O)
+Mac OS X\s.{1,50}\s([0-9]+).([0-9]+).([0-9]+)
+ (Dar)(win)/(9).([0-9]+).*\((?:i386|x86_64|Power Macintosh)\)
+ (Dar)(win)/(10).([0-9]+).*\((?:i386|x86_64)\)
+ (Dar)(win)/(11).([0-9]+).*\((?:i386|x86_64)\)
+ (Dar)(win)/(12).([0-9]+).*\((?:i386|x86_64)\)
+ (Dar)(win)/(13).([0-9]+).*\((?:i386|x86_64)\)
+Mac_PowerPC
+(?:PPC|Intel) (Mac OS X)
+^Box.*;(Darwin)/(10)\.(1[0-9])(?:\.([0-9]+)|)
+darwin; arm64
+(Apple\s?TV)(?:/([0-9]+)\.([0-9]+)|)
+(CPU[ +]OS|iPhone[ +]OS|CPU[ +]iPhone|CPU IPhone OS|CPU iPad OS)[ +]+([0-9]+)[_\.]([0-9]+)(?:[_\.]([0-9]+)|)
+(iPhone|iPad|iPod); Opera
+(iPhone|iPad|iPod).*Mac OS X.*Version/([0-9]+)\.([0-9]+)
+(CFNetwork)/(5)48\.0\.3.* Darwin/11\.0\.0
+(CFNetwork)/(5)48\.(0)\.4.* Darwin/(1)1\.0\.0
+(CFNetwork)/(5)48\.(1)\.4
+(CFNetwork)/(4)85\.1(3)\.9
+(CFNetwork)/(6)09\.(1)\.4
+(CFNetwork)/(6)(0)9
+(CFNetwork)/6(7)2\.(1)\.13
+(CFNetwork)/6(7)2\.(1)\.(1)4
+(CF)(Network)/6(7)(2)\.1\.15
+(CFNetwork)/6(7)2\.(0)\.(?:2|8)
+(CFNetwork)/709\.1
+(CF)(Network)/711\.([0-9])
+(CF)(Network)/(720)\.([0-9])
+(CF)(Network)/(760)\.([0-9])
+CFNetwork/7.* Darwin/15\.4\.[0-9]+
+CFNetwork/7.* Darwin/15\.5\.[0-9]+
+CFNetwork/7.* Darwin/15\.6\.[0-9]+
+(CF)(Network)/758\.([0-9])
+CFNetwork/808\.3 Darwin/16\.3\.[0-9]+
+(CF)(Network)/808\.([0-9])
+CFNetwork/.* Darwin/17\.[0-9]+.*\(x86_64\)
+CFNetwork/.* Darwin/16\.[0-9]+.*\(x86_64\)
+CFNetwork/8.* Darwin/15\.[0-9]+.*\(x86_64\)
+CFNetwork/.* Darwin/(9)\.[0-9]+
+CFNetwork/.* Darwin/(10)\.[0-9]+
+CFNetwork/.* Darwin/(11)\.[0-9]+
+CFNetwork/.* Darwin/(13)\.[0-9]+
+CFNetwork/6.* Darwin/(14)\.[0-9]+
+CFNetwork/7.* Darwin/(14)\.[0-9]+
+CFNetwork/7.* Darwin/(15)\.[0-9]+
+CFNetwork/8.* Darwin/16\.5\.[0-9]+
+CFNetwork/8.* Darwin/16\.6\.[0-9]+
+CFNetwork/8.* Darwin/16\.7\.[0-9]+
+CFNetwork/8.* Darwin/(16)\.[0-9]+
+CFNetwork/8.* Darwin/17\.0\.[0-9]+
+CFNetwork/8.* Darwin/17\.2\.[0-9]+
+CFNetwork/8.* Darwin/17\.3\.[0-9]+
+CFNetwork/8.* Darwin/17\.4\.[0-9]+
+CFNetwork/8.* Darwin/17\.5\.[0-9]+
+CFNetwork/9.* Darwin/17\.6\.[0-9]+
+CFNetwork/9.* Darwin/17\.7\.[0-9]+
+CFNetwork/8.* Darwin/(17)\.[0-9]+
+CFNetwork/9.* Darwin/18\.0\.[0-9]+
+CFNetwork/9.* Darwin/18\.2\.[0-9]+
+CFNetwork/9.* Darwin/18\.5\.[0-9]+
+CFNetwork/9.* Darwin/18\.6\.[0-9]+
+CFNetwork/9.* Darwin/18\.7\.[0-9]+
+CFNetwork/9.* Darwin/(18)\.[0-9]+
+CFNetwork/11.* Darwin/19\.2\.[0-9]+
+CFNetwork/11.* Darwin/19\.3\.[0-9]+
+CFNetwork/11.* Darwin/19\.4\.[0-9]+
+CFNetwork/11.* Darwin/19\.5\.[0-9]+
+CFNetwork/11.* Darwin/19\.6\.[0-9]+
+CFNetwork/1[01].* Darwin/19\.[0-9]+
+CFNetwork/12.* Darwin/20\.1\.[0-9]+
+CFNetwork/12.* Darwin/20\.2\.[0-9]+
+CFNetwork/12.* Darwin/20\.3\.[0-9]+
+CFNetwork/12.* Darwin/20\.4\.[0-9]+
+CFNetwork/12.* Darwin/20\.5\.[0-9]+
+CFNetwork/12.* Darwin/20\.6\.[0-9]+
+CFNetwork/.* Darwin/(20)\.[0-9]+
+CFNetwork/13.* Darwin/21\.0\.[0-9]+
+CFNetwork/13.* Darwin/21\.1\.[0-9]+
+CFNetwork/13.* Darwin/21\.2\.[0-9]+
+CFNetwork/13.* Darwin/21\.3\.[0-9]+
+CFNetwork/13.* Darwin/21\.4\.[0-9]+
+CFNetwork/13.* Darwin/21\.5\.[0-9]+
+CFNetwork/13.* Darwin/21\.6\.[0-9]+
+CFNetwork/.* Darwin/(21)\.[0-9]+
+CFNetwork/.* Darwin/22\.([0-5])\.[0-9]+
+CFNetwork/.* Darwin/(22)\.[0-9]+
+CFNetwork/.* Darwin/23\.([0-5])\.[0-9]+
+CFNetwork/.* Darwin/(23)\.[0-9]+
+CFNetwork/.* Darwin/24\.([0-5])\.[0-9]+
+CFNetwork/.* Darwin/(24)\.[0-9]+
+CFNetwork/.* Darwin/
+\b(iOS[ /]|iOS; |iPhone(?:/| v|[ _]OS[/,]|; | OS : |[0-9],[0-9]/|[0-9],[0-9]; )|iPad/)([0-9]{1,2})[_\.]([0-9]{1,2})(?:[_\.]([0-9]+)|)
+\((iOS);
+(watchOS)[/ ]([0-9]+)\.([0-9]+)(?:\.([0-9]+)|)
+Outlook-(iOS)/[0-9]+\.[0-9]+\.prod\.iphone
+(iPod|iPhone|iPad)
+(tvOS)[/ ]([0-9]+)\.([0-9]+)(?:\.([0-9]+)|)
+(CrOS) [a-z0-9_]+ ([0-9]+)\.([0-9]+)(?:\.([0-9]+)|)
+([Dd]ebian)
+(Linux Mint)(?:/([0-9]+)|)
+(Mandriva)(?: Linux|)/(?:[0-9.-]+m[a-z]{2}([0-9]+).([0-9])|)
+(Symbian[Oo][Ss])[/ ]([0-9]+)\.([0-9]+)
+(Symbian/3).+NokiaBrowser/7\.3
+(Symbian/3).+NokiaBrowser/7\.4
+(Symbian/3)
+\b(Series 60|SymbOS|S60Version|S60V[0-9]|S60\b)
+(MeeGo)
+Symbian [Oo][Ss]
+Series40;
+Series30Plus;
+(BB10);.+Version/([0-9]+)\.([0-9]+)\.([0-9]+)
+(Black[Bb]erry)[0-9a-z]+/([0-9]+)\.([0-9]+)\.([0-9]+)(?:\.([0-9]+)|)
+(Black[Bb]erry).+Version/([0-9]+)\.([0-9]+)\.([0-9]+)(?:\.([0-9]+)|)
+(RIM Tablet OS) ([0-9]+)\.([0-9]+)\.([0-9]+)
+(Play[Bb]ook)
+(Black[Bb]erry)
+(K[Aa][Ii]OS)\/([0-9]+)\.([0-9]+)(?:\.([0-9]+)|)
+\((?:Mobile|Tablet);.+Gecko/18.0 Firefox/[0-9]+\.[0-9]+
+\((?:Mobile|Tablet);.+Gecko/18.1 Firefox/[0-9]+\.[0-9]+
+\((?:Mobile|Tablet);.+Gecko/26.0 Firefox/[0-9]+\.[0-9]+
+\((?:Mobile|Tablet);.+Gecko/28.0 Firefox/[0-9]+\.[0-9]+
+\((?:Mobile|Tablet);.+Gecko/30.0 Firefox/[0-9]+\.[0-9]+
+\((?:Mobile|Tablet);.+Gecko/32.0 Firefox/[0-9]+\.[0-9]+
+\((?:Mobile|Tablet);.+Gecko/34.0 Firefox/[0-9]+\.[0-9]+
+\((?:Mobile|Tablet);.+Firefox/[0-9]+\.[0-9]+
+(BREW)[ /]([0-9]+)\.([0-9]+)\.([0-9]+)
+(BREW);
+(Brew MP|BMP)[ /]([0-9]+)\.([0-9]+)\.([0-9]+)
+BMP;
+(GoogleTV)(?: ([0-9]+)\.([0-9]+)(?:\.([0-9]+)|)|/[0-9a-z]+)
+(WebTV)/([0-9]+).([0-9]+)
+(hpw|web)OS/([0-9]+)\.([0-9]+)(?:\.([0-9]+)|)
+(VRE);
+(Fedora|Red Hat|PCLinuxOS|Puppy|Ubuntu|Kindle|Bada|Sailfish|Lubuntu|BackTrack|Slackware|(?:Free|Open|Net|\b)BSD)[/ ]([0-9]+)\.([0-9]+)(?:\.([0-9]+)|)(?:\.([0-9]+)|)
+(Linux)[ /]([0-9]+)\.([0-9]+)(?:\.([0-9]+)|).*gentoo
+\((Bada);
+(Windows|Android|WeTab|Maemo|Web0S)
+(Ubuntu|Kubuntu|Arch Linux|CentOS|Slackware|Gentoo|openSUSE|SUSE|Red Hat|Fedora|PCLinuxOS|Mageia|SerenityOS|(?:Free|Open|Net|\b)BSD)
+(Linux)(?:[ /]([0-9]+)\.([0-9]+)(?:\.([0-9]+)|)|)
+SunOS
+\(linux-gnu\)
+\(x86_64-redhat-linux-gnu\)
+\((freebsd)([0-9]+)\.([0-9]+)\)
+linux
+^(Roku)/DVP-([0-9]+)\.([0-9]+)
+os\/macos[#]?([0-9]*)[.]?([0-9]*)[.]?([0-9]*)
+(HarmonyOS)[\s;]+([0-9]+|)\.?([0-9]+|)\.?([0-9]+|)

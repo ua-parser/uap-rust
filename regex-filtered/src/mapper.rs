@@ -61,12 +61,13 @@ impl Builder {
             }
         }
         #[allow(clippy::mutable_key_type)]
-        let mut nodes = NodeSet::with_capacity(v.len());
+        let mut nodeset = NodeSet::with_capacity(v.len());
+        let mut nodes = Vec::with_capacity(v.len());
 
         let mut unique_id = 0..;
         // identify unique nodes
         for node in v.iter().rev() {
-            if let Some(canonical) = nodes.get(node) {
+            if let Some(canonical) = nodeset.get(node) {
                 node.set_unique_id(canonical.unique_id());
             } else {
                 let uid = unique_id.next().expect("infinite");
@@ -75,7 +76,8 @@ impl Builder {
                     atoms.push(s.to_string());
                     atom_index_to_id.push(uid);
                 }
-                nodes.insert(node);
+                nodeset.insert(node);
+                nodes.push(node);
             }
         }
 
@@ -118,7 +120,7 @@ impl Builder {
 
         // For top level nodes, populate regexp id
         for (i, tl) in v[..self.models.len()].iter().enumerate() {
-            if let Some(p) = nodes.get(tl) {
+            if let Some(p) = nodeset.get(tl) {
                 entries[p.unique_id()].regexps.push(i);
             }
         }

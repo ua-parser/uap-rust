@@ -1,0 +1,633 @@
+(?i)^.*?(?:(?:iPhone|Windows CE|Windows Phone|Android).*(?:(?:Bot|Yeti)-Mobile|YRSpider|BingPreview|bots?/[0-9]|(?:bot|spider)\.html|Google-InspectionTool)|AdsBot-Google-Mobile.*iPhone)
+(?i)^.*?(?:DoCoMo|\bMOT\b|\bLG\b|Nokia|Samsung|SonyEricsson).*(?:(?:Bot|Yeti)-Mobile|bots?/[0-9]|(?:bot|crawler)\.html|(?:jump|google|Wukong)bot|ichiro/mobile|/spider|YahooSeeker)
+ PTST/[0-9]+(?:\.[0-9]+|)$
+X11; Datanyze; Linux
+Mozilla.+Mobile.+(AspiegelBot|PetalBot)
+Mozilla.*(AspiegelBot|PetalBot)
+\bSmartWatch {0,2}\( {0,2}([^;]+) {0,2}; {0,2}([^;]+) {0,2};
+Android Application[^\-]+ - (Sony) ?(Ericsson|) (.+) [A-Za-z0-9_]{1,20} - 
+(?i)Android Application[^\-]+ - (?:HTC|HUAWEI|LGE|LENOVO|MEDION|TCT) (HTC|HUAWEI|LG|LENOVO|MEDION|ALCATEL)[ _\-](.+) [A-Za-z0-9_]{1,20} - 
+Android Application[^\-]+ - ([^ ]+) (.+) [A-Za-z0-9_]{1,20} - 
+; {0,2}([BLRQ]C[0-9]{4}[A-Z]+?)(?: Build|\) AppleWebKit)
+; {0,2}(?:3Q_)([^;/]+?)(?: Build|\) AppleWebKit)
+Android [34].*; {0,2}(A100|A101|A110|A200|A210|A211|A500|A501|A510|A511|A700(?: Lite| 3G|)|A701|B1-A71|A1-[0-9]{3}|B1-[0-9]{3}|V360|V370|W500|W500P|W501|W501P|W510|W511|W700|Slider SL101|DA22[^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}Acer Iconia Tab ([^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(Z1[1235]0|E320[^/]{0,10}|S500|S510|Liquid[^;/]{0,30}|Iconia A[0-9]+)(?: Build|\) AppleWebKit)
+; {0,2}(Acer |ACER )([^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(Advent |)(Vega(?:Bean|Comb|)).*?(?: Build|\) AppleWebKit)
+; {0,2}(Ainol |)((?:NOVO|[Nn]ovo)[^;/]+?)(?: Build|\) AppleWebKit)
+(?i); {0,2}AIRIS[ _\-]?([^/;\)]+) {0,2}(?:;|\)|Build)
+(?i); {0,2}(OnePAD[^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}Airpad[ \-]([^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(one ?touch) (EVO7|T10|T20)(?: Build|\) AppleWebKit)
+(?i); {0,2}(?:alcatel[ _]|)(?:(?:one[ _]?touch[ _])|ot[ \-])([^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(TCL)[ _]([^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(Vodafone Smart II|Optimus_Madrid)(?: Build|\) AppleWebKit)
+; {0,2}BASE_Lutea_3(?: Build|\) AppleWebKit)
+; {0,2}BASE_Varia(?: Build|\) AppleWebKit)
+; {0,2}((?:FINE|Fine)[0-9][^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(ALLVIEW[ _]?|Allview[ _]?)((?:Speed|SPEED).*?)(?: Build|\) AppleWebKit)
+; {0,2}(ALLVIEW[ _]?|Allview[ _]?|)(AX1_Shine|AX2_Frenzy)(?: Build|\) AppleWebKit)
+; {0,2}(ALLVIEW[ _]?|Allview[ _]?)([^;/]*?)(?: Build|\) AppleWebKit)
+; {0,2}(A13-MID)(?: Build|\) AppleWebKit)
+; {0,2}(Allwinner)[ _\-]?([^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(A651|A701B?|A702|A703|A705|A706|A707|A711|A712|A713|A717|A722|A785|A801|A802|A803|A901|A902|A1002|A1003|A1006|A1007|A9701|A9703|Q710|Q80)(?: Build|\) AppleWebKit)
+; {0,2}(?:AMOI|Amoi)[ _]([^;/]+?)(?: Build|\) AppleWebKit)
+^(?:AMOI|Amoi)[ _]([^;/]+?) Linux
+; {0,2}(MW(?:0[789]|10)[^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(G7|M1013|M1015G|M11[CG]?|M-?12[B]?|M15|M19[G]?|M30[ACQ]?|M31[GQ]|M32|M33[GQ]|M36|M37|M38|M701T|M710|M712B|M713|M715G|M716G|M71(?:G|GS|T|)|M72[T]?|M73[T]?|M75[GT]?|M77G|M79T|M7L|M7LN|M81|M810|M81T|M82|M92|M92KS|M92S|M717G|M721|M722G|M723|M725G|M739|M785|M791|M92SK|M93D)(?: Build|\) AppleWebKit)
+(?i); {0,2}Aoson ([^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}[Aa]panda[ _\-]([^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(?:ARCHOS|Archos) ?(GAMEPAD.*?)(?: Build|\) AppleWebKit)
+ARCHOS; GOGI; ([^;]+);
+(?:ARCHOS|Archos)[ _]?(.*?)(?: Build|[;/\(\)\-]|$)
+; {0,2}(AN(?:7|8|9|10|13)[A-Z0-9]{1,4})(?: Build|\) AppleWebKit)
+; {0,2}(A28|A32|A43|A70(?:BHT|CHT|HB|S|X)|A101(?:B|C|IT)|A7EB|A7EB-WK|101G9|80G9)(?: Build|\) AppleWebKit)
+; {0,2}(PAD-FMD[^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(BioniQ) ?([^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(AN[0-9][^;/]+|ARCHM[0-9]+)(?: Build|\) AppleWebKit)
+; {0,2}(?:ARNOVA|Arnova) ?([^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(?:ASSISTANT |)(AP)-?([1789][0-9]{2}[A-Z]{0,2}|80104)(?: Build|\) AppleWebKit)
+; {0,2}(ME17[0-9][^;/]*|ME3[0-9]{2}[^;/]+|K00[A-Z]|Nexus 10|Nexus 7(?: 2013|)|PadFone[^;/]*|Transformer[^;/]*|TF[0-9]{3}[^;/]*|eeepc)(?: Build|\) AppleWebKit)
+; {0,2}ASUS[ _]{0,10}([^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}Garmin-Asus ([^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(Garminfone)(?: Build|\) AppleWebKit)
+; (@TAB-[^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(T-(?:07|[^0][0-9])[^;/]+?)(?: Build|\) AppleWebKit)
+(?i); {0,2}(?:Axioo[ _\-]([^;/]+?)|(picopad)[ _\-]([^;/]+?))(?: Build|\) AppleWebKit)
+; {0,2}(V(?:100|700|800)[^;/]*)(?: Build|\) AppleWebKit)
+(?i); {0,2}(IBAK\-[^;/]*)(?: Build|\) AppleWebKit)
+; {0,2}(HY5001|HY6501|X12|X21|I5)(?: Build|\) AppleWebKit)
+; {0,2}(JC-[^;/]*)(?: Build|\) AppleWebKit)
+; {0,2}(BB) ([^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(BlackBird)[ _](I8.*?)(?: Build|\) AppleWebKit)
+; {0,2}(BlackBird)[ _](.*?)(?: Build|\) AppleWebKit)
+; {0,2}([0-9]+BP[EM][^;/]*|Endeavour[^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}((?:BLU|Blu)[ _\-])([^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(?:BMOBILE )?(Blu|BLU|DASH [^;/]+|VIVO 4\.3|TANK 4\.5)(?: Build|\) AppleWebKit)
+; {0,2}(TOUCH[0-9][^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(AX5[0-9]+)(?: Build|\) AppleWebKit)
+; {0,2}([Bb]q) ([^;/]+?);?(?: Build|\) AppleWebKit)
+; {0,2}(Maxwell [^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}((?:B-Tab|B-TAB) ?[0-9][^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(Broncho) ([^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}CAPTIVA ([^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(C771|CAL21|IS11CA)(?: Build|\) AppleWebKit)
+; {0,2}(?:Cat|CAT) ([^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(?:Cat)(Nova.*?)(?: Build|\) AppleWebKit)
+; {0,2}(INM8002KP|ADM8000KP_[AB])(?: Build|\) AppleWebKit)
+; {0,2}(?:[Cc]elkon[ _\*]|CELKON[ _\*])([^;/\)]+) ?(?:Build|;|\))
+Build/(?:[Cc]elkon)+_?([^;/_\)]+)
+; {0,2}(CT)-?([0-9]+)(?: Build|\) AppleWebKit)
+; {0,2}(A19|A19Q|A105|A107[^;/\)]*) ?(?:Build|;|\))
+; {0,2}(TPC[0-9]{4,5})(?: Build|\) AppleWebKit)
+CrKey.*DeviceType/([^/]*)
+Fuchsia.*CrKey
+Linux.*CrKey/1.36
+CrKey/
+; {0,2}(Cloudfone)[ _](Excite)([^ ][^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(Excite|ICE)[ _]([0-9]+[^;/]*?)(?: Build|\) AppleWebKit)
+; {0,2}(Cloudfone|CloudPad)[ _]([^;/]+?)(?: Build|\) AppleWebKit)
+(?i); {0,2}((?:Aquila|Clanga|Rapax)[^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(?:CFW-|Kyros )?(MID[0-9]{4}(?:[ABC]|SR|TV)?)(\(3G\)-4G| GB 8K| 3G| 8K| GB)? {0,2}(?:Build|[;\)])
+; {0,2}([^;/]{0,50})Coolpad[ _]([^;/]+?)(?: Build|\) AppleWebKit)
+(?i); {0,2}(CUBE[ _])?([KU][0-9]+ ?GT.*?|A5300)(?: Build|\) AppleWebKit)
+(?i); {0,2}CUBOT ([^;/]+?)(?: Build|\) AppleWebKit)
+(?i); {0,2}(BOBBY)(?: Build|\) AppleWebKit)
+; {0,2}(Dslide [^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(XCD)[ _]?(28|35)(?: Build|\) AppleWebKit)
+; {0,2}(001DL)(?: Build|\) AppleWebKit)
+; {0,2}(?:Dell|DELL) (Streak)(?: Build|\) AppleWebKit)
+; {0,2}(101DL|GS01|Streak Pro[^;/]*)(?: Build|\) AppleWebKit)
+; {0,2}([Ss]treak ?7)(?: Build|\) AppleWebKit)
+; {0,2}(Mini-3iX)(?: Build|\) AppleWebKit)
+; {0,2}(?:Dell|DELL)[ _](Aero|Venue|Thunder|Mini.*?|Streak[ _]Pro)(?: Build|\) AppleWebKit)
+; {0,2}Dell[ _]([^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(TA[CD]-[0-9]+[^;/]*)(?: Build|\) AppleWebKit)
+; {0,2}(iP[789][0-9]{2}(?:-3G)?|IP10[0-9]{2}(?:-8GB)?)(?: Build|\) AppleWebKit)
+; {0,2}(AirTab)[ _\-]([^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(F\-[0-9][^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(HT-03A)(?: Build|\) AppleWebKit)
+; {0,2}(HT\-[0-9][^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(L\-[0-9][^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(N\-[0-9][^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(P\-[0-9][^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(SC\-[0-9][^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(SH\-[0-9][^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(SO\-[0-9][^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(T\-0[12][^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(DOOV)[ _]([^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(Enot|ENOT)[ -]?([^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}[^;/]+ Build/(?:CROSS|Cross)+[ _\-]([^\)]+)
+; {0,2}(CROSS|Cross)[ _\-]([^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}Explay[_ ](.+?)(?:[\)]| Build)
+; {0,2}(IQ.*?)(?: Build|\) AppleWebKit)
+; {0,2}(Fly|FLY)[ _](IQ[^;]+?|F[34][0-9]+[^;]*?);?(?: Build|\) AppleWebKit)
+; {0,2}(M532|Q572|FJL21)(?: Build|\) AppleWebKit)
+; {0,2}(G1)(?: Build|\) AppleWebKit)
+; {0,2}(Geeksphone) ([^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(G[^F]?FIVE) ([^;/]+?)(?: Build|\) AppleWebKit)
+(?i); {0,2}(Gionee)[ _\-]([^;/]+?)(?:/[^;/]+|)(?: Build|\) AppleWebKit)
+; {0,2}(GN[0-9]+[A-Z]?|INFINITY_PASSION|Ctrl_V1)(?: Build|\) AppleWebKit)
+; {0,2}(E3) Build/JOP40D
+(?i)\sGIONEE[-\s_]([A-Za-z0-9_]*)
+; {0,2}((?:FONE|QUANTUM|INSIGNIA) [0-9]+[^;/]*|PLAYTAB)(?: Build|\) AppleWebKit)
+; {0,2}GOCLEVER ([^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(Glass [0-9]+)(?: Build|\) AppleWebKit)
+; {0,2}([g|G]oogle)? (Pixel[ a-zA-z0-9]+);(?: Build|.{0,50}\) AppleWebKit)
+; {0,2}([g|G]oogle)? (Pixel.*?)(?: Build|\) AppleWebKit)
+; {0,2}(GSmart)[ -]([^/]{1,50})(?: Build|\) AppleWebKit)
+; {0,2}(imx5[13]_[^/]{1,50})(?: Build|\) AppleWebKit)
+; {0,2}Haier[ _\-]([^/]{1,50})(?: Build|\) AppleWebKit)
+; {0,2}(PAD1016)(?: Build|\) AppleWebKit)
+; {0,2}(M701|M7|M8|M9)(?: Build|\) AppleWebKit)
+; {0,2}(SN[0-9]+T[^;\)/]*)(?: Build|[;\)])
+Build/HCL ME Tablet ([^;\)]{1,3})[\);]
+; {0,2}([^;\/]+) Build/HCL
+; {0,2}(MID-?[0-9]{4}C[EM])(?: Build|\) AppleWebKit)
+; {0,2}(EG[0-9]{2,}|HS-[^;/]+|MIRA[^;/]+?)(?: Build|\) AppleWebKit)
+(?i); {0,2}(andromax[^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(?:AMAZE[ _](S[0-9]+)|(S[0-9]+)[ _]AMAZE)(?: Build|\) AppleWebKit)
+; {0,2}(PlayBook)(?: Build|\) AppleWebKit)
+; {0,2}HP ([^/]{1,50})(?: Build|\) AppleWebKit)
+; {0,2}([^/]{1,30}_tenderloin)(?: Build|\) AppleWebKit)
+; {0,2}(HUAWEI |Huawei-|)([UY][^;/]+) Build/(?:Huawei|HUAWEI)([UY][^\);]+)\)
+; {0,2}([^;/]+) Build[/ ]Huawei(MT1-U06|[A-Z]{1,50}[0-9]+[^\);]{1,50})\)
+; {0,2}(S7|M860) Build
+; {0,2}((?:HUAWEI|Huawei)[ \-]?)(MediaPad) Build
+; {0,2}((?:HUAWEI[ _]?|Huawei[ _]|)Ascend[ _])([^;/]+) Build
+; {0,2}((?:HUAWEI|Huawei)[ _\-]?)((?:G700-|MT-)[^;/]+) Build
+; {0,2}((?:HUAWEI|Huawei)[ _\-]?)([^;/]+) Build
+; {0,2}(MediaPad[^;]+|SpringBoard) Build/Huawei
+; {0,2}([^;]+) Build/(?:Huawei|HUAWEI)
+; {0,2}([Uu])([89][0-9]{3}) Build
+; {0,2}(?:Ideos |IDEOS )(S7) Build
+; {0,2}(?:Ideos |IDEOS )([^;/]{1,50}\s{0,5}|\s{0,5})Build
+; {0,2}(Orange Daytona|Pulse|Pulse Mini|Vodafone 858|C8500|C8600|C8650|C8660|Nexus 6P|ATH-.+?) Build[/ ]
+; {0,2}((?:[A-Z]{3})\-L[A-Za0-9]{2})[\)]
+; {0,2}([^;]+) Build/(HONOR|Honor)
+; {0,2}HTC[ _]([^;]+); Windows Phone
+; {0,2}(?:HTC[ _/])+([^ _/]+)(?:[/\\]1\.0 | V|/| +)[0-9]+\.[0-9][0-9\.]*(?: {0,2}Build|\))
+; {0,2}(?:HTC[ _/])+([^ _/]+)(?:[ _/]([^ _/]+)|)(?:[/\\]1\.0 | V|/| +)[0-9]+\.[0-9][0-9\.]*(?: {0,2}Build|\))
+; {0,2}(?:HTC[ _/])+([^ _/]+)(?:[ _/]([^ _/]+)(?:[ _/]([^ _/]+)|)|)(?:[/\\]1\.0 | V|/| +)[0-9]+\.[0-9][0-9\.]*(?: {0,2}Build|\))
+; {0,2}(?:HTC[ _/])+([^ _/]+)(?:[ _/]([^ _/]+)(?:[ _/]([^ _/]+)(?:[ _/]([^ _/]+)|)|)|)(?:[/\\]1\.0 | V|/| +)[0-9]+\.[0-9][0-9\.]*(?: {0,2}Build|\))
+; {0,2}(?:(?:HTC|htc)(?:_blocked|)[ _/])+([^ _/;]+)(?: {0,2}Build|[;\)]| - )
+; {0,2}(?:(?:HTC|htc)(?:_blocked|)[ _/])+([^ _/]+)(?:[ _/]([^ _/;\)]+)|)(?: {0,2}Build|[;\)]| - )
+; {0,2}(?:(?:HTC|htc)(?:_blocked|)[ _/])+([^ _/]+)(?:[ _/]([^ _/]+)(?:[ _/]([^ _/;\)]+)|)|)(?: {0,2}Build|[;\)]| - )
+; {0,2}(?:(?:HTC|htc)(?:_blocked|)[ _/])+([^ _/]+)(?:[ _/]([^ _/]+)(?:[ _/]([^ _/]+)(?:[ _/]([^ /;]+)|)|)|)(?: {0,2}Build|[;\)]| - )
+HTC Streaming Player [^\/]{0,30}/[^\/]{0,10}/ htc_([^/]{1,10}) /
+(?i)(?:[;,] {0,2}|^)(?:htccn_chs-|)HTC[ _-]?([^;]+?)(?: {0,2}Build|clay|Android|-?Mozilla| Opera| Profile| UNTRUSTED|[;/\(\)]|$)
+(?i); {0,2}(A6277|ADR6200|ADR6300|ADR6350|ADR6400[A-Z]*|ADR6425[A-Z]*|APX515CKT|ARIA|Desire[^_ ]*|Dream|EndeavorU|Eris|Evo|Flyer|HD2|Hero|HERO200|Hero CDMA|HTL21|Incredible|Inspire[A-Z0-9]*|Legend|Liberty|Nexus ?(?:One|HD2)|One|One S C2|One[ _]?(?:S|V|X\+?)[A-Za-z0-9_]*|PC36100|PG06100|PG86100|S31HT|Sensation|Wildfire)(?: Build|[/;\(\)])
+(?i); {0,2}(ADR6200|ADR6400L|ADR6425LVW|Amaze|DesireS?|EndeavorU|Eris|EVO|Evo[0-9][A-Z]+|HD2|IncredibleS?|Inspire[A-Z0-9]*|Sensation[A-Z0-9]*|Wildfire)[ _-](.+?)(?:[/;\)]|Build|MIUI|1\.0)
+; {0,2}HYUNDAI (T[0-9][^/]{0,10})(?: Build|\) AppleWebKit)
+; {0,2}HYUNDAI ([^;/]{1,10}?)(?: Build|\) AppleWebKit)
+; {0,2}(X700|Hold X|MB-6900)(?: Build|\) AppleWebKit)
+(?i); {0,2}(?:iBall[ _\-]|)(Andi)[ _]?([0-9][^;/]*)(?: Build|\) AppleWebKit)
+(?i); {0,2}(IBall)(?:[ _]([^;/]+?)|)(?: Build|\) AppleWebKit)
+; {0,2}(NT-[0-9]+[^ ;/]{0,50}|Net[Tt]AB [^;/]{1,50}|Mercury [A-Z]{1,50}|iconBIT)(?: S/N:[^;/]{1,50}|)(?: Build|\) AppleWebKit)
+(?i); {0,2}(IMO)[ _]([^;/]+?)(?: Build|\) AppleWebKit)
+(?i); {0,2}i-?mobile[ _]([^/]{1,50})(?: Build|\) AppleWebKit)
+(?i); {0,2}(i-(?:style|note)[^/]{0,10})(?: Build|\) AppleWebKit)
+; {0,2}(ImPAD) ?([0-9]+(?:.)*?)(?: Build|\) AppleWebKit)
+; {0,2}(Infinix)[ _]([^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(Informer)[ \-]([^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(TAB) ?([78][12]4)(?: Build|\) AppleWebKit)
+; {0,2}(?:Intex[ _]|)(AQUA|Aqua)([ _\.\-])([^;/]+?) {0,2}(?:Build|;)
+; {0,2}(?:INTEX|Intex)(?:[_ ]([^\ _;/]+))(?:[_ ]([^\ _;/]+)|) {0,2}(?:Build|;)
+; {0,2}([iI]Buddy)[ _]?(Connect)(?:_|\?_| |)([^;/]{0,50}) {0,2}(?:Build|;)
+; {0,2}(I-Buddy)[ _]([^;/]+?) {0,2}(?:Build|;)
+(?i); {0,2}(iOCEAN) ([^/]{1,50})(?: Build|\) AppleWebKit)
+; {0,2}(TP[0-9]+(?:\.[0-9]+|)\-[0-9][^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(M702pro)(?: Build|\) AppleWebKit)
+; {0,2}itel ([^;/]*)(?: Build|\) AppleWebKit)
+; {0,2}(DE88Plus|MD70)(?: Build|\) AppleWebKit)
+; {0,2}IVIO[_\-]([^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(TPC-[0-9]+|JAY-TECH)(?: Build|\) AppleWebKit)
+; {0,2}(JY-[^;/]+|G[234]S?)(?: Build|\) AppleWebKit)
+; {0,2}(JXD)[ _\-]([^;/]+?)(?: Build|\) AppleWebKit)
+(?i); {0,2}Karbonn[ _]?([^;/]+) {0,2}(?:Build|;)
+; {0,2}([^;]+) Build/Karbonn
+; {0,2}(A11|A39|A37|A34|ST8|ST10|ST7|Smart Tab3|Smart Tab2|Titanium S[0-9]) +Build
+; {0,2}(IS01|IS03|IS05|IS[0-9]{2}SH)(?: Build|\) AppleWebKit)
+; {0,2}(IS04)(?: Build|\) AppleWebKit)
+; {0,2}(IS06|IS[0-9]{2}PT)(?: Build|\) AppleWebKit)
+; {0,2}(IS11S)(?: Build|\) AppleWebKit)
+; {0,2}(IS11CA)(?: Build|\) AppleWebKit)
+; {0,2}(IS11LG)(?: Build|\) AppleWebKit)
+; {0,2}(IS11N)(?: Build|\) AppleWebKit)
+; {0,2}(IS11PT)(?: Build|\) AppleWebKit)
+; {0,2}(IS12F)(?: Build|\) AppleWebKit)
+; {0,2}(IS12M)(?: Build|\) AppleWebKit)
+; {0,2}(IS12S)(?: Build|\) AppleWebKit)
+; {0,2}(ISW11F)(?: Build|\) AppleWebKit)
+; {0,2}(ISW11HT)(?: Build|\) AppleWebKit)
+; {0,2}(ISW11K)(?: Build|\) AppleWebKit)
+; {0,2}(ISW11M)(?: Build|\) AppleWebKit)
+; {0,2}(ISW11SC)(?: Build|\) AppleWebKit)
+; {0,2}(ISW12HT)(?: Build|\) AppleWebKit)
+; {0,2}(ISW13HT)(?: Build|\) AppleWebKit)
+; {0,2}(ISW?[0-9]{2}[A-Z]{0,2})(?: Build|\) AppleWebKit)
+; {0,2}(INFOBAR [^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(JOYPAD|Joypad)[ _]([^;/]+?)(?: Build|\) AppleWebKit)
+(?i); {0,2}(Vox|VOX|Arc|K080)(?: Build|\) AppleWebKit)
+\b(Kobo Touch)\b
+(?i); {0,2}(K-Touch)[ _]([^;/]+?)(?: Build|\) AppleWebKit)
+(?i); {0,2}((?:EV|KM)-S[0-9]+[A-Z]?)(?: Build|\) AppleWebKit)
+; {0,2}(Zio|Hydro|Torque|Event|EVENT|Echo|Milano|Rise|URBANO PROGRESSO|WX04K|WX06K|WX10K|KYL21|101K|C5[12][0-9]{2})(?: Build|\) AppleWebKit)
+(?i); {0,2}(?:LAVA[ _]|)IRIS[ _\-]?([^/;\)]+) {0,2}(?:;|\)|Build)
+; {0,2}LAVA[ _]([^;/]+) Build
+; {0,2}(?:(Aspire A1)|(?:LEMON|Lemon)[ _]([^;/]+))_?(?: Build|\) AppleWebKit)
+; {0,2}(TAB-1012)(?: Build|\) AppleWebKit)
+; Lenco ([^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(A1_07|A2107A-H|S2005A-H|S1-37AH0) Build
+; {0,2}(Idea[Tp]ab)[ _]([^;/]+);? Build
+; {0,2}(Idea(?:Tab|pad)) ?([^;/]+) Build
+; {0,2}(ThinkPad) ?(Tablet) Build/
+; {0,2}(?:LNV-|)(?:=?[Ll]enovo[ _\-]?|LENOVO[ _])(.+?)(?:Build|[;/\)])
+[;,] (?:Vodafone |)(SmartTab) ?(II) ?([0-9]+) Build/
+; {0,2}(?:Ideapad |)K1 Build/
+; {0,2}(3GC101|3GW10[01]|A390) Build/
+\b(?:Lenovo|LENOVO)+[ _\-]?([^,;:/ ]+)
+; {0,2}(MFC[0-9]+)[A-Z]{2}([^;,/]*),?(?: Build|\) AppleWebKit)
+; {0,2}(E[34][0-9]{2}|LS[6-8][0-9]{2}|VS[6-9][0-9]+[^;/]{1,30}|Nexus 4|Nexus 5X?|GT540f?|Optimus (?:2X|G|4X HD)|OptimusX4HD) {0,2}(?:Build|;)
+[;:] {0,2}(L-[0-9]+[A-Z]|LGL[0-9]+[A-Z]?)(?:/V[0-9]+|) {0,2}(?:Build|[;\)])
+; {0,2}(LG-)([A-Z]{1,2}[0-9]{2,}[^,;/\)\(]*?)(?:Build| V[0-9]+|[,;/\)\(]|$)
+; {0,2}(LG[ \-]|LG)([^;/]+)[;/]? Build
+^(LG)-([^;/]+)/ Mozilla/.*; Android
+(Web0S); Linux/(SmartTV)
+; {0,2}((?:SMB|smb)[^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(?:Malata|MALATA) ([^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(MS[45][0-9]{3}|MID0[568][NS]?|MID[1-9]|MID[78]0[1-9]|MID970[1-9]|MID100[1-9])(?: Build|\) AppleWebKit)
+; {0,2}(M1052|M806|M9000|M9100|M9701|MID100|MID120|MID125|MID130|MID135|MID140|MID701|MID710|MID713|MID727|MID728|MID731|MID732|MID733|MID735|MID736|MID737|MID760|MID800|MID810|MID820|MID830|MID833|MID835|MID860|MID900|MID930|MID933|MID960|MID980)(?: Build|\) AppleWebKit)
+; {0,2}(GenxDroid7|MSD7.*?|AX[0-9].*?|Tab 701|Tab 722)(?: Build|\) AppleWebKit)
+; {0,2}(M-PP[^;/]{1,30}|PhonePad ?[0-9]{2,}[^;/]{1,30}?)(?: Build|\) AppleWebKit)
+; {0,2}(M-MP[^;/]{1,30}|SmartPad ?[0-9]{2,}[^;/]{1,30}?)(?: Build|\) AppleWebKit)
+(?i); {0,2}(?:MD_|)LIFETAB[ _]([^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}MEDION ([^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(M030|M031|M035|M040|M065|m9)(?: Build|\) AppleWebKit)
+; {0,2}(?:meizu_|MEIZU )(.+?) {0,2}(?:Build|[;\)])
+Quest 3
+Quest 2
+Quest Pro
+Quest
+(?i); {0,2}(?:Micromax[ _](A111|A240)|(A111|A240)) Build
+(?i); {0,2}Micromax[ _](A[0-9]{2,3}[^;/]*) Build
+(?i); {0,2}(A[0-9]{2}|A[12][0-9]{2}|A90S|A110Q) Build
+(?i); {0,2}Micromax[ _](P[0-9]{3}[^;/]*) Build
+(?i); {0,2}(P[0-9]{3}|P[0-9]{3}\(Funbook\)) Build
+(?i); {0,2}(MITO)[ _\-]?([^;/]+?)(?: Build|\) AppleWebKit)
+(?i); {0,2}(Cynus)[ _](F5|T[0-9]|.+?) {0,2}(?:Build|[;/\)])
+(?i); {0,2}(MODECOM |)(FreeTab) ?([^;/]+?)(?: Build|\) AppleWebKit)
+(?i); {0,2}(MODECOM )([^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(MZ[0-9]{3}\+?|MZ[0-9]{3} 4G|Xoom|XOOM[^;/]*) Build
+; {0,2}(Milestone )(XT[^;/]*) Build
+(?i); {0,2}(Motoroi ?x|Droid X|DROIDX) Build
+; {0,2}(Droid[^;/]*|DROID[^;/]*|Milestone[^;/]*|Photon|Triumph|Devour|Titanium) Build
+; {0,2}(A555|A85[34][^;/]*|A95[356]|ME[58][0-9]{2}\+?|ME600|ME632|ME722|MB[0-9]{3}\+?|MT680|MT710|MT870|MT887|MT917|WX435|WX453|WX44[25]|XT[0-9]{3,4}[A-Z\+]*|CL[iI]Q|CL[iI]Q XT) Build
+; {0,2}(Motorola MOT-|Motorola[ _\-]|MOT\-?)([^;/]+) Build
+; {0,2}(Moto[_ ]?|MOT\-)([^;/]+) Build
+; {0,2}((?:MP[DQ]C|MPG[0-9]{1,4}|MP[0-9]{3,4}|MID(?:(?:10[234]|114|43|7[247]|8[24]|7)C|8[01]1))[^;/]*)(?: Build|\) AppleWebKit)
+(?i); {0,2}(?:MSI[ _]|)(Primo[0-9]+|Enjoy[ _\-][^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}Multilaser[ _]([^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(My)[_]?(Pad)[ _]([^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(My)\|?(Phone)[ _]([^;/]+?)(?: Build|\) AppleWebKit)
+(?i); {0,2}(A[0-9]+)[ _](Duo|)(?: Build|\) AppleWebKit)
+; {0,2}(myTab[^;/]*)(?: Build|\) AppleWebKit)
+; {0,2}(NABI2?-)([^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(N-[0-9]+[CDE])(?: Build|\) AppleWebKit)
+; ?(NEC-)(.*?)(?: Build|\) AppleWebKit)
+; {0,2}(LT-NA7)(?: Build|\) AppleWebKit)
+; {0,2}(NXM[0-9]+[A-Za-z0-9_]{0,50}|Next[0-9][A-Za-z0-9_ \-]{0,50}|NEXT[0-9][A-Za-z0-9_ \-]{0,50}|Nextbook [A-Za-z0-9_ ]{0,50}|DATAM803HC|M805)(?: Build|[\);])
+(?i); {0,2}(Nokia)([ _\-]{0,5})([^;/]{0,50}) Build
+; {0,2}(TA\-[0-9]{4})(?: Build|\) AppleWebKit)
+; {0,2}(Nook ?|Barnes & Noble Nook |BN )([^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(NOOK |)(BNRV200|BNRV200A|BNTV250|BNTV250A|BNTV400|BNTV600|LogicPD Zoom2)(?: Build|\) AppleWebKit)
+; Build/(Nook)
+; {0,2}(OP110|OliPad[^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}OMEGA[ _\-](MID[^;/]+?)(?: Build|\) AppleWebKit)
+^(MID7500|MID[0-9]+) Mozilla/5\.0 \(iPad;
+; {0,2}((?:CIUS|cius)[^;/]*)(?: Build|\) AppleWebKit)
+; {0,2}(Find ?(?:5|7a)|R8[012][0-9]{1,2}|T703[0-9]?|U70[0-9]{1,2}T?|X90[0-9]{1,2}|[AFR][0-9]{1,2}[a-z]{1,2})(?: Build|\) AppleWebKit)
+; {0,2}OPPO ?([^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(CPH[0-9]{1,4}|RMX[0-9]{1,4}|P[A-Z]{3}[0-9]{2})(?: Build|\) AppleWebKit)
+; {0,2}(A1601)(?: Build|\) AppleWebKit)
+; {0,2}(?:Odys\-|ODYS\-|ODYS )([^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(SELECT) ?(7)(?: Build|\) AppleWebKit)
+; {0,2}(PEDI)_(PLUS)_(W)(?: Build|\) AppleWebKit)
+; {0,2}(AEON|BRAVIO|FUSION|FUSION2IN1|Genio|EOS10|IEOS[^;/]*|IRON|Loox|LOOX|LOOX Plus|Motion|NOON|NOON_PRO|NEXT|OPOS|PEDI[^;/]*|PRIME[^;/]*|STUDYTAB|TABLO|Tablet-PC-4|UNO_X8|XELIO[^;/]*|Xelio ?[0-9]+ ?[Pp]ro|XENO10|XPRESS PRO)(?: Build|\) AppleWebKit)
+; (ONE [a-zA-Z][0-9]+)(?: Build|;? {0,2}\) AppleWebKit)
+; (ONEPLUS [a-zA-Z][0-9]+)(?: Build|;? {0,2}\) AppleWebKit)
+; {0,2}(HD1903|GM1917|IN2025|LE2115|LE2127|HD1907|BE2012|BE2025|BE2026|BE2028|BE2029|DE2117|DE2118|EB2101|GM1900|GM1910|GM1915|HD1905|HD1925|IN2015|IN2017|IN2019|KB2005|KB2007|LE2117|LE2125|BE2015|GM1903|HD1900|HD1901|HD1910|HD1913|IN2010|IN2013|IN2020|LE2111|LE2120|LE2121|LE2123|BE2011|IN2023|KB2003|LE2113|NE2215|DN2101)(?: Build|\) AppleWebKit)
+; (OnePlus[ a-zA-z0-9]{0,50});((?: Build|.{0,50}\) AppleWebKit))
+; (OnePlus[ a-zA-z0-9]{0,50})((?: Build|\) AppleWebKit))
+; {0,2}(TP-[0-9]+)(?: Build|\) AppleWebKit)
+; {0,2}(G100W?)(?: Build|\) AppleWebKit)
+; {0,2}(Panasonic)[_ ]([^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(FZ-A1B|JT-B1)(?: Build|\) AppleWebKit)
+; {0,2}(dL1|DL1)(?: Build|\) AppleWebKit)
+; {0,2}(SKY[ _]|)(IM\-[AT][0-9]{3}[^;/]+).{0,30} Build/
+; {0,2}((?:ADR8995|ADR910L|ADR930L|ADR930VW|PTL21|P8000)(?: 4G|)) Build/
+; {0,2}Pantech([^;/]{1,30}).*? Build/
+(?i); {0,2}(papyre)[ _\-]([^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(?:Touchlet )?(X10\.[^;/]+?)(?: Build|\) AppleWebKit)
+; PHICOMM (i800)(?: Build|\) AppleWebKit)
+; PHICOMM ([^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(FWS[0-9]{3}[^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(D633|D822|D833|T539|T939|V726|W335|W336|W337|W3568|W536|W5510|W626|W632|W6350|W6360|W6500|W732|W736|W737|W7376|W820|W832|W8355|W8500|W8510|W930)(?: Build|\) AppleWebKit)
+; {0,2}(?:Philips|PHILIPS)[ _]([^;/]+?)(?: Build|\) AppleWebKit)
+Android 4\..*; {0,2}(M[12356789]|U[12368]|S[123])\ ?(pro)?(?: Build|\) AppleWebKit)
+; {0,2}(MOMO[^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(?:Polaroid[ _]|)((?:MIDC[0-9]{3,}|PMID[0-9]{2,}|PTAB[0-9]{3,})[^;/]{0,30}?)(\/[^;/]{0,30}|)(?: Build|\) AppleWebKit)
+; {0,2}(?:Polaroid )(Tablet)(?: Build|\) AppleWebKit)
+; {0,2}(POMP)[ _\-](.+?) {0,2}(?:Build|[;/\)])
+; {0,2}(TB07STA|TB10STA|TB07FTA|TB10FTA)(?: Build|\) AppleWebKit)
+; {0,2}(?:Positivo |)((?:YPY|Ypy)[^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(MOB-[^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}POV[ _\-]([^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}((?:TAB-PLAYTAB|TAB-PROTAB|PROTAB|PlayTabPro|Mobii[ _\-]|TAB-P)[^;/]*)(?: Build|\) AppleWebKit)
+; {0,2}(?:Prestigio |)((?:PAP|PMP)[0-9][^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(PLT[0-9]{4}.*?)(?: Build|\) AppleWebKit)
+; {0,2}(A2|A5|A8|A900)_?(Classic|)(?: Build|\) AppleWebKit)
+; {0,2}(Q[Mm]obile)_([^_]+)_([^_]+?)(?: Build|\) AppleWebKit)
+; {0,2}(Q\-?[Mm]obile)[_ ](A[^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(Q\-Smart)[ _]([^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(Q\-?[Mm]obile)[ _\-](S[^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(TA1013)(?: Build|\) AppleWebKit)
+; (RCT[A-Za-z0-9_]+)(?: Build|\) AppleWebKit)
+; RCA ([A-Za-z0-9_]+)(?: Build|\) AppleWebKit)
+; {0,2}(RK[0-9]+),?(?: Build|\) AppleWebKit)
+ Build/(RK[0-9]+)
+; {0,2}(SAMSUNG |Samsung |)((?:Galaxy (?:Note II|S[0-9])|GT-I9082|GT-I9205|GT-N7[0-9]{3}|SM-N9005)[^;/]*)\/?[^;/]{0,50} Build/
+; {0,2}(Google |)(Nexus [Ss](?: 4G|)) Build/
+; {0,2}(SAMSUNG |Samsung )([^\/]{0,50})\/[^ ]{0,50} Build/
+; {0,2}(Galaxy(?: Ace| Nexus| S ?II+|Nexus S| with MCR 1.2| Mini Plus 4G|)) Build/
+; {0,2}(SAMSUNG[ _\-]|)(?:SAMSUNG[ _\-])([^;/]+) Build
+; {0,2}(SAMSUNG-|)(GT\-[BINPS][0-9]{4}[^\/]{0,50})(\/[^ ]{0,50}) Build
+(?:; {0,2}|^)((?:GT\-[BIiNPS][0-9]{4}|I9[0-9]{2}0[A-Za-z\+]?\b)[^;/\)]*?)(?:Build|Linux|MIUI|[;/\)])
+; (SAMSUNG-)([A-Za-z0-9\-]{0,50}).* Build/
+; {0,2}((?:SCH|SGH|SHV|SHW|SPH|SC|SM)\-[A-Za-z0-9 ]{1,50})(/?[^ ]*|) Build
+; {0,2}((?:SC)\-[A-Za-z0-9 ]{1,50})(/?[^ ]*|)\)
+ ((?:SCH)\-[A-Za-z0-9 ]{1,50})(/?[^ ]*|) Build
+; {0,2}(Behold ?(?:2|II)|YP\-G[^;/]+|EK-GC100|SCL21|I9300) Build
+; {0,2}((?:SCH|SGH|SHV|SHW|SPH|SC|SM)\-[A-Za-z0-9]{5,6})[\)]
+; {0,2}(SH\-?[0-9][0-9][^;/]+|SBM[0-9][^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(SHARP[ -])([^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(SPX[_\-][0-9][^;/]*)(?: Build|\) AppleWebKit)
+; {0,2}(SX7\-PEARL\.GmbH)(?: Build|\) AppleWebKit)
+; {0,2}(SP[T]?\-[0-9]{2}[^;/]*)(?: Build|\) AppleWebKit)
+; {0,2}(SK\-.*?)(?: Build|\) AppleWebKit)
+; {0,2}(?:SKYTEX|SX)-([^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(IMAGINE [^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(SmartQ) ?([^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(WF7C|WF10C|SBT[^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(SBM(?:003SH|005SH|006SH|007SH|102SH)) Build
+; {0,2}(003P|101P|101P11C|102P) Build
+; {0,2}(00[0-9]Z) Build/
+; HTC(X06HT) Build
+; {0,2}(001HT|X06HT) Build
+; {0,2}(201M) Build
+; {0,2}(ST[0-9]{4}.*)Build/ST
+; {0,2}(ST[0-9]{4}.*?)(?: Build|\) AppleWebKit)
+; {0,2}(Sony ?Ericsson ?)([^;/]+) Build
+; {0,2}((?:SK|ST|E|X|LT|MK|MT|WT)[0-9]{2}[a-z0-9]*(?:-o|)|R800i|U20i) Build
+(?i); {0,2}(Xperia (?:A8|Arc|Acro|Active|Live with Walkman|Mini|Neo|Play|Pro|Ray|X[0-9]+)[^;/]{0,50}) Build
+; Sony (Tablet[^;/]+?)(?: Build|\) AppleWebKit)
+; Sony ([^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(Sony)([A-Za-z0-9\-]+)(?: Build|\) AppleWebKit)
+; {0,2}(Xperia [^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(C(?:1[0-9]|2[0-9]|53|55|6[0-9])[0-9]{2}|D[25][0-9]{3}|D6[56][0-9]{2})(?: Build|\) AppleWebKit)
+; {0,2}(SGP[0-9]{3}|SGPT[0-9]{2})(?: Build|\) AppleWebKit)
+; {0,2}(NW-Z1000Series)(?: Build|\) AppleWebKit)
+PLAYSTATION 3
+(PlayStation (?:Portable|Vita|[0-9]+))
+; {0,2}((?:CSL_Spice|Spice|SPICE|CSL)[ _\-]?|)([Mm][Ii])([ _\-]|)([0-9]{3}[^;/]*)(?: Build|\) AppleWebKit)
+; {0,2}(Sprint )(.+?) {0,2}(?:Build|[;/])
+\b(Sprint)[: ]([^;,/ ]+)
+; {0,2}(TAGI[ ]?)(MID) ?([^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(Oyster500|Opal 800)(?: Build|\) AppleWebKit)
+; {0,2}(TECNO[ _])([^;/]+?)(?: Build|\) AppleWebKit)
+(?i); {0,2}Android for (Telechips|Techvision) ([^ ]+) 
+; {0,2}(T-Hub2)(?: Build|\) AppleWebKit)
+; {0,2}(PAD) ?(100[12])(?: Build|\) AppleWebKit)
+; {0,2}(T[BM]-[0-9]{3}[^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(tolino [^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}Build/.* (TOLINO_BROWSER)
+; {0,2}(?:CJ[ -])?(ThL|THL)[ -]([^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(T100|T200|T5|W100|W200|W8s)(?: Build|\) AppleWebKit)
+; {0,2}(T-Mobile[ _]G2[ _]Touch) Build
+; {0,2}(T-Mobile[ _]G2) Build
+; {0,2}(T-Mobile myTouch Q) Build
+; {0,2}(T-Mobile myTouch) Build
+; {0,2}(T-Mobile_Espresso) Build
+; {0,2}(T-Mobile G1) Build
+\b(T-Mobile ?|)(myTouch)[ _]?([34]G)[ _]?([^\/]*) (?:Mozilla|Build)
+\b(T-Mobile)_([^_]+)_(.*) Build
+\b(T-Mobile)[_ ]?(.*?)Build
+ (ATP[0-9]{4})(?: Build|\) AppleWebKit)
+(?i) ?(TOOKY)[ _\-]([^;/]+) ?(?:Build|;)
+\b(TOSHIBA_AC_AND_AZ|TOSHIBA_FOLIO_AND_A|FOLIO_AND_A)
+; {0,2}([Ff]olio ?100)(?: Build|\) AppleWebKit)
+; {0,2}(AT[0-9]{2,3}(?:\-A|LE\-A|PE\-A|SE|a|)|AT7-A|AT1S0|Hikari-iFrame/WDPF-[^;/]+|THRiVE|Thrive)(?: Build|\) AppleWebKit)
+; {0,2}(TM-MID[0-9]+[^;/]{1,50}|TOUCHMATE|MID-750)(?: Build|\) AppleWebKit)
+; {0,2}(TM-SM[0-9]+[^;/]{1,50}?)(?: Build|\) AppleWebKit)
+; {0,2}(A10 [Bb]asic2?)(?: Build|\) AppleWebKit)
+(?i); {0,2}(TREQ[ _\-])([^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(X-?5|X-?3)(?: Build|\) AppleWebKit)
+; {0,2}(A502\+?|A936|A603|X1|X2)(?: Build|\) AppleWebKit)
+; thor Build/
+; Thor (E)? Build/
+; Apollo Lite Build/
+(?i)(TOUCH(?:TAB|PAD).+?)(?: Build|\) AppleWebKit)
+(VERTU) ([^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(Videocon)[ _\-]([^;/]+?) {0,2}(?:Build|;)
+ (VT[0-9]{2}[A-Za-z]*)(?: Build|\) AppleWebKit)
+; {0,2}((?:ViewPad|ViewPhone|VSD)[^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(ViewSonic-)([^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(GTablet.*?)(?: Build|\) AppleWebKit)
+; {0,2}([Vv]ivo)[ _]([^;/]+?)(?: Build|\) AppleWebKit)
+(Vodafone) (.*?)(?: Build|\) AppleWebKit)
+(?i); {0,2}(?:Walton[ _\-]|)(Primo[ _\-][^;/]+?)(?: Build|\) AppleWebKit)
+(?i); {0,2}(?:WIKO[ \-]|)(CINK\+?|BARRY|BLOOM|DARKFULL|DARKMOON|DARKNIGHT|DARKSIDE|FIZZ|HIGHWAY|IGGY|OZZY|RAINBOW|STAIRWAY|SUBLIM|WAX|CINK [^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}WellcoM-([^;/]+?)(?: Build|\) AppleWebKit)
+(?:(WeTab)-Browser|; (wetab) Build)
+; {0,2}(AT-AS[^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(?:Woxter|Wxt) ([^;/]+?)(?: Build|\) AppleWebKit)
+; {0,2}(?:Xenta |Luna |)(TAB[234][0-9]{2}|TAB0[78]-[0-9]{3}|TAB0?9-[0-9]{3}|TAB1[03]-[0-9]{3}|SMP[0-9]{2}-[0-9]{3})(?: Build|\) AppleWebKit)
+; {0,2}([A-Z]{2,4})(M[0-9]{3,}[A-Z]{2})([^;\)\/]*)(?: Build|[;\)])
+; {0,2}((Mi|MI|HM|MI-ONE|Redmi)[ -](NOTE |Note |)[^;/]*) (Build|MIUI)/
+; {0,2}((Mi|MI|HM|MI-ONE|Redmi)[ -](NOTE |Note |)[^;/\)]*)
+; {0,2}(MIX) (Build|MIUI)/
+; {0,2}((MIX) ([^;/]*)) (Build|MIUI)/
+(?i); {0,2}XOLO[ _]([^;/]{0,30}tab.{0,30})(?: Build|\) AppleWebKit)
+(?i); {0,2}XOLO[ _]([^;/]+?)(?: Build|\) AppleWebKit)
+(?i); {0,2}(q[0-9]0{2,3}[a-z]?)(?: Build|\) AppleWebKit)
+; {0,2}(PAD ?[79][0-9]+[^;/]{0,50}|TelePAD[0-9]+[^;/])(?: Build|\) AppleWebKit)
+; {0,2}(?:(?:ZOPO|Zopo)[ _]([^;/]+?)|(ZP ?(?:[0-9]{2}[^;/]+|C2))|(C[2379]))(?: Build|\) AppleWebKit)
+; {0,2}(ZiiLABS) (Zii[^;/]*)(?: Build|\) AppleWebKit)
+; {0,2}(Zii)_([^;/]*)(?: Build|\) AppleWebKit)
+; {0,2}(ARIZONA|(?:ATLAS|Atlas) W|D930|Grand (?:[SX][^;]*?|Era|Memo[^;]*?)|JOE|(?:Kis|KIS)\b[^;]*?|Libra|Light [^;]*?|N8[056][01]|N850L|N8000|N9[15][0-9]{2}|N9810|NX501|Optik|(?:Vip )Racer[^;]*?|RacerII|RACERII|San Francisco[^;]*?|V9[AC]|V55|V881|Z[679][0-9]{2}[A-z]?)(?: Build|\) AppleWebKit)
+; {0,2}([A-Z][0-9]+)_USA_[^;]*(?: Build|\) AppleWebKit)
+; {0,2}(SmartTab[0-9]+)[^;]{0,50}(?: Build|\) AppleWebKit)
+; {0,2}(?:Blade|BLADE|ZTE-BLADE)([^;/]*)(?: Build|\) AppleWebKit)
+; {0,2}(?:Skate|SKATE|ZTE-SKATE)([^;/]*)(?: Build|\) AppleWebKit)
+; {0,2}(Orange |Optimus )(Monte Carlo|San Francisco)(?: Build|\) AppleWebKit)
+; {0,2}(?:ZXY-ZTE_|ZTE\-U |ZTE[\- _]|ZTE-C[_ ])([^;/]+?)(?: Build|\) AppleWebKit)
+; (BASE) (lutea|Lutea 2|Tab[^;]*?)(?: Build|\) AppleWebKit)
+(?i); (Avea inTouch 2|soft stone|tmn smart a7|Movistar[ _]Link)(?: Build|\) AppleWebKit)
+; {0,2}(vp9plus)\)
+; ?(Cloud[ _]Z5|z1000|Z99 2G|z99|z930|z999|z990|z909|Z919|z900)(?: Build|\) AppleWebKit)
+; ?(KFOT|Kindle Fire) Build\b
+; ?(KFOTE|Amazon Kindle Fire2) Build\b
+; ?(KFTT) Build\b
+; ?(KFJWI) Build\b
+; ?(KFJWA) Build\b
+; ?(KFSOWI) Build\b
+; ?(KFTHWI) Build\b
+; ?(KFTHWA) Build\b
+; ?(KFAPWI) Build\b
+; ?(KFAPWA) Build\b
+; ?Amazon ([^;/]+) Build\b
+; ?(Kindle) Build\b
+; ?(Silk)/([0-9]+)\.([0-9]+)(?:\.([0-9\-]+)|) Build\b
+ (Kindle)/([0-9]+\.[0-9]+)
+ (Silk|Kindle)/([0-9]+)\.
+(sprd)\-([^/]{1,50})/
+; {0,2}(H[0-9]{2}00\+?) Build
+; {0,2}(iphone|iPhone5) Build/
+; {0,2}(e[0-9]{4}[a-z]?_?v[0-9]+|v89_[^;/]+)[^;/]{1,30} Build/
+\bUSCC[_\-]?([^ ;/\)]+)
+Windows Phone [^;]{1,30}; .*?IEMobile/[^;\)]+[;\)] ?(?:ARM; ?Touch; ?|Touch; ?|)(?:ALCATEL)[^;]*; {0,2}([^;,\)]+)
+Windows Phone [^;]{1,30}; .*?IEMobile/[^;\)]+[;\)] ?(?:ARM; ?Touch; ?|Touch; ?|WpsLondonTest; ?|)(?:ASUS|Asus)[^;]*; {0,2}([^;,\)]+)
+Windows Phone [^;]{1,30}; .*?IEMobile/[^;\)]+[;\)] ?(?:ARM; ?Touch; ?|Touch; ?|)(?:DELL|Dell)[^;]*; {0,2}([^;,\)]+)
+Windows Phone [^;]{1,30}; .*?IEMobile/[^;\)]+[;\)] ?(?:ARM; ?Touch; ?|Touch; ?|WpsLondonTest; ?|)(?:HTC|Htc|HTC_blocked[^;]*)[^;]*; {0,2}(?:HTC|)([^;,\)]+)
+Windows Phone [^;]{1,30}; .*?IEMobile/[^;\)]+[;\)] ?(?:ARM; ?Touch; ?|Touch; ?|)(?:HUAWEI)[^;]*; {0,2}(?:HUAWEI |)([^;,\)]+)
+Windows Phone [^;]{1,30}; .*?IEMobile/[^;\)]+[;\)] ?(?:ARM; ?Touch; ?|Touch; ?|)(?:LG|Lg)[^;]*; {0,2}(?:LG[ \-]|)([^;,\)]+)
+Windows Phone [^;]{1,30}; .*?IEMobile/[^;\)]+[;\)] ?(?:ARM; ?Touch; ?|Touch; ?|)(?:rv:11; |)(?:NOKIA|Nokia)[^;]*; {0,2}(?:NOKIA ?|Nokia ?|LUMIA ?|[Ll]umia ?|)([0-9]{3,10}[^;\)]*)
+Windows Phone [^;]{1,30}; .*?IEMobile/[^;\)]+[;\)] ?(?:ARM; ?Touch; ?|Touch; ?|)(?:NOKIA|Nokia)[^;]*; {0,2}(RM-[0-9]{3,})
+(?:Windows Phone [^;]{1,30}; .*?IEMobile/[^;\)]+[;\)]|WPDesktop;) ?(?:ARM; ?Touch; ?|Touch; ?|)(?:NOKIA|Nokia)[^;]*; {0,2}(?:NOKIA ?|Nokia ?|LUMIA ?|[Ll]umia ?|)([^;\)]+)
+Windows Phone [^;]{1,30}; .*?IEMobile/[^;\)]+[;\)] ?(?:ARM; ?Touch; ?|Touch; ?|)(?:Microsoft(?: Corporation|))[^;]*; {0,2}([^;,\)]+)
+Windows Phone [^;]{1,30}; .*?IEMobile/[^;\)]+[;\)] ?(?:ARM; ?Touch; ?|Touch; ?|WpsLondonTest; ?|)(?:SAMSUNG)[^;]*; {0,2}(?:SAMSUNG |)([^;,\.\)]+)
+Windows Phone [^;]{1,30}; .*?IEMobile/[^;\)]+[;\)] ?(?:ARM; ?Touch; ?|Touch; ?|WpsLondonTest; ?|)(?:TOSHIBA|FujitsuToshibaMobileCommun)[^;]*; {0,2}([^;,\)]+)
+Windows Phone [^;]{1,30}; .*?IEMobile/[^;\)]+[;\)] ?(?:ARM; ?Touch; ?|Touch; ?|WpsLondonTest; ?|)([^;]+); {0,2}([^;,\)]+)
+(?:^|; )SAMSUNG\-([A-Za-z0-9\-]{1,50}).* Bada/
+\(Mobile; ALCATEL ?(One|ONE) ?(Touch|TOUCH) ?([^;/]+?)(?:/[^;]+|); rv:[^\)]+\) Gecko/[^\/]+ Firefox/
+\(Mobile; (?:ZTE([^;]+)|(OpenC)); rv:[^\)]+\) Gecko/[^\/]+ Firefox/
+\(Mobile; ALCATEL([A-Za-z0-9\-]+); rv:[^\)]+\) Gecko/[^\/]+ Firefox/[^\/]+ KaiOS/
+\(Mobile; LYF\/([A-Za-z0-9\-]+)\/.*;.*rv:[^\)]+\) Gecko/[^\/]+ Firefox/[^\/]+ KAIOS/
+\(Mobile; Nokia_([A-Za-z0-9\-]+)_.+; rv:[^\)]+\) Gecko/[^\/]+ Firefox/[^\/]+ KAIOS/
+Nokia(N[0-9]+)([A-Za-z_\-][A-Za-z0-9_\-]*)
+(?:NOKIA|Nokia)(?:\-| {0,2})(?:([A-Za-z0-9]+)\-[0-9a-f]{32}|([A-Za-z0-9\-]+)(?:UCBrowser)|([A-Za-z0-9\-]+))
+Lumia ([A-Za-z0-9\-]+)
+\(Symbian; U; S60 V5; [A-z]{2}\-[A-z]{2}; (SonyEricsson|Samsung|Nokia|LG)([^;/]+?)\)
+\(Symbian(?:/3|); U; ([^;]+);
+BB10; ([A-Za-z0-9\- ]+)\)
+Play[Bb]ook.+RIM Tablet OS
+Black[Bb]erry ([0-9]+);
+Black[Bb]erry([0-9]+)
+Black[Bb]erry;
+(Pre|Pixi)/[0-9]+\.[0-9]+
+Palm([0-9]+)
+Treo([A-Za-z0-9]+)
+webOS.*(P160U(?:NA|))/([0-9]+).([0-9]+)
+(Touch[Pp]ad)/[0-9]+\.[0-9]+
+HPiPAQ([A-Za-z0-9]{1,20})/[0-9]+\.[0-9]+
+PDA; (PalmOS)/sony/model ([a-z]+)/Revision
+(Apple\s?TV)
+(QtCarBrowser)
+(iPhone|iPad|iPod)([0-9]+,[0-9]+)
+(iPad)(?:;| Simulator;)
+(iPod)(?:;| touch;| Simulator;)
+(iPhone)(?:;| Simulator;)
+(Watch)([0-9]+,[0-9]+)
+(Apple Watch)(?:;| Simulator;)
+(HomePod)(?:;| Simulator;)
+iPhone
+CFNetwork/.* Darwin/[0-9].*\(((?:Mac|iMac|PowerMac|PowerBook)[^0-9]*)([0-9]+)(?:,|%2C)([0-9]+)
+CFNetwork/.* Darwin/[0-9]+\.[0-9]+\.[0-9]+ \(x86_64\)
+CFNetwork/.* Darwin/[0-9]
+Outlook-(iOS)/[0-9]+\.[0-9]+\.prod\.iphone
+acer_([A-Za-z0-9]+)_
+(?:ALCATEL|Alcatel)-([A-Za-z0-9\-]+)
+(?:Amoi|AMOI)\-([A-Za-z0-9]+)
+(?:; |\/|^)((?:Transformer (?:Pad|Prime) |Transformer |PadFone[ _]?)[A-Za-z0-9]*)
+(?:asus.*?ASUS|Asus|ASUS|asus)[\- ;]*((?:Transformer (?:Pad|Prime) |Transformer |Padfone |Nexus[ _]|)[A-Za-z0-9]+)
+(?:ASUS)_([A-Za-z0-9\-]+)
+\bBIRD[ \-\.]([A-Za-z0-9]+)
+\bDell ([A-Za-z0-9]+)
+DoCoMo/2\.0 ([A-Za-z0-9]+)
+^.{0,50}?([A-Za-z0-9]{1,30})_W;FOMA
+^.{0,50}?([A-Za-z0-9]{1,30});FOMA
+\b(?:HTC/|HTC/[a-z0-9]{1,20}/|)HTC[ _\-;]? {0,2}(.*?)(?:-?Mozilla|fingerPrint|[;/\(\)]|$)
+Huawei([A-Za-z0-9]+)
+HUAWEI-([A-Za-z0-9]+)
+HUAWEI ([A-Za-z0-9\-]+)
+vodafone([A-Za-z0-9]+)
+i\-mate ([A-Za-z0-9]+)
+Kyocera\-([A-Za-z0-9]+)
+KWC\-([A-Za-z0-9]+)
+Lenovo[_\-]([A-Za-z0-9]+)
+(HbbTV)/[0-9]+\.[0-9]+\.[0-9]+ \( ?;(LG)E ?;([^;]{0,30})
+(HbbTV)/1\.1\.1.*CE-HTML/1\.[0-9];(Vendor/|)(THOM[^;]*?)[;\s].{0,30}(LF[^;]+);?
+(HbbTV)(?:/1\.1\.1|) ?(?: \(;;;;;\)|); {0,2}CE-HTML(?:/1\.[0-9]|); {0,2}([^ ]{1,30}) ([^;]+);
+(HbbTV)/1\.1\.1 \(;;;;;\) Maple_2011
+(HbbTV)/[0-9]+\.[0-9]+\.[0-9]+ \([^;]{0,30}; ?(?:CUS:([^;]*)|([^;]+)) ?; ?([^;]{0,30})
+(HbbTV)/[0-9]+\.[0-9]+\.[0-9]+
+LGE; (?:Media\/|)([^;]*);[^;]*;[^;]*;?\); "?LG NetCast(\.TV|\.Media|)-[0-9]+
+InettvBrowser/[0-9]{1,30}\.[0-9A-Z]{1,30} \([^;]*;(Sony)([^;]*);[^;]*;[^\)]{0,10}\)
+InettvBrowser/[0-9]{1,30}\.[0-9A-Z]{1,30} \([^;]*;([^;]*);[^;]*;[^\)]{0,10}\)
+(?:InettvBrowser|TSBNetTV|NETTV|HBBTV)
+Series60/[0-9]\.[0-9] (LG)[\-]?([A-Za-z0-9 \-]+)
+\b(?:LGE[ \-]LG\-(?:AX|)|LGE |LGE?-LG|LGE?[ \-]|LG[ /\-]|lg[\-])([A-Za-z0-9]+)\b
+(?:^LG[\-]?|^LGE[\-/]?)([A-Za-z]+[0-9]+[A-Za-z]*)
+^LG([0-9]+[A-Za-z]*)
+(KIN\.[^ ]+) ([0-9]+)\.([0-9]+)
+(?:MSIE|XBMC).*\b(Xbox)\b
+; ARM; Trident/6\.0; Touch[\);]
+Motorola\-([A-Za-z0-9]+)
+MOTO\-([A-Za-z0-9]+)
+MOT\-([A-z0-9][A-z0-9\-]*)
+; (moto[ a-zA-z0-9()]{0,50});((?: Build|.{0,50}\) AppleWebKit))
+; {0,2}(moto)(.{0,50})(?: Build|\) AppleWebKit)
+Nintendo WiiU
+Nintendo (Switch|DS|3DS|DSi|Wii);
+(?:Pantech|PANTECH)[ _-]?([A-Za-z0-9\-]+)
+Philips([A-Za-z0-9]+)
+Philips ([A-Za-z0-9]+)
+(SMART-TV); .* Tizen 
+SymbianOS/9\.[0-9].* Samsung[/\-]([A-Za-z0-9 \-]+)
+(Samsung)(SGH)(i[0-9]+)
+SAMSUNG-ANDROID-MMS/([^;/]+)
+(?i)SAMSUNG(?:; |[ -/])([A-Za-z0-9\-]+)
+(Dreamcast)
+^SIE-([A-Za-z0-9]+)
+Softbank/[12]\.0/([A-Za-z0-9]+)
+SonyEricsson ?([A-Za-z0-9\-]+)
+Android [^;]+; ([^ ]+) (Sony)/
+(Sony)(?:BDP\/|\/|)([^ /;\)]+)[ /;\)]
+Puffin/[0-9\.]+IT
+Puffin/[0-9\.]+IP
+Puffin/[0-9\.]+AT
+Puffin/[0-9\.]+AP
+Android[\- ][0-9]+\.[0-9]+; [A-Za-z]{2}\-[A-Za-z]{0,2}; WOWMobile (.+)( Build[/ ]|\))
+Android[\- ][0-9]+\.[0-9]+\-update1; [A-Za-z]{2}\-[A-Za-z]{0,2} {0,2}; {0,2}(.+?)( Build[/ ]|\))
+Android[\- ][0-9]+(?:\.[0-9]+)(?:\.[0-9]+|); {0,2}[A-Za-z]{2}[_\-][A-Za-z]{0,2}\-? {0,2}; {0,2}(.+?)( Build[/ ]|\))
+Android[\- ][0-9]+(?:\.[0-9]+)(?:\.[0-9]+|); {0,2}[A-Za-z]{0,2}\- {0,2}; {0,2}(.+?)( Build[/ ]|\))
+Android[\- ][0-9]+(?:\.[0-9]+)(?:\.[0-9]+|); {0,2}[a-z]{0,2}[_\-]?[A-Za-z]{0,2};?( Build[/ ]|\))
+Android[\- ][0-9]+(?:\.[0-9]+)(?:\.[0-9]+|); {0,3}\-?[A-Za-z]{2}; {0,2}(.{1,50}?)( Build[/ ]|\))
+Android [0-9]+?(?:\.[0-9]+|)(?:\.[0-9]+|); ([^;]+?)(?: Build|\) AppleWebKit).+? Mobile Safari
+Android [0-9]+?(?:\.[0-9]+|)(?:\.[0-9]+|); ([^;]+?)(?: Build|\) AppleWebKit).+? Safari
+Android [0-9]+?(?:\.[0-9]+|)(?:\.[0-9]+|); ([^;]+?)(?: Build|\))
+(GoogleTV)
+(WebTV)/[0-9]+.[0-9]+
+^(Roku)/DVP-[0-9]+\.[0-9]+
+(?i)(Android 3\.[0-9]|Opera Tablet|Tablet; .+Firefox/|Android.*(?:Tab|Pad))
+(Symbian|\bS60(Version|V[0-9])|\bS60\b|\((Series 60|Windows Mobile|Palm OS|Bada); Opera Mini|Windows CE|Opera Mobi|BREW|Brew|Mobile; .+Firefox/|iPhone OS|Android|MobileSafari|Windows {0,2}Phone|\(webOS/|PalmOS)
+(?i)(hiptop|avantgo|plucker|xiino|blazer|elaine)
+(?i)^.*(bot|BUbiNG|zao|borg|DBot|oegp|silk|Xenu|zeal|^NING|CCBot|crawl|htdig|lycos|slurp|teoma|voila|yahoo|Sogou|CiBra|Nutch|^Java/|^JNLP/|Daumoa|Daum|Genieo|ichiro|larbin|pompos|Scrapy|snappy|speedy|spider|msnbot|msrbot|vortex|^vortex|crawler|favicon|indexer|Riddler|scooter|scraper|scrubby|WhatWeb|WinHTTP|bingbot|BingPreview|openbot|gigabot|furlbot|polybot|seekbot|^voyager|archiver|Icarus6j|mogimogi|Netvibes|blitzbot|altavista|charlotte|findlinks|Retreiver|TLSProber|WordPress|SeznamBot|ProoXiBot|wsr\-agent|Squrl Java|EtaoSpider|PaperLiBot|SputnikBot|A6\-Indexer|netresearch|searchsight|baiduspider|YisouSpider|ICC\-Crawler|http%20client|Python-urllib|dataparksearch|converacrawler|Screaming Frog|AppEngine-Google|YahooCacheSystem|fast\-webcrawler|Sogou Pic Spider|semanticdiscovery|Innovazion Crawler|facebookexternalhit|Google.*/\+/web/snippet|Google-HTTP-Java-Client|BlogBridge|IlTrovatore-Setaccio|InternetArchive|GomezAgent|WebThumbnail|heritrix|NewsGator|PagePeeker|Reaper|ZooShot|holmes|NL-Crawler|Pingdom|StatusCake|WhatsApp|masscan|Google Web Preview|Qwantify|Yeti|OgScrper|RecipeRadar|GPTBot|Google-InspectionTool)
+(?i)^(1207|3gso|4thp|501i|502i|503i|504i|505i|506i|6310|6590|770s|802s|a wa|acer|acs\-|airn|alav|asus|attw|au\-m|aur |aus |abac|acoo|aiko|alco|alca|amoi|anex|anny|anyw|aptu|arch|argo|bmobile|bell|bird|bw\-n|bw\-u|beck|benq|bilb|blac|c55/|cdm\-|chtm|capi|comp|cond|dall|dbte|dc\-s|dica|ds\-d|ds12|dait|devi|dmob|doco|dopo|dorado|el(?:38|39|48|49|50|55|58|68)|el[3456][0-9]{2}dual|erk0|esl8|ex300|ez40|ez60|ez70|ezos|ezze|elai|emul|eric|ezwa|fake|fly\-|fly_|g\-mo|g1 u|g560|gf\-5|grun|gene|go.w|good|grad|hcit|hd\-m|hd\-p|hd\-t|hei\-|hp i|hpip|hs\-c|htc |htc\-|htca|htcg)
+(?i)^(htcp|htcs|htct|htc_|haie|hita|huaw|hutc|i\-20|i\-go|i\-ma|i\-mobile|i230|iac|iac\-|iac/|ig01|im1k|inno|iris|jata|kddi|kgt|kgt/|kpt |kwc\-|klon|lexi|lg g|lg\-a|lg\-b|lg\-c|lg\-d|lg\-f|lg\-g|lg\-k|lg\-l|lg\-m|lg\-o|lg\-p|lg\-s|lg\-t|lg\-u|lg\-w|lg/k|lg/l|lg/u|lg50|lg54|lge\-|lge/|leno|m1\-w|m3ga|m50/|maui|mc01|mc21|mcca|medi|meri|mio8|mioa|mo01|mo02|mode|modo|mot |mot\-|mt50|mtp1|mtv |mate|maxo|merc|mits|mobi|motv|mozz|n100|n101|n102|n202|n203|n300|n302|n500|n502|n505|n700|n701|n710|nec\-|nem\-|newg|neon)
+(?i)^(netf|noki|nzph|o2 x|o2\-x|opwv|owg1|opti|oran|ot\-s|p800|pand|pg\-1|pg\-2|pg\-3|pg\-6|pg\-8|pg\-c|pg13|phil|pn\-2|pt\-g|palm|pana|pire|pock|pose|psio|qa\-a|qc\-2|qc\-3|qc\-5|qc\-7|qc07|qc12|qc21|qc32|qc60|qci\-|qwap|qtek|r380|r600|raks|rim9|rove|s55/|sage|sams|sc01|sch\-|scp\-|sdk/|se47|sec\-|sec0|sec1|semc|sgh\-|shar|sie\-|sk\-0|sl45|slid|smb3|smt5|sp01|sph\-|spv |spv\-|sy01|samm|sany|sava|scoo|send|siem|smar|smit|soft|sony|t\-mo|t218|t250|t600|t610|t618|tcl\-|tdg\-|telm|tim\-|ts70|tsm\-|tsm3|tsm5|tx\-9|tagt)
+(?i)^(talk|teli|topl|tosh|up.b|upg1|utst|v400|v750|veri|vk\-v|vk40|vk50|vk52|vk53|vm40|vx98|virg|vertu|vite|voda|vulc|w3c |w3c\-|wapj|wapp|wapu|wapm|wig |wapi|wapr|wapv|wapy|wapa|waps|wapt|winc|winw|wonu|x700|xda2|xdag|yas\-|your|zte\-|zeto|aste|audi|avan|blaz|brew|brvw|bumb|ccwa|cell|cldc|cmd\-|dang|eml2|fetc|hipt|http|ibro|idea|ikom|ipaq|jbro|jemu|jigs|keji|kyoc|kyok|libw|m\-cr|midp|mmef|moto|mwbp|mywa|newt|nok6|o2im|pant|pdxg|play|pluc|port|prox|rozo|sama|seri|smal|symb|treo|upsi|vx52|vx53|vx60|vx61|vx70|vx80|vx81|vx83|vx85|wap\-|webc|whit|wmlb|xda\-|xda_)
+^(Ice)$
+(?i)(wap[\-\ ]browser|maui|netfront|obigo|teleca|up\.browser|midp|Opera Mini)
+Mac OS
