@@ -215,11 +215,11 @@ type NodeSet<'a> = std::collections::HashSet<&'a Model>;
 /// Each unique node has a corresponding Entry that helps in passing
 /// the matching trigger information along the tree.
 #[derive(Default, Clone, Debug)]
-struct Entry {
+pub(crate) struct Entry {
     /// How many children should match before this node triggers the
     /// parent. For an atom and an OR node, this is 1 and for an AND
     /// node, it is the number of unique children.
-    propagate_up_at_count: usize,
+    pub(crate) propagate_up_at_count: usize,
 
     /// When this node is ready to trigger the parent, what are the indices
     /// of the parent nodes to trigger. The reason there may be more than
@@ -227,11 +227,11 @@ struct Entry {
     /// are two different nodes, but they share the atom 'def'. So when
     /// 'def' matches, it triggers two parents, corresponding to the two
     /// different OR nodes.
-    parents: Vec<usize>,
+    pub(crate) parents: Vec<usize>,
 
     /// When this node is ready to trigger the parent, what are the
     /// regexps that are triggered.
-    regexps: Vec<usize>,
+    pub(crate) regexps: Vec<usize>, // TODO: special case single regex?
 }
 
 pub struct Mapper {
@@ -239,21 +239,21 @@ pub struct Mapper {
     regexp_count: usize,
     /// Nodes formed by build, there is one node for each unique atom
     /// and each unique and/or node
-    entries: Vec<Entry>,
+    pub(crate) entries: Vec<Entry>,
     /// Indices of regexp which always make it through the filter
     /// (didn't find distinguishing literals in them)
-    unfiltered: Vec<usize>,
+    pub(crate) unfiltered: Vec<usize>,
     /// Atom index to entry id mapping
-    atom_to_entry: Vec<usize>,
+    pub(crate) atom_to_entry: Vec<usize>,
 }
 
 /// Scratchpads can hold all the necessary allocations of matching a regex-set. Scratchpads can
 /// be shared between regex-sets, but they will be expanded by each until they can hold the
 /// allocations of the largest regex-set they are used with.
 pub struct Scratchpad {
-    work: Vec<usize>,
-    regexps: Vec<usize>,
-    counts: Vec<usize>,
+    pub(crate) work: Vec<usize>,
+    pub(crate) regexps: Vec<usize>,
+    pub(crate) counts: Vec<usize>,
 }
 /// Instantiates a completely empty scratchpad, the scratchpad's buffers and structures will be
 /// allocated the first time it's used by a regex-set.
@@ -280,14 +280,13 @@ impl Scratchpad {
     pub(crate) fn into_iter(self) -> impl Iterator<Item = usize> {
         self.regexps.into_iter()
     }
-    pub(crate) fn iter(&self) -> impl Iterator<Item = &usize> {
+    pub fn iter(&self) -> impl Iterator<Item = &usize> {
         self.regexps.iter()
     }
 }
 
 impl Mapper {
-    // name is shit and also needs to see if we can generate stuff on the fly
-    pub fn atom_to_re(&self, scratch: &mut Scratchpad, atoms: impl IntoIterator<Item = usize>) {
+    pub fn prefilter(&self, scratch: &mut Scratchpad, atoms: impl IntoIterator<Item = usize>) {
         scratch.reset(self.regexp_count, self.entries.len());
 
         // initialise scratchpad from input atoms
@@ -305,7 +304,14 @@ impl Mapper {
         scratch.regexps.sort_unstable();
     }
 
-    fn propagate_match(&self, Scratchpad { work, counts, regexps }: &mut Scratchpad) {
+    pub(crate) fn propagate_match(
+        &self,
+        Scratchpad {
+            work,
+            counts,
+            regexps,
+        }: &mut Scratchpad,
+    ) {
         let mut i = 0;
         while let Some(&idx) = work.get(i) {
             i += 1;
@@ -326,7 +332,7 @@ impl Mapper {
 
     /// Instantiates a scratchpad structure sized for this mapper, such that it should not need to
     /// allocate if only used with this mapper in the future.
-    pub(crate) fn scratchpad(&self) -> Scratchpad {
+    pub fn scratchpad(&self) -> Scratchpad {
         let mut s = Scratchpad::default();
         s.reset(self.regexp_count, self.entries.len());
         s

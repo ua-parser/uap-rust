@@ -4,10 +4,12 @@
 
 use aho_corasick::AhoCorasick;
 
+pub mod explorer;
 pub mod mapper;
 pub mod model;
-pub use model::Error as ModelError;
+
 pub use crate::mapper::Scratchpad;
+pub use model::Error as ModelError;
 
 /// Builder for the regexes set
 pub struct Builder {
@@ -248,8 +250,13 @@ impl Builder {
         Ok(Regexes {
             regexes,
             mapper,
-            prefilter,
+            aho: prefilter,
         })
+    }
+
+    /// Build an [`explorer::Explorer`]
+    pub fn explore(self) -> Result<explorer::Explorer, BuildError> {
+        self.try_into()
     }
 }
 
@@ -264,7 +271,7 @@ impl Default for Builder {
 pub struct Regexes {
     regexes: Vec<regex::Regex>,
     mapper: mapper::Mapper,
-    prefilter: AhoCorasick,
+    aho: AhoCorasick,
 }
 
 impl Regexes {
@@ -281,15 +288,16 @@ impl Regexes {
     // - ratio of checked regexes to successes (cfg-gated)
     // - total / prefiltered (- unfiltered?) so atom size can be manipulated
     #[inline]
-    fn prefilter<'a>(&'a self, haystack: &'a str) -> impl Iterator<Item = usize> + 'a {
-        self.prefilter
+    fn matching_atoms<'a>(&'a self, haystack: &'a str) -> impl Iterator<Item = usize> + 'a {
+        self.aho
             .find_overlapping_iter(haystack)
             .map(|m| m.pattern().as_usize())
     }
 
     #[inline]
-    fn prefilter_scratchpad<'s>(&self, mut scratch: &'s mut Scratchpad, haystack: &str) {
-        self.mapper.atom_to_re(&mut scratch, self.prefilter(haystack));
+    fn prefilter(&self, scratch: &mut Scratchpad, haystack: &str) {
+        self.mapper
+            .prefilter(scratch, self.matching_atoms(haystack));
     }
 
     /// Returns *whether* any regex in the set matches the haystack.
@@ -299,11 +307,11 @@ impl Regexes {
     }
 
     /// Returns *whether* any regex in the set matches the haystack, without allocation
-    pub fn is_match_with_scratch(
-        &self, mut scratchpad: &mut Scratchpad, haystack: &str
-    ) -> bool {
-        self.prefilter_scratchpad(&mut scratchpad, haystack);
-        scratchpad.iter().any(|&idx| self.regexes[idx].is_match(haystack))
+    pub fn is_match_with_scratch(&self, scratchpad: &mut Scratchpad, haystack: &str) -> bool {
+        self.prefilter(scratchpad, haystack);
+        scratchpad
+            .iter()
+            .any(|&idx| self.regexes[idx].is_match(haystack))
     }
 
     /// Yields the regexes matching the haystack along with their
@@ -315,13 +323,11 @@ impl Regexes {
         haystack: &'a str,
     ) -> impl Iterator<Item = (usize, &'a regex::Regex)> + 'a {
         let mut scratchpad = self.scratchpad();
-        self.prefilter_scratchpad(&mut scratchpad, haystack);
-        scratchpad
-            .into_iter()
-            .filter_map(move |idx| {
-                let r = &self.regexes[idx];
-                r.is_match(haystack).then_some((idx, r))
-            })
+        self.prefilter(&mut scratchpad, haystack);
+        scratchpad.into_iter().filter_map(move |idx| {
+            let r = &self.regexes[idx];
+            r.is_match(haystack).then_some((idx, r))
+        })
     }
 
     /// Yields the regexes matching the haystack along with their index,
@@ -330,16 +336,14 @@ impl Regexes {
     /// The results are guaranteed to be returned in ascending order.
     pub fn matching_with_scratch<'a>(
         &'a self,
-        mut scratch: &'a mut Scratchpad,
+        scratch: &'a mut Scratchpad,
         haystack: &'a str,
     ) -> impl Iterator<Item = (usize, &'a regex::Regex)> + 'a {
-        self.prefilter_scratchpad(&mut scratch, haystack);
-        scratch
-            .iter()
-            .filter_map(move |&idx| {
-                let r = &self.regexes[idx];
-                r.is_match(haystack).then_some((idx, r))
-            })
+        self.prefilter(scratch, haystack);
+        scratch.iter().filter_map(move |&idx| {
+            let r = &self.regexes[idx];
+            r.is_match(haystack).then_some((idx, r))
+        })
     }
 
     /// Returns a reference to all the regexes in the set.
@@ -356,7 +360,7 @@ mod test {
     #[test]
     fn empty_filter() {
         let f = Builder::new().build().unwrap();
-        assert_eq!(f.prefilter("0123").collect_vec(), vec![]);
+        assert_eq!(f.matching_atoms("0123").collect_vec(), vec![]);
 
         assert_eq!(f.matching("foo").count(), 0);
     }
@@ -365,7 +369,7 @@ mod test {
     fn empty_pattern() {
         let f = Builder::new().push("").unwrap().build().unwrap();
 
-        assert_eq!(f.prefilter("0123").collect_vec(), vec![]);
+        assert_eq!(f.matching_atoms("0123").collect_vec(), vec![]);
 
         assert_eq!(
             f.matching("0123").map(|(idx, _)| idx).collect_vec(),
@@ -381,7 +385,7 @@ mod test {
             .build()
             .unwrap();
 
-        assert_eq!(f.prefilter("lemurs bar").collect_vec(), vec![]);
+        assert_eq!(f.matching_atoms("lemurs bar").collect_vec(), vec![]);
 
         assert_eq!(
             f.matching("lemurs bar").map(|(idx, _)| idx).collect_vec(),
@@ -390,7 +394,7 @@ mod test {
 
         let f = Builder::new().push("(foo|bar)").unwrap().build().unwrap();
 
-        assert_eq!(f.prefilter("lemurs bar").collect_vec(), vec![1]);
+        assert_eq!(f.matching_atoms("lemurs bar").collect_vec(), vec![1]);
 
         assert_eq!(
             f.matching("lemurs bar").map(|(idx, _)| idx).collect_vec(),
