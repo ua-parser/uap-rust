@@ -507,6 +507,19 @@ mod test {
         );
     }
 
+    #[test]
+    fn opt_alternation() {
+        let mut b = Builder::new(3);
+        b.push(Model::new(&parse(r"Q\-?[Mm]obile").unwrap()).unwrap());
+        let (_, atoms) = b.build();
+        assert_eq!(&*atoms, &["q-mobile", "qmobile"]);
+
+        let mut b = Builder::new(3);
+        b.push(Model::new(&parse(r"i-?mobile").unwrap()).unwrap());
+        let (_, atoms) = b.build();
+        assert_eq!(&*atoms, &["i-mobile", "imobile"]);
+    }
+
     fn check_patterns(patterns: &'static [&'static str], expected: &'static [&'static str]) {
         let mut b = Builder::new(3);
         for pattern in patterns {
@@ -634,9 +647,11 @@ mod test {
             )
             .unwrap(),
         );
-        let (_, mut atoms) = b.build();
-        atoms.sort();
-        assert_eq!(&*atoms, &[" - ", " - sony", "android application",])
+        let (_, atoms) = b.build();
+        assert_eq!(
+            &*atoms,
+            &[" - sonyericsson ", " - sony ", " - ", "android application",]
+        )
     }
 
     #[test]

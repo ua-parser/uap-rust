@@ -387,6 +387,12 @@ impl Visitor for InfoVisitor {
             // everything to {a, b}, so this may or may make any sense
             HirKind::Repetition(hir::Repetition { min, max, .. }) => {
                 match min {
+                    0 if max == &Some(1) => {
+                        self.stack
+                            .push(Info::Exact([LengthThenLex(String::new())].into()));
+                        return self
+                            .visit_post(&Hir::alternation(vec![Hir::empty(), Hir::empty()]));
+                    }
                     0 => {
                         self.stack.pop();
                         self.stack.push(Info::Match(Model::all()));
@@ -452,7 +458,10 @@ impl Visitor for InfoVisitor {
                 // ``Prefilter::Or`` them
 
                 let topn = self.stack.len() - alt.len()..;
-                let matches = self.stack[topn.clone()].iter().filter(|v| matches!(v, Info::Match(_))).count();
+                let matches = self.stack[topn.clone()]
+                    .iter()
+                    .filter(|v| matches!(v, Info::Match(_)))
+                    .count();
                 // fast path: only exacts, no need to allocate matches
                 if matches == 0 {
                     let mut exacts = BTreeSet::new();
@@ -474,7 +483,9 @@ impl Visitor for InfoVisitor {
                 if !exacts.is_empty() {
                     matches.push(Model::or_strings(exacts));
                 }
-                self.stack.push(Info::Match(matches.into_iter().fold(Model::none(), Model::or)));
+                self.stack.push(Info::Match(
+                    matches.into_iter().fold(Model::none(), Model::or),
+                ));
             }
             HirKind::Concat(c) => {
                 let topn = self.stack.len() - c.len()..;
