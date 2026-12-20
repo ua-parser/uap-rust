@@ -11,7 +11,7 @@ AND(OR("2019" "2018" "2017" "2016" "2015" "2014" "2013" "2012" "2011") "hbbtv/")
 OR("aspiegelbot" "petalbot")
 "windows phone "
 AND("outlook-ios-android" OR("cpu+iphone" "cpu iphone" "iphone+os" "iphone os" "cpu+os" "cpu os"))
-AND(OR("android-" "ios-") "arcgis")
+OR("arcgis.android-" "arcgisandroid-" "arcgis.ios-" "arcgisios-")
 AND(OR(" (android " " (ios ") OR("arcgisruntime-android/" "arcgisruntime-ios/"))
 AND("android " "crkey")
 AND("crkey" "fuchsia")
@@ -28,13 +28,13 @@ OR("android/" "android-" "android ")
 AND("ucweb" "; adr ")
 AND("ucweb" OR("; ipad os " "; iph os " "; ipd os "))
 AND("; wds " "ucweb")
-"juc"
+AND(OR("; u;" ";u;") "juc")
 AND("android" "mobile/")
 "quest"
 "silk-accelerated="
 AND("citrixchromeapp" "chrome" OR("aarch64 " "x86_64 "))
 "xblwp7"
-AND("windows" "mobile")
+OR("windows mobile" "windowsmobile")
 "windows 10"
 OR("windows nt 5.2" "windows nt 5.1")
 OR("windows nt 6.1" "win32nt/6.1")
@@ -48,14 +48,14 @@ OR("windows nt 6.4" "win32nt/6.4")
 "windows nt 10.0"
 "windows nt 5.0"
 "winnt4"
-"windows"
+OR("windows ce" "windowsce")
 "win"
 "win16"
 "win32"
 AND("box" "windows/")
 OR("tizen/" "tizen ")
 AND("intel mac os x" OR("edgios/" "crios/"))
-OR("os+x" "os x")
+OR("mac+os+x" "mac+os x" "mac os+x" "mac os x" "macos+x" "macos x" "; os+x" "; os x")
 "mac os x"
 AND(OR("(x86_64)" "(i386)" "(power macintosh)") " darwin/9")
 AND(OR("(x86_64)" "(i386)") " darwin/10")
@@ -69,7 +69,7 @@ AND(OR(";darwin/10.19" ";darwin/10.18" ";darwin/10.17" ";darwin/10.16" ";darwin/
 "apple"
 OR("cpu ipad os" "cpu+iphone" "cpu iphone" "iphone+os" "iphone os" "cpu+os" "cpu os")
 OR("iphone; opera" "ipod; opera" "ipad; opera")
-AND("version/" OR("iphone" "ipod" "ipad") "mac os x")
+AND("mac os x" "version/" OR("iphone" "ipod" "ipad"))
 AND(" darwin/11.0.0" "cfnetwork/548.0.3")
 AND(" darwin/11.0.0" "cfnetwork/548.0.4")
 "cfnetwork/548.1.4"

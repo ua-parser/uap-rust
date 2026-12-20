@@ -1,11 +1,11 @@
-OR(AND("iphone" OR("adſbot-google-mobile" "adsbot-google-mobile")) AND(OR("bot" "google-inſpectiontool" "google-inspectiontool" "ſpider.html" "yeti-mobile" "spider.html" "bingpreview" "bot-mobile" "yrſpider" "yrspider" "bot.html") OR("windowſ phone" "windows phone" "windowſ ce" "windows ce" "android" "iphone")))
-OR("bot" "yeti-mobile" "bot-mobile" "bot.html" "yahooſeeKer" "yahooseeKer" "ichiro/mobile" "yahooſeeker" "crawler.html" "yahooseeker" "wuKongbot" "wukongbot" "googlebot" "/ſpider" "jumpbot" "/spider")
+OR(AND("iphone" OR("adſbot-google-mobile" "adsbot-google-mobile")) AND(OR(OR("botſ/" "bots/" "bot/") "google-inſpectiontool" "google-inspectiontool" "ſpider.html" "yeti-mobile" "spider.html" "bingpreview" "bot-mobile" "yrſpider" "yrspider" "bot.html") OR("windowſ phone" "windows phone" "windowſ ce" "windows ce" "android" "iphone")))
+OR(OR("botſ/" "bots/" "bot/") "yeti-mobile" "bot-mobile" "bot.html" "yahooſeeKer" "yahooseeKer" "ichiro/mobile" "yahooſeeker" "crawler.html" "yahooseeker" "wuKongbot" "wukongbot" "googlebot" "/ſpider" "jumpbot" "/spider")
 " ptst/"
 "x11; datanyze; linux"
-AND("mobile" OR("aspiegelbot" "petalbot") "mozilla")
+AND(OR("aspiegelbot" "petalbot") "mozilla" "mobile")
 AND(OR("aspiegelbot" "petalbot") "mozilla")
 "smartwatch"
-AND(" - " "android application" " - sony")
+AND(" - " "android application" OR(" - sonyericsson " " - sony "))
 AND(" - " "android application" OR(" - medion " " - lenovo " " - huawei " " - tct " " - lge " " - htc "))
 AND(" - " "android application")
 OR(") applewebkit" " build")
@@ -19,7 +19,7 @@ OR("z150" "z130" "z120" "z110" "s510" "s500" "iconia a" "liquid" "e320")
 OR("airiſ" "airis")
 AND(OR(") applewebkit" " build" ") applewebKit") "onepad")
 OR("airpad-" "airpad ")
-AND("one" "touch" OR(" evo7) applewebkit" " t20) applewebkit" " t10) applewebkit" " evo7 build" " t20 build" " t10 build"))
+OR("one touch evo7) applewebkit" "onetouch evo7) applewebkit" "one touch t20) applewebkit" "one touch t10) applewebkit" "onetouch t20) applewebkit" "onetouch t10) applewebkit" "one touch evo7 build" "onetouch evo7 build" "one touch t20 build" "one touch t10 build" "onetouch t20 build" "onetouch t10 build")
 OR(") applewebkit" " build" ") applewebKit")
 OR("tcl_" "tcl ")
 OR("vodafone smart ii) applewebkit" "optimus_madrid) applewebkit" "vodafone smart ii build" "optimus_madrid build")
@@ -31,7 +31,7 @@ OR("ax2_frenzy) applewebkit" "ax1_shine) applewebkit" "ax2_frenzy build" "ax1_sh
 AND(OR(") applewebkit" " build") "allview")
 OR("a13-mid) applewebkit" "a13-mid build")
 "allwinner"
-OR("a701" "a9703" "a9701" "a1007" "a1006" "a1003" "a1002" "q710" "a902" "a901" "a803" "a802" "a801" "a785" "a722" "a717" "a713" "a712" "a711" "a707" "a706" "a705" "a703" "a702" "a651" "q80")
+OR("a9703" "a9701" "a1007" "a1006" "a1003" "a1002" "q710" "a902" "a901" "a803" "a802" "a801" "a785" "a722" "a717" "a713" "a712" "a711" "a707" "a706" "a705" "a703" "a702" "a701" "a651" "q80")
 AND(OR(") applewebkit" " build") OR("amoi_" "amoi "))
 AND(OR("amoi_" "amoi ") " linux")
 OR("mw10" "mw09" "mw08" "mw07")
@@ -95,11 +95,11 @@ OR(") applewebkit" " build" ") applewebKit")
 AND(OR(") applewebkit" " build" ") applewebKit") "cubot ")
 OR("bobby) applewebKit" "bobby) applewebkit" "bobby build")
 "dslide "
-AND(OR("35) applewebkit" "28) applewebkit" "35 build" "28 build") "xcd")
+OR("xcd_35) applewebkit" "xcd_28) applewebkit" "xcd 35) applewebkit" "xcd 28) applewebkit" "xcd35) applewebkit" "xcd28) applewebkit" "xcd_35 build" "xcd_28 build" "xcd 35 build" "xcd 28 build" "xcd35 build" "xcd28 build")
 OR("001dl) applewebkit" "001dl build")
 OR("dell streak) applewebkit" "dell streak build")
 OR("streak pro" "101dl" "gs01")
-"streak"
+OR("streak 7) applewebkit" "streak7) applewebkit" "streak 7 build" "streak7 build")
 OR("mini-3ix) applewebkit" "mini-3ix build")
 AND(OR("dell_" "dell ") OR("mini" "streak_pro" "streak pro" "thunder" "venue" "aero"))
 AND(OR(") applewebkit" " build") OR("dell_" "dell "))
@@ -154,7 +154,7 @@ OR("playbook) applewebkit" "playbook build")
 " build/huawei"
 OR(" build/huawei" " build huawei")
 OR("m860 build" "s7 build")
-AND("huawei" "mediapad build")
+OR("huawei-mediapad build" "huawei mediapad build" "huaweimediapad build")
 OR("ascend_" "ascend ")
 AND("huawei" OR("g700-" "mt-"))
 AND(" build" "huawei")
@@ -177,8 +177,8 @@ OR("htc_" "htc/" "htc ")
 OR("htc_" "htc/" "htc ")
 AND("/ htc_" "htc streaming player ")
 "htc"
-OR("one" "hd2" "endeavoru" "wildfire" "adr6200" "eriſ" "eris" "evo" "ſenſation" "ſensation" "senſation" "sensation" "inſpire" "inspire" "incredible" "deſire" "desire" "apx515cKt" "apx515ckt" "pg86100" "pg06100" "pc36100" "liberty" "adr6350" "adr6300" "ſ31ht" "legend" "s31ht" "htl21" "flyer" "dream" "a6277" "hero" "aria" "one" AND(OR("one" "hd2") OR("nexuſ" "nexus")) "adr6425" "adr6400")
-OR("hd2" "adr6425lvw" "endeavoru" "wildfire" "adr6400l" "adr6200" "eriſ" "amaze" "eris" "evo" "ſenſation" "ſensation" "senſation" "sensation" "inſpire" "inspire" "incredible" "evo9" "evo8" "evo7" "evo6" "evo5" "evo4" "evo3" "evo2" "evo1" "evo0" "deſire" "desire")
+OR("incredible" "endeavoru" "wildfire" "deſire" "adr6200" "desire" "eriſ" "eris" "hd2" "evo" "ſenſation" "ſensation" "senſation" "sensation" "inſpire" "inspire" "apx515cKt" "apx515ckt" "pg86100" "pg06100" "pc36100" "liberty" "adr6350" "adr6300" "ſ31ht" "legend" "s31ht" "htl21" "flyer" "dream" "a6277" "hero" "aria" "one" "one_ſ" "one ſ" "oneſ" "one_x" "one_v" "one_s" "one x" "one v" "one s" "onex" "onev" "ones" "adr6425" "adr6400")
+OR("incredible" "adr6425lvw" "endeavoru" "wildfire" "adr6400l" "deſire" "adr6200" "desire" "eriſ" "amaze" "eris" "hd2" "evo" "ſenſation" "ſensation" "senſation" "sensation" "inſpire" "inspire" "evo9" "evo8" "evo7" "evo6" "evo5" "evo4" "evo3" "evo2" "evo1" "evo0")
 "hyundai "
 "hyundai "
 OR("mb-6900) applewebkit" "hold x) applewebkit" "x700) applewebkit" "mb-6900 build" "hold x build" "x700 build")
@@ -186,15 +186,15 @@ OR("mb-6900) applewebkit" "hold x) applewebkit" "x700) applewebkit" "mb-6900 bui
 "iball"
 OR("iconbit" "mercury " "nt-" "nettab ")
 OR("imo_" "imo ")
-OR("mobile_" "mobile ")
+OR("i-mobile_" "i-mobile " "imobile_" "imobile ")
 OR("i-ſtyle" "i-style" "i-note")
 "impad"
 OR("infinix_" "infinix ")
 OR("informer-" "informer ")
-AND("tab" OR("824) applewebkit" "814) applewebkit" "724) applewebkit" "714) applewebkit" "824 build" "814 build" "724 build" "714 build"))
+OR("tab 824) applewebkit" "tab 814) applewebkit" "tab 724) applewebkit" "tab 714) applewebkit" "tab824) applewebkit" "tab814) applewebkit" "tab724) applewebkit" "tab714) applewebkit" "tab 824 build" "tab 814 build" "tab 724 build" "tab 714 build" "tab824 build" "tab814 build" "tab724 build" "tab714 build")
 OR("aqua_" "aqua." "aqua-" "aqua ")
 OR("intex_" "intex ")
-AND("connect" "ibuddy")
+OR("ibuddy_connect" "ibuddy connect" "ibuddyconnect")
 OR("i-buddy_" "i-buddy ")
 "iocean "
 OR(") applewebkit" " build")
@@ -242,9 +242,9 @@ OR("tab-1012) applewebkit" "tab-1012 build")
 OR("s2005a-h build" "s1-37ah0 build" "a2107a-h build" "a1_07 build")
 OR("ideatab_" "ideatab " "ideapab_" "ideapab ")
 OR("ideatab" "ideapad")
-AND("tablet build/" "thinkpad")
-OR("lenovo" "lenovo_" "lenovo ")
-AND(" build/" OR("; vodafone smarttab" ", vodafone smarttab" "; smarttab" ", smarttab"))
+OR("thinkpad tablet build/" "thinkpadtablet build/")
+"lenovo"
+AND(" build/" OR("; vodafone smarttab ii" ", vodafone smarttab ii" "; vodafone smarttabii" ", vodafone smarttabii" "; smarttab ii" ", smarttab ii" "; smarttabii" ", smarttabii"))
 "k1 build/"
 OR("3gw101 build/" "3gw100 build/" "3gc101 build/" "a390 build/")
 "lenovo"
@@ -253,11 +253,11 @@ OR("3gw101 build/" "3gw100 build/" "3gc101 build/" "a390 build/")
 <<UNFILTERED>>
 "lg-"
 " build"
-AND("; android" "/ mozilla/" "lg-")
+AND("lg-" "; android" "/ mozilla/")
 "web0s; linux/smarttv"
 "smb"
 "malata "
-OR("mid9" "mid8" "mid7" "mid6" "mid5" "mid4" "mid3" "mid2" "mid1" OR("mid80" "mid70") OR("ms5" "ms4") "mid08" "mid06" "mid05")
+OR("mid08" "mid06" "mid05" "mid9" "mid8" "mid7" "mid6" "mid5" "mid4" "mid3" "mid2" "mid1" OR("mid80" "mid70") OR("ms5" "ms4"))
 OR("mid980" "mid960" "mid933" "mid930" "mid900" "mid860" "mid835" "mid833" "mid830" "mid820" "mid810" "mid800" "mid760" "mid737" "mid736" "mid735" "mid733" "mid732" "mid731" "mid728" "mid727" "mid713" "mid710" "mid701" "mid140" "mid135" "mid130" "mid125" "mid120" "mid100" "m9701" "m9100" "m9000" "m1052" "m806")
 OR("genxdroid7" "tab 722" "tab 701" "msd7" "ax9" "ax8" "ax7" "ax6" "ax5" "ax4" "ax3" "ax2" "ax1" "ax0")
 OR("phonepad" "m-pp")
@@ -281,26 +281,26 @@ OR("cynuſ_" "cynuſ " "cynus_" "cynus ")
 "modecom "
 " build"
 "milestone "
-OR("motoroi" "droid x" "droidx")
+OR("motoroi x build" "motoroix build" "droid x build" "droidx build")
 OR("titanium" "triumph" "photon" "devour" "milestone" "droid")
 " build"
-OR("mot" "motorola_" "motorola-" "motorola ")
+"mot"
 OR("mot-" "moto")
 OR(") applewebkit" " build")
 OR("primo" "enjoy_" "enjoy-" "enjoy ")
 OR("multilaser_" "multilaser ")
-OR("pad_" "pad ")
-OR("phone_" "phone ")
+OR("my_pad_" "my_pad " "mypad_" "mypad ")
+OR("my|phone_" "my|phone " "myphone_" "myphone ")
 OR("_duo) applewebKit" " duo) applewebKit" "_duo) applewebkit" " duo) applewebkit" "_) applewebKit" " ) applewebKit" "_) applewebkit" " ) applewebkit" "_duo build" " duo build" "_ build" "  build")
 "mytab"
-"nabi"
+OR("nabi2-" "nabi-")
 OR(") applewebkit" " build")
-AND("nec-" OR(") applewebkit" " build"))
+OR("; nec-" ";nec-")
 OR("lt-na7) applewebkit" "lt-na7 build")
 OR("datam803hc" "m805" "nextbook " "next9" "next8" "next7" "next6" "next5" "next4" "next3" "next2" "next1" "next0" "nxm")
 OR("noKia" "nokia")
 "ta-"
-OR("nook" "barnes & noble nook " "bn ")
+OR("nook" "bn ")
 OR("logicpd zoom2" "bntv600" "bntv400" "bntv250" "bnrv200")
 "; build/nook"
 OR("op110" "olipad")
@@ -312,16 +312,16 @@ OR(") applewebkit" " build")
 OR(") applewebkit" " build")
 OR("a1601) applewebkit" "a1601 build")
 OR("odys-" "odys ")
-AND(OR("7) applewebkit" "7 build") "select")
+OR("select 7) applewebkit" "select7) applewebkit" "select 7 build" "select7 build")
 OR("pedi_plus_w) applewebkit" "pedi_plus_w build")
 OR("xelio" "tablet-pc-4" "xpress pro" "studytab" "xeno10" "uno_x8" "motion" "fusion" "bravio" "tablo" "genio" "eos10" "opos" "noon" "next" "loox" "iron" "aeon" AND("pro" "xelio") "prime" "pedi" "ieos")
-AND(OR(") applewebkit" " build") "one ")
-AND(OR(") applewebkit" " build") "oneplus ")
+AND(OR(" build" ") applewebkit") "one ")
+AND(OR(" build" ") applewebkit") "oneplus ")
 OR("ne2215" "le2127" "le2125" "le2123" "le2121" "le2120" "le2117" "le2115" "le2113" "le2111" "kb2007" "kb2005" "kb2003" "in2025" "in2023" "in2020" "in2019" "in2017" "in2015" "in2013" "in2010" "hd1925" "hd1913" "hd1910" "hd1907" "hd1905" "hd1903" "hd1901" "hd1900" "gm1917" "gm1915" "gm1910" "gm1903" "gm1900" "eb2101" "dn2101" "de2118" "de2117" "be2029" "be2028" "be2026" "be2025" "be2015" "be2012" "be2011")
 AND(OR(") applewebkit" " build") "oneplus")
 AND(OR(") applewebkit" " build") "oneplus")
 "tp-"
-"g100"
+OR("g100w) applewebkit" "g100) applewebkit" "g100w build" "g100 build")
 OR("panasonic_" "panasonic ")
 OR("fz-a1b) applewebkit" "jt-b1) applewebkit" "fz-a1b build" "jt-b1 build")
 OR("dl1) applewebkit" "dl1 build")
@@ -348,10 +348,10 @@ OR("playtabpro" "protab" "mobii_" "mobii-" "mobii " "tab-p")
 OR("pmp" "pap")
 "plt"
 OR(") applewebkit" " build")
-"qmobile_"
-AND(OR(") applewebkit" " build") "mobile")
+AND("qmobile_" OR(") applewebkit" " build"))
+OR("q-mobile_" "q-mobile " "qmobile_" "qmobile ")
 OR("q-smart_" "q-smart ")
-AND(OR(") applewebkit" " build") "mobile")
+OR("q-mobile_" "q-mobile-" "q-mobile " "qmobile_" "qmobile-" "qmobile ")
 OR("ta1013) applewebkit" "ta1013 build")
 "rct"
 "; rca "
@@ -368,13 +368,13 @@ OR("gt-s" "gt-p" "gt-n" "gt-i" "gt-b")
 AND(" build" OR("sph-" "sgh-" "sch-" "shw-" "shv-" "sm-" "sc-"))
 "sc-"
 AND("sch-" " build")
-OR("ek-gc100" "scl21" "i9300" "behold" "yp-g")
+OR("yp-g" "behold ii" "ek-gc100" "beholdii" "behold 2" "behold2" "scl21" "i9300")
 OR("sph-" "sgh-" "sch-" "shw-" "shv-" "sm-" "sc-")
 OR(") applewebkit" " build")
 OR("sharp-" "sharp ")
 OR("spx_" "spx-")
 OR("sx7-pearl.gmbh) applewebkit" "sx7-pearl.gmbh build")
-OR(") applewebkit" " build")
+OR("spt-" "sp-")
 "sk-"
 OR("skytex-" "sx-")
 "imagine "
@@ -388,7 +388,7 @@ OR("x06ht build" "001ht build")
 "201m build"
 "build/st"
 OR(") applewebkit" " build")
-AND("sony" "ericsson")
+OR("sony ericsson" "sonyericsson")
 " build"
 AND(" build" "xperia ")
 AND("; sony " "tablet")
@@ -403,12 +403,12 @@ OR("nw-z1000series) applewebkit" "nw-z1000series build")
 OR(") applewebkit" " build")
 "sprint "
 OR("sprint:" "sprint ")
-AND("mid" "tagi")
+OR("tagi mid" "tagimid")
 OR("oyster500) applewebkit" "opal 800) applewebkit" "oyster500 build" "opal 800 build")
 OR("tecno_" "tecno ")
 OR("android for techviſion " "android for telechipſ " "android for techvision " "android for telechips ")
 OR("t-hub2) applewebkit" "t-hub2 build")
-AND("pad" OR("1002) applewebkit" "1001) applewebkit" "1002 build" "1001 build"))
+OR("pad 1002) applewebkit" "pad 1001) applewebkit" "pad1002) applewebkit" "pad1001) applewebkit" "pad 1002 build" "pad 1001 build" "pad1002 build" "pad1001 build")
 OR("tm-" "tb-")
 "tolino "
 AND(" tolino_browser" "build/")
@@ -426,16 +426,16 @@ AND("build" "t-mobile")
 "atp"
 OR("tooKy_" "tooKy-" "tooKy " "tooky_" "tooky-" "tooky ")
 OR("toshiba_ac_and_az" "folio_and_a")
-AND("100" "folio")
+OR("folio 100) applewebkit" "folio100) applewebkit" "folio 100 build" "folio100 build")
 OR(") applewebkit" " build")
 OR("tm-mid" "touchmate" "mid-750")
 "tm-sm"
-"a10 basic"
+OR("a10 basic2) applewebkit" "a10 basic) applewebkit" "a10 basic2 build" "a10 basic build")
 OR("treq_" "treq-" "treq ")
-OR(") applewebkit" " build")
-OR(") applewebkit" " build")
+OR("x-5) applewebkit" "x-3) applewebkit" "x5) applewebkit" "x3) applewebkit" "x-5 build" "x-3 build" "x5 build" "x3 build")
+OR("a502+) applewebkit" "a936) applewebkit" "a603) applewebkit" "a502) applewebkit" "x2) applewebkit" "x1) applewebkit" "a502+ build" "a936 build" "a603 build" "a502 build" "x2 build" "x1 build")
 "; thor build/"
-"; thor "
+OR("; thor e build/" "; thor  build/")
 "; apollo lite build/"
 OR("touchtab" "touchpad")
 "vertu "
@@ -447,12 +447,12 @@ OR("viewphone" "viewpad" "vsd")
 OR("vivo_" "vivo ")
 "vodafone "
 OR("primo_" "primo-" "primo ")
-OR("darKſide" "darKnight" "darKside" "darKmoon" "darKfull" "ſtairway" "darkſide" "darknight" "stairway" "darkside" "darkmoon" "darkfull" "ſublim" "rainbow" "highway" "sublim" "bloom" "barry" "ozzy" "iggy" "fizz" "wax" "cinK " "cink " "cinK" "cink")
+OR("darKſide" "darKnight" "darKside" "darKmoon" "darKfull" "ſtairway" "darkſide" "darknight" "stairway" "darkside" "darkmoon" "darkfull" "ſublim" "rainbow" "highway" "sublim" "cinK" "bloom" "barry" "ozzy" "iggy" "fizz" "cink" "wax" "cinK " "cink ")
 "wellcom-"
 OR("wetab-browser" "; wetab build")
 "at-as"
 OR("woxter " "wxt ")
-OR("smp" OR("tab13-" "tab10-") "tab" OR("tab08-" "tab07-") OR("tab4" "tab3" "tab2"))
+OR("smp" OR("tab13-" "tab10-") OR("tab09-" "tab9-") OR("tab08-" "tab07-") OR("tab4" "tab3" "tab2"))
 <<UNFILTERED>>
 AND(OR(" build/" " miui/") OR("mi-" "mi " "hm-" "hm "))
 OR("mi-" "mi " "hm-" "hm ")
@@ -461,7 +461,7 @@ AND(OR(" build/" " miui/") "mix ")
 AND("tab" OR("xolo_" "xolo "))
 AND(OR(") applewebkit" " build" ") applewebKit") OR("xolo_" "xolo "))
 OR(") applewebkit" " build" ") applewebKit")
-OR("telepad" "pad")
+OR("telepad" OR("pad 9" "pad 7" "pad9" "pad7"))
 OR(") applewebkit" " build")
 AND("zii" "ziilabs ")
 "zii_"
@@ -476,19 +476,19 @@ AND(OR("tab" "lutea") "; base ")
 OR("; moviſtar_linK" "; moviſtar linK" "; movistar_linK" "; movistar linK" "; moviſtar_link" "; moviſtar link" "; avea intouch 2" "; tmn ſmart a7" "; movistar_link" "; movistar link" "; ſoft ſtone" "; tmn smart a7" "; ſoft stone" "; soft ſtone" "; soft stone")
 "vp9plus)"
 OR("cloud_z5" "cloud z5" "z1000" "z930" "z919" "z909" "z900" "z99")
-OR("kindle fire build" "kfot build")
-OR("amazon kindle fire2 build" "kfote build")
-"kftt build"
-"kfjwi build"
-"kfjwa build"
-"kfsowi build"
-"kfthwi build"
-"kfthwa build"
-"kfapwi build"
-"kfapwa build"
-"amazon "
-"kindle build"
-"silk/"
+OR("; kindle fire build" ";kindle fire build" "; kfot build" ";kfot build")
+OR("; amazon kindle fire2 build" ";amazon kindle fire2 build" "; kfote build" ";kfote build")
+OR("; kftt build" ";kftt build")
+OR("; kfjwi build" ";kfjwi build")
+OR("; kfjwa build" ";kfjwa build")
+OR("; kfsowi build" ";kfsowi build")
+OR("; kfthwi build" ";kfthwi build")
+OR("; kfthwa build" ";kfthwa build")
+OR("; kfapwi build" ";kfapwi build")
+OR("; kfapwa build" ";kfapwa build")
+OR("; amazon " ";amazon ")
+OR("; kindle build" ";kindle build")
+OR("; silk/" ";silk/")
 " kindle/"
 OR(" kindle/" " silk/")
 "sprd-"
@@ -510,7 +510,7 @@ AND("iemobile/" "samsung")
 "toshiba"
 AND("iemobile/" "windows phone ")
 AND("samsung-" " bada/")
-AND("one" " firefox/" ") gecko/" "; rv:" "(mobile; alcatel" "touch")
+AND(" firefox/" ") gecko/" "; rv:" OR("(mobile; alcatel one touch" "(mobile; alcatelone touch" "(mobile; alcatel onetouch" "(mobile; alcatelonetouch"))
 AND(" firefox/" ") gecko/" "; rv:" OR("openc" "zte") "(mobile; ")
 AND(" kaios/" " firefox/" ") gecko/" "; rv:" "(mobile; alcatel")
 AND(" kaios/" " firefox/" ") gecko/" "rv:" "(mobile; lyf/")
@@ -566,18 +566,18 @@ OR("bird." "bird-" "bird ")
 "kyocera-"
 "kwc-"
 OR("lenovo_" "lenovo-")
-AND("hbbtv/" ";lge")
+AND("hbbtv/" OR(" ( ;lge ;" " (;lge ;" " ( ;lge;" " (;lge;"))
 AND("thom" OR("ce-html/1.9;" "ce-html/1.8;" "ce-html/1.7;" "ce-html/1.6;" "ce-html/1.5;" "ce-html/1.4;" "ce-html/1.3;" "ce-html/1.2;" "ce-html/1.1;" "ce-html/1.0;") "hbbtv/1.1.1")
-AND("hbbtv" OR("ce-html/1.9;" "ce-html/1.8;" "ce-html/1.7;" "ce-html/1.6;" "ce-html/1.5;" "ce-html/1.4;" "ce-html/1.3;" "ce-html/1.2;" "ce-html/1.1;" "ce-html/1.0;" "ce-html;"))
+AND(OR("ce-html/1.9;" "ce-html/1.8;" "ce-html/1.7;" "ce-html/1.6;" "ce-html/1.5;" "ce-html/1.4;" "ce-html/1.3;" "ce-html/1.2;" "ce-html/1.1;" "ce-html/1.0;" "ce-html;") OR("hbbtv/1.1.1  (;;;;;);" "hbbtv/1.1.1 (;;;;;);" "hbbtv  (;;;;;);" "hbbtv (;;;;;);" "hbbtv/1.1.1 ;" "hbbtv/1.1.1;" "hbbtv ;" "hbbtv;"))
 "hbbtv/1.1.1 (;;;;;) maple_2011"
 "hbbtv/"
 "hbbtv/"
-AND(OR("lg netcast.media-" "lg netcast.tv-" "lg netcast-") "); " "lge; ")
+AND(OR("); \"lg netcast.media-" "); lg netcast.media-" "); \"lg netcast.tv-" "); lg netcast.tv-" "); \"lg netcast-" "); lg netcast-") "lge; ")
 AND("inettvbrowser/" ";sony")
 "inettvbrowser/"
 OR("nettv" "hbbtv")
 AND(OR("9 lg" "8 lg" "7 lg" "6 lg" "5 lg" "4 lg" "3 lg" "2 lg" "1 lg" "0 lg") OR("series60/9." "series60/8." "series60/7." "series60/6." "series60/5." "series60/4." "series60/3." "series60/2." "series60/1." "series60/0."))
-<<UNFILTERED>>
+OR("lge-" "lge " "lg/" "lg-" "lg ")
 <<UNFILTERED>>
 <<UNFILTERED>>
 "kin."
@@ -623,7 +623,7 @@ AND("android " " safari")
 OR("opera tablet" "android 3.9" "android 3.8" "android 3.7" "android 3.6" "android 3.5" "android 3.4" "android 3.3" "android 3.2" "android 3.1" "android 3.0" AND("android" OR("tab" "pad")) AND("firefox/" "tablet; "))
 OR("windows ce" "android" "(windows mobile; opera mini" "(series 60; opera mini" "(palm os; opera mini" "(bada; opera mini" "mobilesafari" "opera mobi" "iphone os" "symbian" "(webos/" "palmos" "brew" "s60" AND("phone" "windows") AND("firefox/" "mobile; "))
 OR("plucKer" "plucker" "avantgo" "hiptop" "elaine" "blazer" "xiino")
-OR("bot" "google-inſpectiontool" "google-inspectiontool" "bingpreview" AND(OR("/+/web/ſnippet" "/+/web/snippet") "google") "google-http-java-client" "iltrovatore-ſetaccio" "facebooKexternalhit" "iltrovatore-setaccio" "ſemanticdiſcovery" "facebookexternalhit" "ſemanticdiscovery" "semanticdiſcovery" "google web preview" "semanticdiscovery" "dataparKſearch" "dataparKsearch" "appengine-google" "ſcreaming frog" "internetarchive" "dataparkſearch" "ſtatuſcaKe" "screaming frog" "dataparksearch" "ſtatuscaKe" "ſearchſight" "statuſcaKe" "python-urllib" "http%20client" "ſtatuſcake" "ſearchsight" "webthumbnail" "statuscaKe" "searchſight" "pagepeeKer" "netreſearch" "findlinKſ" "ſtatuscake" "ſqurl java" "wordpreſſ" "statuſcake" "searchsight" "reciperadar" "netresearch" "findlinKs" "wſr-agent" "wordpreſs" "wordpresſ" "tlſprober" "statuscake" "squrl java" "pagepeeker" "newſgator" "gomezagent" "findlinkſ" "blogbridge" "altaviſta" "wsr-agent" "wordpress" "whatſapp" "tlsprober" "retreiver" "ogſcrper" "newsgator" "netvibeſ" "maſſcan" "icaruſ6j" "findlinks" "charlotte" "altavista" "ſcrubby" "ſcraper" "ſcooter" "zooſhot" "whatsapp" "qwantify" "ogscrper" "netvibes" "mogimogi" "maſscan" "masſcan" "icarus6j" "heritrix" "archiver" "ſpider" "ſpeedy" "ſnappy" "ſilK" "ſcrapy" "zooshot" "winhttp" "whatweb" "voyager" "scrubby" "scraper" "scooter" "riddler" "pompoſ" "pingdom" "masscan" "indexer" "holmeſ" "favicon" "ſogou" "ſlurp" "vortex" "spider" "speedy" "snappy" "silK" "scrapy" "reaper" "pompos" "lycoſ" "larbin" "ichiro" "holmes" "genieo" "bubing" "ſilk" "yahoo" "voila" "teoma" "sogou" "slurp" "nutch" "lycos" "jnlp/" "java/" "htdig" "crawl" "cibra" "zeal" "yeti" "xenu" "silk" "oegp" "ning" "daum" "borg" "zao")
+OR("google-inſpectiontool" "google-inspectiontool" "bingpreview" AND(OR("/+/web/ſnippet" "/+/web/snippet") "google") "google-http-java-client" "iltrovatore-ſetaccio" "facebooKexternalhit" "iltrovatore-setaccio" "ſemanticdiſcovery" "facebookexternalhit" "ſemanticdiscovery" "semanticdiſcovery" "google web preview" "semanticdiscovery" "dataparKſearch" "dataparKsearch" "appengine-google" "ſcreaming frog" "internetarchive" "dataparkſearch" "ſtatuſcaKe" "screaming frog" "dataparksearch" "ſtatuscaKe" "ſearchſight" "statuſcaKe" "python-urllib" "http%20client" "ſtatuſcake" "ſearchsight" "webthumbnail" "statuscaKe" "searchſight" "pagepeeKer" "netreſearch" "findlinKſ" "ſtatuscake" "ſqurl java" "wordpreſſ" "statuſcake" "searchsight" "reciperadar" "netresearch" "findlinKs" "wſr-agent" "wordpreſs" "wordpresſ" "tlſprober" "statuscake" "squrl java" "pagepeeker" "newſgator" "gomezagent" "findlinkſ" "blogbridge" "altaviſta" "wsr-agent" "wordpress" "whatſapp" "tlsprober" "retreiver" "ogſcrper" "newsgator" "netvibeſ" "maſſcan" "icaruſ6j" "findlinks" "charlotte" "altavista" "ſcrubby" "ſcraper" "ſcooter" "zooſhot" "whatsapp" "qwantify" "ogscrper" "netvibes" "mogimogi" "maſscan" "masſcan" "icarus6j" "heritrix" "archiver" "ſpider" "ſpeedy" "ſnappy" "ſilK" "ſcrapy" "zooshot" "winhttp" "whatweb" "voyager" "scrubby" "scraper" "scooter" "riddler" "pompoſ" "pingdom" "masscan" "indexer" "holmeſ" "favicon" "ſogou" "ſlurp" "vortex" "spider" "speedy" "snappy" "silK" "scrapy" "reaper" "pompos" "lycoſ" "larbin" "ichiro" "holmes" "genieo" "bubing" "ſilk" "yahoo" "voila" "teoma" "sogou" "slurp" "nutch" "lycos" "jnlp/" "java/" "htdig" "crawl" "cibra" "zeal" "yeti" "xenu" "silk" "oegp" "ning" "daum" "borg" "zao" "bot")
 <<UNFILTERED>>
 OR("Kwc-" "Kpt " "Klon" "Kddi" "lg/K" "lg-K" "im1K" "Kgt" "mitſ" "lg-ſ" "iriſ" "htcſ" "newg" "neon" "nem-" "nec-" "n710" "n701" "n700" "n505" "n502" "n500" "n302" "n300" "n203" "n202" "n102" "n101" "n100" "mtv " "mtp1" "mt50" "mozz" "motv" "mot-" "mot " "modo" "mode" "mobi" "mo02" "mo01" "mits" "mioa" "mio8" "meri" "merc" "medi" "mcca" "mc21" "mc01" "maxo" "maui" "mate" "m50/" "m3ga" "m1-w" "lge/" "lge-" "lg54" "lg50" "lg/u" "lg/l" "lg/k" "lg-w" "lg-u" "lg-t" "lg-s" "lg-p" "lg-o" "lg-m" "lg-l" "lg-k" "lg-g" "lg-f" "lg-d" "lg-c" "lg-b" "lg-a" "lg g" "lexi" "leno" "kwc-" "kpt " "klon" "kddi" "jata" "iris" "inno" "im1k" "ig01" "i230" "i-ma" "i-go" "i-20" "hutc" "huaw" "htct" "htcs" "htcp" "htc_" "hita" "haie" "kgt" "iac")
 OR("ſK-0" "ſdK/" "raKſ" "ſamſ" "sK-0" "sdK/" "raKs" "qteK" "pocK" "noKi" "ſy01" "ſpv-" "ſpv " "ſph-" "ſp01" "ſony" "ſoft" "ſmt5" "ſmit" "ſmb3" "ſmar" "ſlid" "ſl45" "ſk-0" "ſiem" "ſie-" "ſhar" "ſgh-" "ſend" "ſemc" "ſec1" "ſec0" "ſec-" "ſe47" "ſdk/" "ſcp-" "ſcoo" "ſch-" "ſc01" "ſava" "ſany" "ſams" "ſamm" "ſage" "ſ55/" "tſm5" "tſm3" "tſm-" "tſ70" "samſ" "rakſ" "pſio" "poſe" "ot-ſ" "tx-9" "tsm5" "tsm3" "tsm-" "ts70" "tim-" "telm" "tdg-" "tcl-" "tagt" "t618" "t610" "t600" "t250" "t218" "t-mo" "sy01" "spv-" "spv " "sph-" "sp01" "sony" "soft" "smt5" "smit" "smb3" "smar" "slid" "sl45" "sk-0" "siem" "sie-" "shar" "sgh-" "send" "semc" "sec1" "sec0" "sec-" "se47" "sdk/" "scp-" "scoo" "sch-" "sc01" "sava" "sany" "sams" "samm" "sage" "s55/" "rove" "rim9" "raks" "r600" "r380" "qwap" "qtek" "qci-" "qc60" "qc32" "qc21" "qc12" "qc07" "qc-7" "qc-5" "qc-3" "qc-2" "qa-a" "pt-g" "psio" "pose" "pock" "pn-2" "pire" "phil" "pg13" "pg-c" "pg-8" "pg-6" "pg-3" "pg-2" "pg-1" "pand" "pana" "palm" "p800" "owg1" "ot-s" "oran" "opwv" "opti" "o2-x" "o2 x" "nzph" "noki" "netf")

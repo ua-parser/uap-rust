@@ -10,7 +10,7 @@ OR("arcgis-collector/" "arcgis-aurora/")
 OR("workforce-android-" "collector-android-" "explorer-android-" "workforce-ios-" "collector-ios-" "explorer-ios-")
 AND(" cfnetwork" OR("collector/" "explorer/"))
 OR("arcgisruntime-android/" "arcgisruntime-net/" "arcgisruntime-ios/" "arcgisruntime-qt/")
-AND(OR("android." "android-" "net." "net-" "ios." "ios-" "qt." "qt-") "arcgis")
+OR("arcgis.android." "arcgis.android-" "arcgisandroid." "arcgisandroid-" "arcgis.net." "arcgis.net-" "arcgis.ios." "arcgis.ios-" "arcgisnet." "arcgisnet-" "arcgisios." "arcgisios-" "arcgis.qt." "arcgis.qt-" "arcgisqt." "arcgisqt-")
 "arcgis.runtime.qt."
 AND(" cfnetwork" "luminary")
 AND(" cfnetwork" "radio/" "espn")
@@ -50,7 +50,7 @@ AND("msie " " msiecrawler")
 OR("axios" "okhttp" "google-http-java-client" "apache-httpclient" "unirest-python" "unirest-nodejs" "postmanruntime" "go-http-client" "python-urllib" "http%20client" "unirest-ruby" "unirest-java" "unirest-php" "unirest-net" "scalaj-http" "httpmonitor" "tlsprober" "winhttp" "reqwest" "aihttp" "jnlp")
 AND("html" "com/bot" "pinterest" "+https://www" OR("pinterest/" "pinterestbot/"))
 OR("bingbot" "archiver" "mtps feed aggregation system" "comodo-webinspector-crawler" "boardreader favicon fetcher" "boardreader blog indexer" "slackbot-linkexpanding" "comodo http(s) crawler" "peeplo screenshot bot" "google-inspectiontool" "flamingo_searchengine" "mediapartners-google" "www.almaden.ibm.com" "botname/$botversion" "plantynet_webrobot" "innovazion crawler" "arcgis hub indexer" "semanticdiscovery" "queryseekerspider" "kiwistatus spider" "123metaspider-bot" "cityreview robot" "appengine-google" "1470.net crawler" "zebot_www.ze.bz" "usyd-nlp-spider" "internetarchive" "google sketchup" "feed seeker bot" "8bo crawler bot" "trends crawler" "slack-imgproxy" "sitecat webbot" "paxleframework" "pagesinventory" "followsite bot" "converacrawler" "yottaamonitor" "tiny tiny rss" "thumbshotsbot" "thumbshots.ru" "speedy spider" "objectssearch" "lijit crawler" "index crawler" "csimplespider" "theusefulbot" "read%20later" "masidani_bot" "hiddenmarket" "crawlconvera" "yahooseeker" "web-sniffer" "searchsight" "scollspider" "netresearch" "mail.ru_bot" "linkedinbot" "linguee bot" "job roboter" "iltrovatore" "icc-crawler" "gsa-crawler" "grub-client" "googleother" "bingpreview" "twitterbot" "squrl java" "semrushbot" "pagepeeker" "kaloogabot" "gomezagent" "finderbots" "crawldaddy" "checklinks" "catchpoint" "blogbridge" "ask jeeves" "wordpress" "votay bot" "vagabondo" "simplerss" "simplepie" "retreiver" "redcarpet" "linkaider" "lesnikbot" "findlinks" "crawlfire" "charlotte" "bloglovin" "altavista" "whatsapp" "webthumb" "voilabot" "stringer" "seostats" "rival iq" "qwantify" "phpcrawl" "ogscrper" "netvibes" "mogimogi" "lite bot" "infuzapp" "iconsurf" "icarus6j" "hoowwwer" "heritrix" "clumboot" "blitzbot" "aboundex" "zooshot" "whatweb" "voyager" "url2png" "sitecon" "seekbot" "scrubby" "scooter" "riddler" "orbiter" "nymesis" "mj12bot" "masscan" "gigabot" "furlbot" "feedbin" "crawl-e" "botseer" "zyborg" "yowedo" "wotbox" "vortex" "snappy" "scrapy" "reaper" "pompos" "oozbot" "msrbot" "mozdex" "larbin" "kurzor" "kraken" "ichiro" "holmes" "gptbot" "gonzo1" "genieo" "daumoa" "bubing" "slurp" "simpy" "lycos" "llaut" "htdig" "50.nu" "yacy" "wire" "ning" "leia" "jbot" "zao" "yodaobot" "yandex" AND("bot" "xerka ") AND(" link sleuth" "xenu") "wesee:" AND("bot" "wasalive") "nutch" "newsgator" "msnbot" AND(" bot" "microsoft ") AND("bot" "ip2") "googlebot" "yeti" "favicon" AND("com-dc" "boitho") "baiduspider-" AND(".org_bot" "archive") "adsbot-google" AND("-agent" "accoona-"))
-OR("jets3t" "s3fs" AND(OR("sdk-" "cli") "aws-") "boto")
+OR(AND(OR("sdk-" "cli") "aws-") "jets3t" "s3fs" "boto")
 "fme/"
 OR("qgis/9" "qgis/8" "qgis/7" "qgis/6" "qgis/5" "qgis/4" "qgis/3" "qgis/2" "qgis/1" "qgis/0")
 "josm/"
@@ -242,18 +242,18 @@ OR("spotify" "granparadiso" "netnewswire" "kazehakase" "seamonkey" "lunascape" "
 OR("microsoft office outlook 12." "msoffice 12")
 OR("microsoft outlook 14." "msoffice 14")
 "microsoft outlook 15."
-OR(AND("16." "microsoft outlook ") "msoffice 16")
+OR(OR("microsoft outlook mail 16." "microsoft outlook 16.") "msoffice 16")
 "microsoft office word 2014"
 "outlook-express/7.0"
 "airmail "
 "thunderbird/"
 "postbox/"
-"barca"
+OR("barcapro/" "barca/")
 "lotus-notes/"
 "superhuman"
 "vivaldi/"
 "teams/"
-"edg"
+OR("edge/" "edg/")
 AND("chrome/" " iron")
 OR("dolphinhdcn/" "dolphin/int-" "dolphin ")
 "headlesschrome"
@@ -286,8 +286,8 @@ OR("alexamediaplayer/" "vlc/")
 OR("exoplayerdemo" "pockettunes" "doggcatcher" "antennapod" "quicktime" "quicknews" "podkicker" "goldenpod" "wmplayer" "podcasts" "overcast" "nsplayer" "spotify" "mediago" "ipodder" "gpodder" "banshee" "peapod" "okhttp" "radio" "juice" "zune" "miro" "vlc")
 OR("liferea/" "peapod/")
 OR("player fm bmid/" "bpod bmid/")
-AND("addict" "podcast")
-AND("addict" "podcast")
+OR("podcast addict/v" "podcastaddict/v")
+OR("podcast addict " "podcastaddict ")
 "replay av"
 "vox music player"
 "cita rss aggregator/"
@@ -398,7 +398,7 @@ OR("trident/8.0" "trident/7.0")
 "applewebkit/"
 "firefox/"
 "firefox/"
-<<UNFILTERED>>
+"ie "
 "python-requests/"
 OR(AND("x-webclient" "vert") "windows-update-agent" "sophosupdatemanager" "microsoft-cryptoapi" "cloudcockpitbackend" "windowspowershell" "ubuntu apt-http" "debian apt-http" "fetch libfetch" "reactornetty" "go-cf-client" "sophosagent" "openbsd ftp" "libwww-perl" "urlgrabber" "apache-cxf" "akka-http" "insomnia" "go-resty" "jupdate" "jersey" "httpie" "axios" "aria2" "wget" "lftp" "curl" "axel" "got" "ahc")
 "cf/"
@@ -424,7 +424,7 @@ OR("ibm-cos-sdk-python/" "ibm-cos-sdk-java/" "ibm-cos-sdk-core/" "ibm-cos-sdk-js
 "rclone/v"
 "roku/dvp-"
 "kurio/"
-"box"
+OR("box sync/" "box/")
 "viafree-"
 "transmit/"
 "download master"
