@@ -10,7 +10,7 @@ AND(" - " "android application" OR(" - medion " " - lenovo " " - huawei " " - tc
 AND(" - " "android application")
 OR(") applewebkit" " build")
 "3q_"
-AND(OR("a701" "slider sl101" "b1-a71" "w700" "w511" "w510" "w501" "w500" "v370" "v360" "a700" "a511" "a510" "a501" "a500" "a211" "a210" "a200" "a110" "a101" "a100" "b1-" "a1-" "da22") OR("android 4" "android 3"))
+AND(OR("a701" "slider sl101" "b1-a71" "w700" "w511" "w510" "w501" "w500" "v370" "v360" "a700" "a511" "a510" "a501" "a500" "a211" "a210" "a200" "a110" "a101" "a100" "da22" "b1-" "a1-") OR("android 4" "android 3"))
 "acer iconia tab "
 OR("z150" "z130" "z120" "z110" "s510" "s500" "iconia a" "liquid" "e320")
 "acer "
@@ -177,7 +177,7 @@ OR("htc_" "htc/" "htc ")
 OR("htc_" "htc/" "htc ")
 AND("/ htc_" "htc streaming player ")
 "htc"
-OR("one" "hd2" "endeavoru" "wildfire" "adr6200" "eriſ" "eris" "evo" "ſenſation" "ſensation" "senſation" "sensation" "inſpire" "inspire" "incredible" "deſire" "desire" "apx515cKt" "apx515ckt" "pg86100" "pg06100" "pc36100" "liberty" "adr6350" "adr6300" "ſ31ht" "legend" "s31ht" "htl21" "flyer" "dream" "a6277" "hero" "aria" AND(OR("one" "hd2") OR("nexuſ" "nexus")) "adr6425" "one" "adr6400")
+OR("one" "hd2" "endeavoru" "wildfire" "adr6200" "eriſ" "eris" "evo" "ſenſation" "ſensation" "senſation" "sensation" "inſpire" "inspire" "incredible" "deſire" "desire" "apx515cKt" "apx515ckt" "pg86100" "pg06100" "pc36100" "liberty" "adr6350" "adr6300" "ſ31ht" "legend" "s31ht" "htl21" "flyer" "dream" "a6277" "hero" "aria" "one" AND(OR("one" "hd2") OR("nexuſ" "nexus")) "adr6425" "adr6400")
 OR("hd2" "adr6425lvw" "endeavoru" "wildfire" "adr6400l" "adr6200" "eriſ" "amaze" "eris" "evo" "ſenſation" "ſensation" "senſation" "sensation" "inſpire" "inspire" "incredible" "evo9" "evo8" "evo7" "evo6" "evo5" "evo4" "evo3" "evo2" "evo1" "evo0" "deſire" "desire")
 "hyundai "
 "hyundai "
@@ -314,7 +314,7 @@ OR("a1601) applewebkit" "a1601 build")
 OR("odys-" "odys ")
 AND(OR("7) applewebkit" "7 build") "select")
 OR("pedi_plus_w) applewebkit" "pedi_plus_w build")
-OR("xelio" "tablet-pc-4" "xpress pro" "studytab" "xeno10" "uno_x8" "motion" "fusion" "bravio" "tablo" "genio" "eos10" "opos" "noon" "next" "loox" "iron" "aeon" "prime" "pedi" AND("pro" "xelio") "ieos")
+OR("xelio" "tablet-pc-4" "xpress pro" "studytab" "xeno10" "uno_x8" "motion" "fusion" "bravio" "tablo" "genio" "eos10" "opos" "noon" "next" "loox" "iron" "aeon" AND("pro" "xelio") "prime" "pedi" "ieos")
 AND(OR(") applewebkit" " build") "one ")
 AND(OR(") applewebkit" " build") "oneplus ")
 OR("ne2215" "le2127" "le2125" "le2123" "le2121" "le2120" "le2117" "le2115" "le2113" "le2111" "kb2007" "kb2005" "kb2003" "in2025" "in2023" "in2020" "in2019" "in2017" "in2015" "in2013" "in2010" "hd1925" "hd1913" "hd1910" "hd1907" "hd1905" "hd1903" "hd1901" "hd1900" "gm1917" "gm1915" "gm1910" "gm1903" "gm1900" "eb2101" "dn2101" "de2118" "de2117" "be2029" "be2028" "be2026" "be2025" "be2015" "be2012" "be2011")

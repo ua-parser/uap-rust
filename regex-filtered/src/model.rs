@@ -451,45 +451,30 @@ impl Visitor for InfoVisitor {
                 // they're ``exact`` then just merge them, otherwise
                 // ``Prefilter::Or`` them
 
-                // sort the topn to have the exacts at the top, largest top
                 let topn = self.stack.len() - alt.len()..;
-                let infos = &mut self.stack[topn.clone()];
-
-                let matches =
-                    topn.start + infos.iter().filter(|v| matches!(v, Info::Match(_))).count();
-                // I think we can do that because we don't actually
-                // regex match so order should not matter question
-                // mark
-                infos.sort_unstable_by_key(|v| match v {
-                    Info::Match(_) => (false, 0),
-                    Info::Exact(s) => (true, s.len()),
-                });
-                // there are exact matches, merge them
-                let exacts = self
-                    .stack
-                    .drain(matches..)
-                    .rev()
-                    .fold(BTreeSet::new(), |mut s, i| {
-                        s.append(
-                            &mut i
-                                .into_exact()
-                                .expect("the top `matches` records should be exacts"),
-                        );
-                        s
-                    });
-                let mut matches = self
-                    .stack
-                    .drain(topn)
-                    .map(Info::take_match)
-                    .collect::<Vec<_>>();
-                self.stack.push(if matches.is_empty() {
-                    Info::Exact(exacts)
-                } else {
-                    if !exacts.is_empty() {
-                        matches.push(Model::or_strings(exacts));
+                let matches = self.stack[topn.clone()].iter().filter(|v| matches!(v, Info::Match(_))).count();
+                // fast path: only exacts, no need to allocate matches
+                if matches == 0 {
+                    let mut exacts = BTreeSet::new();
+                    for it in self.stack.drain(topn) {
+                        exacts.append(&mut it.into_exact().expect("all items to be exacts"));
                     }
-                    Info::Match(matches.into_iter().fold(Model::none(), Model::or))
-                });
+                    self.stack.push(Info::Exact(exacts));
+                    return Ok(());
+                }
+
+                let mut exacts = BTreeSet::new();
+                let mut matches = Vec::with_capacity(matches + usize::from(matches != alt.len()));
+                for info in self.stack.drain(topn) {
+                    match info {
+                        Info::Exact(mut s) => exacts.append(&mut s),
+                        Info::Match(m) => matches.push(m),
+                    }
+                }
+                if !exacts.is_empty() {
+                    matches.push(Model::or_strings(exacts));
+                }
+                self.stack.push(Info::Match(matches.into_iter().fold(Model::none(), Model::or)));
             }
             HirKind::Concat(c) => {
                 let topn = self.stack.len() - c.len()..;
