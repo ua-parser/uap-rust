@@ -339,6 +339,15 @@ impl Mapper {
         s.reset(self.regexp_count, self.entries.len());
         s
     }
+    /// Instantiates a scratchpad structure sized for all these mappers.
+    pub fn scratchpad_for<'a>(ms: impl Iterator<Item = &'a Self>) -> Scratchpad {
+        let (regexp_count, entries_count) = ms.fold((0, 0), |(rc, ec), m| {
+            (rc.max(m.regexp_count), ec.max(m.entries.len()))
+        });
+        let mut s = Scratchpad::default();
+        s.reset(regexp_count, entries_count);
+        s
+    }
 }
 
 #[cfg(test)]
