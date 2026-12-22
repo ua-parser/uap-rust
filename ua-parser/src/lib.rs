@@ -6,9 +6,77 @@
 use regex::Captures;
 use serde::Deserialize;
 
-pub use regex_filtered::{BuildError, ParseError};
+pub use regex_filtered::{BuildError, ParseError, Scratchpad};
 
 mod resolvers;
+
+macro_rules! builder_impl {
+    ($new_atom_len:expr, $Extractor:ty, $Parser:ty) => {
+        builder_impl!(
+            $new_atom_len,
+            $Extractor,
+            $Parser,
+            regex_filtered::ParseError
+        );
+    };
+
+    ($new_atom_len:expr, $Extractor:ty, $Parser:ty, $ParseError:ty) => {
+        /// Initialize an empty builder.
+        pub fn new() -> Self {
+            Self {
+                builder: regex_filtered::Builder::new_atom_len($new_atom_len),
+                repl: Vec::new(),
+            }
+        }
+
+        /// Build the extractor, may be called without pushing any
+        /// parser in though that is not very useful.
+        pub fn build(self) -> Result<$Extractor, regex_filtered::BuildError> {
+            let Self { builder, repl } = self;
+
+            Ok(Extractor {
+                matcher: builder.build()?,
+                repl,
+            })
+        }
+
+        /// Bulk loading of parsers into the builder.
+        pub fn push_all<I>(self, ua: I) -> Result<Self, $ParseError>
+        where
+            I: IntoIterator<Item = $Parser>,
+        {
+            ua.into_iter().try_fold(self, |s, p| s.push(p))
+        }
+    };
+}
+
+macro_rules! extractor_impl {
+    ($l:lifetime, $name:literal) => {
+        #[doc = concat!(
+            "Matches and extracts the ", $name, ", data for this user agent,",
+            " returns `None` if no regex in [`Self`] matches the input."
+        )]
+        pub fn extract(&$l self, ua: &$l str) -> Option<ValueRef<'a>> {
+            let (idx, re) = self.matcher.matching(ua).next()?;
+
+            self._extract(ua, idx, re)
+        }
+
+        /// Same as [`Self::extract`] but uses a reusable scratchpad for
+        /// (most of) the resolution work.
+        pub fn extract_with_scratch(&$l self, ua: &$l str, sc: &mut regex_filtered::Scratchpad) -> Option<ValueRef<'a>> {
+            let (idx, re) = self.matcher.matching_with_scratch(sc, ua).next()?;
+
+            self._extract(ua, idx, re)
+        }
+
+        /// Generates a scratchpad sized to support this sub-extractor without
+        /// reallocation.
+        pub fn scratchpad(&self) -> regex_filtered::Scratchpad {
+            self.matcher.scratchpad()
+        }
+    }
+}
 
 /// Error returned if the conversion of [`Regexes`] to [`Extractor`]
 /// fails.
@@ -113,6 +181,30 @@ impl<'a> Extractor<'a> {
             self.dev.extract(ua),
         )
     }
+    /// Performs the extraction on every sub-extractor in sequence,
+    /// using the scratchpad for reusable scratch space.
+    pub fn extract_with_scratch(
+        &'a self,
+        ua: &'a str,
+        sc: &mut Scratchpad,
+    ) -> (
+        Option<user_agent::ValueRef<'a>>,
+        Option<os::ValueRef<'a>>,
+        Option<device::ValueRef<'a>>,
+    ) {
+        (
+            self.ua.extract_with_scratch(ua, sc),
+            self.os.extract_with_scratch(ua, sc),
+            self.dev.extract_with_scratch(ua, sc),
+        )
+    }
+    /// Generates a scratchpad sized to support all sub-extractors without
+    /// reallocation.
+    pub fn scratchpad(&self) -> Scratchpad {
+        regex_filtered::Regexes::scratchpad_for(
+            [&self.ua.matcher, &self.os.matcher, &self.dev.matcher].into_iter(),
+        )
+    }
 }
 
 /// User agent module.
@@ -121,11 +213,10 @@ impl<'a> Extractor<'a> {
 /// the user agent is composed of a *family* (the browser project) and
 /// a *version* of up to 4 segments.
 pub mod user_agent {
+    use crate::resolvers::{FallbackResolver, FamilyResolver};
+    use regex::Regex;
     use serde::Deserialize;
     use std::borrow::Cow;
-
-    use crate::resolvers::{FallbackResolver, FamilyResolver};
-    use regex_filtered::BuildError;
 
     /// Individual user agent parser description. Plain data which can
     /// be deserialized from serde-compatible storage, or created
@@ -173,28 +264,11 @@ pub mod user_agent {
         repl: Vec<Repl<'a>>,
     }
     impl<'a> Builder<'a> {
-        /// Initialise an empty builder.
-        pub fn new() -> Self {
-            Self {
-                builder: regex_filtered::Builder::new_atom_len(3),
-                repl: Vec::new(),
-            }
-        }
-
-        /// Build the extractor, may be called without pushing any
-        /// parser in though that is not very useful.
-        pub fn build(self) -> Result<Extractor<'a>, BuildError> {
-            let Self { builder, repl } = self;
-
-            Ok(Extractor {
-                matcher: builder.build()?,
-                repl,
-            })
-        }
+        builder_impl!(3, Extractor<'a>, Parser<'a>, crate::Error);
 
         /// Pushes a parser into the builder, may fail if the
         /// [`Parser::regex`] is invalid.
-        pub fn push(mut self, ua: Parser<'a>) -> Result<Self, super::Error> {
+        pub fn push(mut self, ua: Parser<'a>) -> Result<Self, crate::Error> {
             self.builder = self.builder.push(&super::rewrite_regex(&ua.regex))?;
             let r = &self.builder.regexes()[self.builder.regexes().len() - 1];
             // number of groups in regex, excluding implicit entire match group
@@ -208,35 +282,16 @@ pub mod user_agent {
             ));
             Ok(self)
         }
-
-        /// Bulk loading of parsers into the builder.
-        pub fn push_all<I>(self, ua: I) -> Result<Self, super::Error>
-        where
-            I: IntoIterator<Item = Parser<'a>>,
-        {
-            ua.into_iter().try_fold(self, |s, p| s.push(p))
-        }
     }
 
     /// User Agent extractor.
     pub struct Extractor<'a> {
-        matcher: regex_filtered::Regexes,
+        pub(super) matcher: regex_filtered::Regexes,
         repl: Vec<Repl<'a>>,
     }
     impl<'a> Extractor<'a> {
-        /// Tries the loaded [`Parser`], upon finding the first
-        /// matching [`Parser`] performs data extraction following its
-        /// replacement directives and returns the result.
-        ///
-        /// Returns [`None`] if:
-        ///
-        /// - no matching parser was found
-        /// - the match does not have any matching groups *and*
-        ///   [`Parser::family_replacement`] is unset
-        /// - [`Parser::family_replacement`] has a substitution
-        ///   but there is no group in the regex
-        pub fn extract(&'a self, ua: &'a str) -> Option<ValueRef<'a>> {
-            let (idx, re) = self.matcher.matching(ua).next()?;
+        extractor_impl!('a, "UA");
+        fn _extract(&'a self, ua: &'a str, idx: usize, re: &Regex) -> Option<ValueRef<'a>> {
             let c = re.captures(ua)?;
 
             let (f, v1, v2, v3, v4) = &self.repl[idx];
@@ -304,8 +359,6 @@ pub mod os {
     use serde::Deserialize;
     use std::borrow::Cow;
 
-    use regex_filtered::{BuildError, ParseError};
-
     use crate::resolvers::{OptResolver, Resolver};
 
     /// OS parser configuration
@@ -340,29 +393,12 @@ pub mod os {
         )>,
     }
     impl<'a> Builder<'a> {
-        ///
-        pub fn new() -> Self {
-            Self {
-                builder: regex_filtered::Builder::new_atom_len(3),
-                repl: Vec::new(),
-            }
-        }
-
-        /// Builds the [`Extractor`], may fail if building the
-        /// prefilter fails.
-        pub fn build(self) -> Result<Extractor<'a>, BuildError> {
-            let Self { builder, repl } = self;
-
-            Ok(Extractor {
-                matcher: builder.build()?,
-                repl,
-            })
-        }
+        builder_impl!(3, Extractor<'a>, Parser<'a>);
 
         /// Add a [`Parser`] configuration, fails if the regex can not
         /// be parsed, or if [`Parser::os_replacement`] is missing and
         /// the regex has no groups.
-        pub fn push(mut self, os: Parser<'a>) -> Result<Self, ParseError> {
+        pub fn push(mut self, os: Parser<'a>) -> Result<Self, regex_filtered::ParseError> {
             self.builder = self.builder.push(&super::rewrite_regex(&os.regex))?;
             let r = &self.builder.regexes()[self.builder.regexes().len() - 1];
             // number of groups in regex, excluding implicit entire match group
@@ -376,19 +412,11 @@ pub mod os {
             ));
             Ok(self)
         }
-
-        /// Bulk loading of parsers into the builder.
-        pub fn push_all<I>(self, ua: I) -> Result<Self, ParseError>
-        where
-            I: IntoIterator<Item = Parser<'a>>,
-        {
-            ua.into_iter().try_fold(self, |s, p| s.push(p))
-        }
     }
 
     /// OS extractor structure
     pub struct Extractor<'a> {
-        matcher: regex_filtered::Regexes,
+        pub(super) matcher: regex_filtered::Regexes,
         repl: Vec<(
             Resolver<'a>,
             OptResolver<'a>,
@@ -398,10 +426,8 @@ pub mod os {
         )>,
     }
     impl<'a> Extractor<'a> {
-        /// Matches & extracts the OS data for this user agent,
-        /// returns `None` if the UA string could not be matched.
-        pub fn extract(&'a self, ua: &'a str) -> Option<ValueRef<'a>> {
-            let (idx, re) = self.matcher.matching(ua).next()?;
+        extractor_impl!('a, "OS");
+        fn _extract(&'a self, ua: &'a str, idx: usize, re: &regex::Regex) -> Option<ValueRef<'a>> {
             let c = re.captures(ua)?;
 
             let (o, v1, v2, v3, v4) = &self.repl[idx];
@@ -467,8 +493,6 @@ pub mod device {
     use serde::Deserialize;
     use std::borrow::Cow;
 
-    use regex_filtered::{BuildError, ParseError};
-
     use crate::resolvers::{OptResolver, Resolver};
 
     /// regex flags
@@ -506,31 +530,14 @@ pub mod device {
         repl: Vec<(Resolver<'a>, OptResolver<'a>, OptResolver<'a>)>,
     }
     impl<'a> Builder<'a> {
-        /// Creates a builder in the default configurtion, which is
-        /// the only configuration.
-        pub fn new() -> Self {
-            Self {
-                builder: regex_filtered::Builder::new_atom_len(2),
-                repl: Vec::new(),
-            }
-        }
-
-        /// Builds an Extractor, may fail if compiling the prefilter fails.
-        pub fn build(self) -> Result<Extractor<'a>, BuildError> {
-            let Self { builder, repl } = self;
-
-            Ok(Extractor {
-                matcher: builder.build()?,
-                repl,
-            })
-        }
+        builder_impl!(2, Extractor<'a>, Parser<'a>);
 
         /// Add a parser to the set, may fail if parsing the regex
         /// fails *or* if [`Parser::device_replacement`] is unset and
         /// [`Parser::regex`] does not have at least one group, or a
         /// templated [`Parser::device_replacement`] requests groups
         /// which [`Parser::regex`] is missing.
-        pub fn push(mut self, device: Parser<'a>) -> Result<Self, ParseError> {
+        pub fn push(mut self, device: Parser<'a>) -> Result<Self, regex_filtered::ParseError> {
             self.builder = self.builder.push_opt(
                 &super::rewrite_regex(&device.regex),
                 regex_filtered::Options::new()
@@ -546,27 +553,16 @@ pub mod device {
             ));
             Ok(self)
         }
-
-        /// Bulk loading of parsers into the builder.
-        pub fn push_all<I>(self, ua: I) -> Result<Self, ParseError>
-        where
-            I: IntoIterator<Item = Parser<'a>>,
-        {
-            ua.into_iter().try_fold(self, |s, p| s.push(p))
-        }
     }
 
     /// Device extractor object.
     pub struct Extractor<'a> {
-        matcher: regex_filtered::Regexes,
+        pub(super) matcher: regex_filtered::Regexes,
         repl: Vec<(Resolver<'a>, OptResolver<'a>, OptResolver<'a>)>,
     }
     impl<'a> Extractor<'a> {
-        /// Perform data extraction from the user agent string,
-        /// returns `None` if no regex in the [`Extractor`] matches
-        /// the input.
-        pub fn extract(&'a self, ua: &'a str) -> Option<ValueRef<'a>> {
-            let (idx, re) = self.matcher.matching(ua).next()?;
+        extractor_impl!('a, "device");
+        fn _extract(&'a self, ua: &'a str, idx: usize, re: &regex::Regex) -> Option<ValueRef<'a>> {
             let c = re.captures(ua)?;
 
             let (d, v1, v2) = &self.repl[idx];

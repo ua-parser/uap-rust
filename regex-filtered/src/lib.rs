@@ -281,6 +281,12 @@ impl Regexes {
     pub fn scratchpad(&self) -> Scratchpad {
         self.mapper.scratchpad()
     }
+    /// Instantiates a scratchpad structure which is big enough for all provided Regexes
+    /// instances, such that using any of them with the scratchpad should not (or barely)
+    /// need to allocate.
+    pub fn scratchpad_for<'a>(rs: impl Iterator<Item = &'a Self>) -> Scratchpad {
+        mapper::Mapper::scratchpad_for(rs.map(|r| &r.mapper))
+    }
     // TODO:
     // - number of tokens (prefilter.patterns_len())
     // - number of regexes
