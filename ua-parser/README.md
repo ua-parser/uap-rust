@@ -140,22 +140,37 @@ assert_eq!(
 
 ## Performances
 
-The package has not been profiled or optimised yet, but it seems
-rather competitive with uap-cpp (tested on an M1 Pro MBP):
+That I know, uap-rust is the fastest processor of the uap-core system / ruleset[^0]:
 
-```sh
-> ./UaParserBench ../uap-core/regexes.yaml benchmarks/useragents.txt 10
-   25.13s user 0.07s system 99% cpu 25.279 total
-> ./UaParserBench ../uap-core/regexes.yaml ../uap-python/samples/useragents.txt 100
-  246.49s user 0.47s system 99% cpu 4:07.55 total
-```
+||uap-rust|uap-cpp|
+|-|-:|-:|
+|dailymotion[^1] x10, total|5.815s|26.184s|
+|dailymotion, per ua|7µs|35µs|
+|sample2[^2] x1, total|951.317s|3693.64s|
+|sample2, per ua|5µs|21µs|
 
-```sh
-> target/release/examples/bench -r 10 ../uap-core/regexes.yaml ../uap-cpp/benchmarks/useragents.txt
-   10.10s user 0.04s system 99% cpu 10.169 total
 
-> target/release/examples/bench -r 100 ../uap-core/regexes.yaml ../uap-python/samples/useragents.txt
-   98.46s user 0.04s system 99% cpu 1:38.73 total
-```
+## Caching
+
+`uap-rust` does not include caching, but it is easy enough to wrap a cache around its invocation. Although unlike
+some other implementations, because `uap-rust` tries very hard to borrow from the ruleset or the input caching
+implies additional allocations, which at low hit rates makes the strategy somewhat more dubious.
+
+||no cache|[moka]|[mini-moka]|
+|-|-:|-:|-:|
+|dailymotion[^1] x10|5.815s|3.894s|3.998s|
+|sample2[^2] x1|951.317s|120.150s|150.515s|
+
+[^0]: all performance numbers from a 2021 16" macbook pro with an m1 pro running 27.3.1
+
+[^1]: a dataset provided by @DailyMats a few years back, can be found in regex-filtered/samples/useragents.txt, it's
+  composed of 75158 user agents, of which 20322 (27%) are unique and 13373 (17.80%) are only found once, it is a pretty
+  slow trace and especially hard on caches (belady 50% hit rate is at a cache size of 500)
+
+[^2]: an unpublished dataset because it's a massive 174 million user agents, of which 3917851 (2.25%) are unique, and
+  1515396 (0.87%) are only found once, it is extremely cache friendly (belady hit rate is already 68% at size 10), it
+  takes about 21GB of RAM (this machine has 32 so doesn't need to swap)
 
 [`regexes.yaml`]: https://github.com/ua-parser/uap-core/blob/master/regexes.yaml
+[moka]: https://github.com/moka-rs/moka
+[mini-moka]: https://github.com/moka-rs/mini-moka

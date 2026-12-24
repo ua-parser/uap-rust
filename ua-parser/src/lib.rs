@@ -183,6 +183,10 @@ impl<'a> Extractor<'a> {
     }
     /// Performs the extraction on every sub-extractor in sequence,
     /// using the scratchpad for reusable scratch space.
+    ///
+    /// Note that because the scratchpad only applies to a relatively small
+    /// part of the overall process, its effect is somewhat muted (10~20%
+    /// performance gain).
     pub fn extract_with_scratch(
         &'a self,
         ua: &'a str,
