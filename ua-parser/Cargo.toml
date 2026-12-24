@@ -18,4 +18,6 @@ serde = { version = "1.0.215", features = ["derive"] }
 
 [dev-dependencies]
 clap = { version = "4.5.23", features = ["derive"] }
+mini-moka = "0.10.3"
+moka = { version = "0.12.16", features = ["sync"] }
 serde_yaml = "0.9.34"
