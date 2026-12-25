@@ -7,6 +7,28 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.2.2](https://github.com/ua-parser/uap-rust/compare/regex-filtered-v0.2.1...regex-filtered-v0.2.2) - 2026-12-25
+
+### Added
+
+- exploration API
+- `Scratchpad` API (reusable match buffers)
+- badges to readmes
+
+### Optimized
+
+- support externalized match state (reusable buffers), so matches can be run with little to no allocations
+- inline `IntSet`, removes a bit of memory overhead and improves throughput by >5%
+- treat `P?` as `(P|)`, generates better (longer) atoms, increasing throughput
+  by up to 10% at a small increase in memory use (from more and longer atoms), suggested by @tmjoris
+
+### Other
+
+- stabilize iteration order during graph building, makes the graph more consistent
+  and easier to compare between runs
+- clean up `Alternation`
+- clean up `Model::and` and `Model::or` a bit
+
 ## [0.2.1](https://github.com/ua-parser/uap-rust/compare/regex-filtered-v0.2.0...regex-filtered-v0.2.1) - 2026-03-19
 
 ### Fixed
