@@ -1,3 +1,7 @@
+[![Build status](https://img.shields.io/github/actions/workflow/status/ua-parser/uap-rust/rust.yml?label=CI)](https://github.com/ua-parser/uap-rust/actions/workflows/rust.yml)
+[![Crates.io](https://img.shields.io/crates/v/ua-parser.svg)](https://crates.io/crates/ua-parser)
+[![docs.rs](https://img.shields.io/docsrs/ua-parser)](https://docs.rs/ua-parser/)
+
 # User Agent Parser
 
 This module implements the [browserscope / uap
