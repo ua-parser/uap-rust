@@ -3,10 +3,12 @@ LDFLAGS += -lre2
 
 .PHONY: bench atomizer clean
 
-bench: target/bench_re2 target/devices.regexes target/release/examples/bench_regex
+bench: target/bench_re2 target/devices.regexes target/release/examples/bench_filtered target/release/examples/bench_reused_state
 	/usr/bin/time -l target/bench_re2 \
 		target/devices.regexes regex-filtered/samples/useragents.txt 100 -q
 	/usr/bin/time -l target/release/examples/bench_filtered \
+		target/devices.regexes regex-filtered/samples/useragents.txt -r 100 -q
+	/usr/bin/time -l target/release/examples/bench_reused_state \
 		target/devices.regexes regex-filtered/samples/useragents.txt -r 100 -q
 
 atomizer: target/devices.regexes target/atomizer target/release/examples/atomizer
@@ -43,11 +45,15 @@ target/bench_re2: regex-filtered/re2/bench.cpp
 	@mkdir -p target
 	$(CXX) $(CXXFLAGS) $^ -o $@ $(LDFLAGS)
 
-target/release/examples/bench_regex: regex-filtered/examples/bench_regex.rs regex-filtered/src/*
+target/release/examples/bench_filtered: regex-filtered/examples/bench_filtered.rs regex-filtered/src/*
 	# build regex bench
 	cargo build --release --example bench_filtered -q
 
-target/devices.regexes: scripts/devices ua-parser/uap-core/regexes.yaml
+target/release/examples/bench_reused_state: regex-filtered/examples/bench_reused_state.rs regex-filtered/src/*
+	# build regex bench
+	cargo build --release --example bench_reused_state -q
+
+target/devices.regexes: scripts/yaml2regexes ua-parser/uap-core/regexes.yaml
 	# compiles regexe.yaml to a list of just the device regex (with embedded flags)
 	@mkdir -p target
-	uv run --script $^ > $@
+	uv run --script $^ device > $@

@@ -1,3 +1,6 @@
+[![Crates.io](https://img.shields.io/crates/v/regex-filtered.svg)](https://crates.io/crates/regex-filtered)
+[![docs.rs](https://img.shields.io/docsrs/regex-filtered)](https://docs.rs/regex-filtered/)
+
 # regex-filtered: FilteredRE2 for rust-regex
 
 This crate implements the logic behind [`RE2::FilteredRE2`] on top of
@@ -81,11 +84,12 @@ much ideal for that task and already a dependency of [`regex`] which
 Process: load `samples/devices.regexes`, then iterate 100 times on
 `samples/useragents.txt` trying to find the matching regex.
 
-||total time (s)|1000 ua/s|
+||total time (s)|ua/s|
 |-|-:|-:|
-|FilteredRE2|25.1|299|
-|regex-filtered|20.0|376|
-|regex|259.0|29|
+|FilteredRE2|26.0|289k|
+|regex-filtered|19.9|378k|
+|regex-filtered (reused state)|16.1|467k|
+|regex|259.0|29k|
 
 ### Notes
 
@@ -96,24 +100,6 @@ Process: load `samples/devices.regexes`, then iterate 100 times on
 - `regex` is the naive and straightforward implementation: load the regexes in a
   `Vec<Regex>`, then for each user agent call [`Iterator::position`] to find the
   first matching regex, if a any.
-- ipc and peak memory is what `time -l` returns, so the loading of regexes and
-  creation of whatever automatons are necessary are included, not just the stable
-  UA matching
-
-## TODO
-
-- add a stats feature to report various build-size infos e.g.
-
-  - number of tokens
-  - number of regexes
-  - number of unfiltered regexes, this would be useful to know if
-    prefiltering will be done or a naive sequential application would
-    be a better idea.
-  - ratio of checked regexes to successes (how does it work with lazy
-    iterators?)
-  - total / prefiltered (- unfiltered) so atom size impact can be
-    evaluated
-  - also maybe mapper stats on the pruning stuff and whatever
   
 [`aho-corasick`]: https://docs.rs/aho-corasick/
 [`Iterator::position`]:
