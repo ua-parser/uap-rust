@@ -149,6 +149,10 @@ That I know, uap-rust is the fastest processor of the uap-core system / ruleset[
 |sample2[^2] x1, total|951.317s|3693.64s|
 |sample2, per ua|5µs|21µs|
 
+Run was performed using:
+
+- regexes.yaml from ua-parser/uap-core@73e7340c3ed8055051607b296bf46ead7aa5f19e
+- ua-parser/uap-cpp@bc4494ccd1a7ff474d13b5c3e3cf37a6d2c72f52
 
 ## Caching
 
